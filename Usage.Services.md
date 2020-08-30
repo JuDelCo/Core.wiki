@@ -1,3 +1,7 @@
+Services are a great way to have a piece of code **with state** anywhere avaliable.
+
+If you don't need state, you may consider using public static classes with static methods instead (functional programming).
+
 # IService
 
 Services **must** implement the `IService` interface. This interface has no methods or properties, so you're free to design your service as you want.
