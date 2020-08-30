@@ -1,5 +1,7 @@
 # ILogService
 
+This service handles all logging of your game or application.
+
 ```csharp
 event LogServiceEvent OnDebugMessage;
 event LogServiceEvent OnInfoMessage;
