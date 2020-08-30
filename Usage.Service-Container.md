@@ -15,18 +15,22 @@ void UnloadService<T>() where T : IService;
 * **`void RegisterService<T>()`**
 * **`void RegisterService<T1, T2>()`**
 
-Register a service in the Service Container. The service will be loaded right away when you get any service for the first time.
+Register a service. The service **must** implement the empty interface IService. It will be loaded right away when you get **any** service for the first time. 
 
-The service must implement the empty interface IService.
+You can register a service T2 but as the type T1 (T2 must inherit or implement T1) so you can use interfaces or abstract services. For example:
 
-You can register a service T2 but as the type T1 (T2 must inherit or implement T1) so you can use interfaces or abstract services.
+```csharp
+// This will register EventBusService using IEventBusService as a type
+ServiceContainer.RegisterService<IEventBusService, EventBusService>();
 
-For example with `ServiceContainer.RegisterService<IEventBusService, EventBusService>()` you will register EventBusService using IEventBusService as a type, so whenever you get the service using `ServiceContainer.Get<IEventBusService>()` you will get and use the interface `IEventBusService` instead of the real class.
+// Get the EventBusService but using the interface IEventBusService
+ServiceContainer.Get<IEventBusService>();
+```
 
 * **`void RegisterLazyService<T>()`**
 * **`void RegisterLazyService<T1, T2>()`**
 
-This works the same as `RegisterService` but the service won't load **until** you get it for the first time using `Get`.
+This works the same as the previous methods but the service won't load **until** you get it for the first time using `Get`.
 
 * **`RegisterFactory<T>(Func<T> classConstructor)`**
 
