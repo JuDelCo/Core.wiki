@@ -3,6 +3,7 @@
 * [[Home|Home]]
 * Manual
   * [[Getting Started|Usage.Getting_Started]]
+  * [[Native C# Projects|Usage.Native_CSharp_Projects]]
   * [[Service Container|Usage.Service_Container]]
   * [[Services|Usage.Services]]
   * [[LoopUpdate Events|Usage.LoopUpdate_Events]]
