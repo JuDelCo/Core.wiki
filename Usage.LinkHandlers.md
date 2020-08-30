@@ -9,7 +9,7 @@ bool IsDestroyed;
 
 They are used to handle the lifecycle of callbacks.
 
-For example, if an object is subscribed to the EventBus service to be notified of an event, the callback itself won't know if the object was disposed, deactivated or destroyed and the callback could fail to run (and even more, the EventBus would no longer have the need to keep saving that callback internally and try to run it).
+For example, if an object is subscribed to the EventBus service to be notified of an event, the callback itself won't know if the object was disposed or destroyed and the callback could fail to run (and even more, the EventBus would no longer have the need to keep saving that callback internally and try to run it).
 
 If the `IsActive` property is false the callback won't run, and if the `IsDestroyed` property is true, the callback will be removed automatically. Currently only the `IEventBusService`, `ICoroutineService`, `ITaskService` and `Observable<T>` classes use LinkHandlers.
 
