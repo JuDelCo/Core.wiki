@@ -19,12 +19,12 @@
   * [[Services Extensions|API.Service.Extensions]]
 * Util API Reference
   * [[Color|API.Util.Color]]
-  * [[Extensions|API.Util.Extensions]]
   * [[FSM|API.Util.FSM]]
   * [[ObjectPool|API.Util.ObjectPool]]
   * [[Observables|API.Util.Observables]]
   * [[Promises|API.Util.Promises]]
   * [[Time|API.Util.Time]]
+  * [[Extensions|API.Util.Extensions]]
 * Unity Integration
   * [[Unity Services|API.Unity.Services]]
   * [[Util Extensions|API.Unity.Util Extensions]]
