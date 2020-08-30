@@ -1,20 +1,29 @@
-Install
+Install (Native C# Applications)
 =====================
 
-**You can use this package as it is in native C# applications**, it will work just fine (all Unity-related code is enclosed using preprocessor directives).
+You can use this package as it is in native C# applications, it will work just fine (all Unity-related code is enclosed using preprocessor directives).
 
-If you are using Unity the minimum version supported is 2019.3 or later. In that case you can add this to the package manager directly using the following URL:
+**Important**: [[How to manage the lifecycle of the Service Container in native C# applications|Usage.Native_CSharp_Projects]].
+
+Install (Unity)
+=====================
+
+Add the following git URL in the package manager:
 
 ```
 https://github.com/JuDelCo/Core.git#v1.22.0
 ```
 
+If you keep the version in the URL, Unity will download always that version even if there are new versions of this repository so you can work in a stable environment.
+
 ![Unity package manager add package from Git URL](https://i.imgur.com/id8G6Km.png)
 
-Prepare your code (optional)
+Please note that the **minimum** version supported is **Unity 2019.3** or later (it won't work in older versions).
+
+Add shorthands (optional but recommended)
 =====================
 
-I recommend you to create a static class in your project (you can name it Core or whatever) to ease the usage of the service container for the services you use frequently as syntactic sugar:
+It's recommend to create a static class in your project to improve your experience with the services you use more frequently as syntactic sugar:
 
 ```csharp
 using Ju.Services;
@@ -41,7 +50,7 @@ public static class Core
 }
 ```
 
-Now you can use a static class named "Core" to access your services or custom shorthand methods:
+Now you can use anywhere a static class named `Core` (you can rename it as you like) to use more easily your services or custom shorthand methods:
 
 ```csharp
 // Fire damage event
@@ -53,7 +62,7 @@ Core.Input.Keyboard.IsKeyHeld(KeyboardKey.Space);
 // etc ...
 ```
 
-And since the ```Log``` service usage is very common, you can even use a wrapper to write less code when logging:
+And since the ```Log``` service usage is very common, you can even use an additional wrapper to write less code when logging:
 
 ```csharp
 public static class Log
@@ -73,4 +82,4 @@ Next steps
 
 Read [[how to use the Service Container|Usage.Service_Container]] and [[how to create your own Services|Usage.Services]].
 
-After that, read about the [[LoopUpdate Events|Usage.LoopUpdate_Events]] and what the [[LinkHandlers|Usage.LinkHandlers]] are and how to use them.
+After that, read about the [[LoopUpdate Events|Usage.LoopUpdate_Events]] and about [[LinkHandlers|Usage.LinkHandlers]] and how to use them.
