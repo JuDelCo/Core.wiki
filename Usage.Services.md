@@ -46,7 +46,7 @@ public class MyCustomService : IServiceLoad
 	public void Start()
 	{
 		// Get and cache other service references.
-		otherService = ServiceContainer.Get<IMyOtherCustomService>();
+		otherService = Core.Get<IMyOtherCustomService>();
 	}
 
 	public void MyPublicMethod()
@@ -118,7 +118,7 @@ public class MyCustomService : IMyCustomService
 	public void Start()
 	{
 		// Get and cache other service references.
-		otherService = ServiceContainer.Get<IMyOtherCustomService>();
+		otherService = Core.Get<IMyOtherCustomService>();
 		OnLogDebug("MyCustomService Start");
 	}
 
