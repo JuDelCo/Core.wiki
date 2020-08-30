@@ -2,6 +2,8 @@
 
 In order to provide callbacks of the most common loop events (update, fixed update, etc) there are multiple event structs that can be used to run code at a specific time in the loop of your application.
 
+All these events have a float property called `DeltaTime`.
+
 ### `LoopPreUpdateEvent`
 
 It will be called before the `LoopUpdateEvent`. Useful for early logic that you need to ensure that will be run **before the Update**.
