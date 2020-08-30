@@ -20,7 +20,9 @@ void Error(string message, params object[] args);
 
 ##### `SetLogLevel(LogLevel logLevel)`
 
-Sets the minimum log level to prevent debug messages (for example) to be processed in production environments. The level order is:
+Sets the minimum log level to prevent debug messages (for example) to be processed in production environments.
+
+The log level order is:
 
 * Debug
 * Info
