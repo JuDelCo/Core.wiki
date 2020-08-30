@@ -30,6 +30,8 @@ public static class Bootstrap
 
 You can rename the class and the method to whatever you want.
 
+Read more on **[[how to use the Service Container here|Usage.Service Container]]**.
+
 ### Alternative (register services manually)
 
 You can register the services in your own entry point method to control whenever the services get registered like it's done in [[native C# projects|Usage.Native CSharp Projects]]. Just keep in mind that the UnityService will fire all the loop events and dispose the Service Container automatically unlike in native C# projects.
