@@ -25,7 +25,7 @@ Inherits the `IDisposable` interface. Once disposed, it will report `IsActive` a
 
 ### `KeepLinkHandler`
 
-Always will report `IsActive` as true and `IsDestroyed` as false. **Try not to use this** unless the callback doesn't reference any object that can be destroyed or null.
+Always will report `IsActive` as true and `IsDestroyed` as false. **Try not to use this** unless the callback doesn't reference any object that can be destroyed or be null.
 
 ### `BehaviourLinkHandler`
 
