@@ -11,11 +11,11 @@
   * [[LinkHandlers|Usage.LinkHandlers]]
 * Services API Reference
   * [[Coroutine|API.Service.Coroutine]]
-  * [[Data|API.Service.Coroutine]]
-  * [[EventBus|API.Service.Coroutine]]
-  * [[Input|API.Service.Coroutine]]
-  * [[Log|API.Service.Coroutine]]
-  * [[Task|API.Service.Coroutine]]
+  * [[Data|API.Service.Data]]
+  * [[EventBus|API.Service.EventBus]]
+  * [[Input|API.Service.Input]]
+  * [[Log|API.Service.Log]]
+  * [[Task|API.Service.Task]]
 * Util API Reference
   * [[Color|API.Util.Color]]
   * [[Extensions|API.Util.Extensions]]
