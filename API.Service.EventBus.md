@@ -1,5 +1,7 @@
 # IEventBusService
 
+This service provides an event bus. Used by several other services as well.
+
 ```csharp
 event EventBusServiceFiredEvent OnEventFired;
 
