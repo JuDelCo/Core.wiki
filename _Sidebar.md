@@ -2,11 +2,11 @@
 
 * [[Home|Home]]
 * Manual
-  * [[Getting Started|Usage.Getting_Started]]
-  * [[Native C# Projects|Usage.Native_CSharp_Projects]]
-  * [[Service Container|Usage.Service_Container]]
+  * [[Getting Started|Usage.Getting Started]]
+  * [[Native C# Projects|Usage.Native CSharp Projects]]
+  * [[Service Container|Usage.Service Container]]
   * [[Services|Usage.Services]]
-  * [[LoopUpdate Events|Usage.LoopUpdate_Events]]
+  * [[LoopUpdate Events|Usage.LoopUpdate Events]]
   * [[LinkHandlers|Usage.LinkHandlers]]
 * Services API Reference
   * [[Coroutine|API.Service.Coroutine]]
@@ -24,5 +24,5 @@
   * [[Promises|API.Util.Promises]]
   * [[Time|API.Util.Time]]
 * Unity Integration
-  * [[Service Extensions|API.Unity.Service_Extensions]]
-  * [[Util Extensions|API.Unity.Util_Extensions]]
+  * [[Service Extensions|API.Unity.Service Extensions]]
+  * [[Util Extensions|API.Unity.Util Extensions]]
