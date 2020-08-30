@@ -1,6 +1,8 @@
 The Service Container is the dependency injection container of this framework, it will help to achieve decoupling in your project.
 
-There is no automatic injection anywhere in the code (you can implement your own though). You must get the services you want using the method `Get` of the container.
+There is **no automatic injection** anywhere in the code (you can implement your own though).
+
+You must get the services you want using the method `Get` of the container.
 
 # Service Container API
 
@@ -38,7 +40,7 @@ This works the same as the previous methods but the service won't load **until**
 
 ### `RegisterFactory<T>(Func<T> classConstructor)`
 
-Register a constructor function in order to setup a factory of objects. You can use any type you want.
+Register a constructor function in order to set up a factory of objects. You can use any type you want.
 
 ### `T Get<T>()`
 
