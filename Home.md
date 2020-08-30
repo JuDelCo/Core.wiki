@@ -8,7 +8,7 @@ Don't forget to read [[how to use the Service Container|Usage.Service Container]
 
 It's also recommended to read about the [[LoopUpdate Events|Usage.LoopUpdate Events]] and about [[LinkHandlers|Usage.LinkHandlers]] and how to use them.
 
-Finally, you can check the API for the bundled services and util classes. Use the sidebar to navigate !
+Finally, you can check the API for the bundled services and util classes. **Use the sidebar to navigate** !
 
 
 Happy coding !
