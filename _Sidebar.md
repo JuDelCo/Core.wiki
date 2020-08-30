@@ -16,7 +16,7 @@
   * [[Input|API.Service.Input]]
   * [[Log|API.Service.Log]]
   * [[Task|API.Service.Task]]
-  * [[Services Extensions|API.Service.Extensions]]
+  * [[Extensions|API.Service.Extensions]]
 * Util API Reference
   * [[Color|API.Util.Color]]
   * [[FSM|API.Util.FSM]]
