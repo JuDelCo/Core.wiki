@@ -25,5 +25,5 @@
   * [[Promises|API.Util.Promises]]
   * [[Time|API.Util.Time]]
 * Unity Integration
-  * [[Service Extensions|API.Unity.Service Extensions]]
+  * [[Unity Services|API.Unity.Services]]
   * [[Util Extensions|API.Unity.Util Extensions]]
