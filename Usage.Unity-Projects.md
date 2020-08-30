@@ -1,0 +1,35 @@
+Service Container Lifecycle (Unity)
+=====================
+
+In order to register automatically the services it's recommended to create this static class anywhere in your project, it will run before any scene so it's the perfect entry point for the services to setup:
+
+```csharp
+using UnityEngine;
+using Ju.Services;
+
+public static class Bootstrap
+{
+	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+	private static void Init()
+	{
+		// Core services
+
+		ServiceContainer.RegisterService<IEventBusService, EventBusService>();
+		ServiceContainer.RegisterService<ITaskService, TaskService>();
+		ServiceContainer.RegisterService<ICoroutineService, CoroutineService>();
+		ServiceContainer.RegisterService<IDataService, DataService>();
+
+		// Unity related services
+
+		ServiceContainer.RegisterService<ILogUnityService, LogUnityService>();
+		ServiceContainer.RegisterService<IInputService, InputUnityService>();
+		ServiceContainer.RegisterService<IUnityService, UnityService>();
+
+		// Register your custom services here
+	}
+}
+```
+
+You can rename the class and the method to whatever you want.
+
+**If you don't like this method and you want to control whenever the services get registered**, you can read [[how to do it manually here|Usage.Service Container]] (just keep in mind that the UnityService will fire all the loop events and dispose the Service Container automatically).
