@@ -2,7 +2,7 @@ Services are a great way to have a piece of code **with state** anywhere avaliab
 
 If you don't need state, you may consider using public static classes with static methods instead (functional programming).
 
-In Unity, it's **not** recommended a service handling references or manipulating GameObjects in a scene, use MonoBehaviours for that.
+It's **not** recommended handling references or manipulating GameObjects in a Unity scene, use MonoBehaviours for that.
 
 # IService
 
