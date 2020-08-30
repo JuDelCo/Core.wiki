@@ -20,6 +20,8 @@ If you keep the version in the URL, Unity will download always that version even
 
 Please note that the **minimum** version supported is **Unity 2019.3** or later (it won't work in older versions).
 
+**Important**: [[Follow this steps to finish the setup of your Unity project|Usage.Unity Projects]].
+
 Add shorthands (optional but recommended)
 =====================
 
