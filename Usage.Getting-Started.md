@@ -3,7 +3,7 @@ Install (Native C# Applications)
 
 You can use this package as it is in native C# applications, it will work just fine (all Unity-related code is enclosed using preprocessor directives).
 
-**Important**: [[How to manage the lifecycle of the Service Container in native C# applications|Usage.Native_CSharp_Projects]].
+**Important**: [[How to manage the lifecycle of the Service Container in native C# applications|Usage.Native CSharp Projects]].
 
 Install (Unity)
 =====================
@@ -80,6 +80,6 @@ Now you can use `Log.Debug("foo")` anywhere in your code !
 Next steps
 =====================
 
-Read [[how to use the Service Container|Usage.Service_Container]] and [[how to create your own Services|Usage.Services]].
+Read [[how to use the Service Container|Usage.Service Container]] and [[how to create your own Services|Usage.Services]].
 
-After that, read about the [[LoopUpdate Events|Usage.LoopUpdate_Events]] and about [[LinkHandlers|Usage.LinkHandlers]] and how to use them.
+After that, read about the [[LoopUpdate Events|Usage.LoopUpdate Events]] and about [[LinkHandlers|Usage.LinkHandlers]] and how to use them.
