@@ -1,21 +1,23 @@
 ## Service Container API
 
 ```csharp
-void RegisterService<T>() where T : IService, new();
-void RegisterService<T1, T2>() where T2 : T1, IService, new();
-void RegisterLazyService<T>() where T : IService, new();
-void RegisterLazyService<T1, T2>() where T2 : T1, IService, new();
+void RegisterService<T>() where T : IService;
+void RegisterService<T1, T2>() where T2 : T1, IService;
+void RegisterLazyService<T>() where T : IService;
+void RegisterLazyService<T1, T2>() where T2 : T1, IService;
 void RegisterFactory<T>(Func<T> classConstructor);
 
 T Get<T>();
 
-void UnloadService<T>() where T : IService, new();
+void UnloadService<T>() where T : IService;
 ```
 
 * **`void RegisterService<T>()`**
 * **`void RegisterService<T1, T2>()`**
 
 Register a service in the Service Container. The service will be loaded right away when you get any service for the first time.
+
+The service must implement the empty interface IService.
 
 You can register a service T2 but as the type T1 (T2 must inherit or implement T1) so you can use interfaces or abstract services.
 
@@ -43,13 +45,13 @@ Unloads a service so it won't be available anymore.
 Additionally, you can register multiple services or factories of the same type if you give them a string ID.
 
 ```csharp
-void RegisterService<T>(string id) where T : IService, new();
-void RegisterService<T1, T2>(string id) where T2 : T1, IService, new();
-void RegisterLazyService<T>(string id) where T : IService, new();
-void RegisterLazyService<T1, T2>(string id) where T2 : T1, IService, new();
+void RegisterService<T>(string id) where T : IService;
+void RegisterService<T1, T2>(string id) where T2 : T1, IService;
+void RegisterLazyService<T>(string id) where T : IService;
+void RegisterLazyService<T1, T2>(string id) where T2 : T1, IService;
 void RegisterFactory<T>(string id, Func<T> classConstructor);
 
 T Get<T>(string id);
 
-void UnloadService<T>(string id) where T : IService, new();
+void UnloadService<T>(string id) where T : IService;
 ```
