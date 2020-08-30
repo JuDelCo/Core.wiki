@@ -32,6 +32,10 @@ ServiceContainer.RegisterService<IEventBusService, EventBusService>();
 
 // Get the EventBusService but using the interface IEventBusService
 ServiceContainer.Get<IEventBusService>();
+// Same but using the syntactic sugar (See Getting Started page)
+Core.Get<IEventBusService>();
+// Same, but shorter
+Core.Event
 ```
 
 ### `RegisterLazyService<T>()`
