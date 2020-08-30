@@ -32,6 +32,4 @@ You can rename the class and the method to whatever you want.
 
 ### Alternative (register services manually)
 
-If you want to control whenever the services get registered, read [[how to do it manually here|Usage.Service Container]].
-
-Keep in mind that the UnityService will fire all the loop events and dispose the Service Container automatically.
+You can register the services in your own entry point method to control whenever the services get registered like it's done in [[native C# projects|Usage.Service Container]]. Just keep in mind that the UnityService will fire all the loop events and dispose the Service Container automatically unlike in native C# projects.
