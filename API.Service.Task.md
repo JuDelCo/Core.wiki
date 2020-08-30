@@ -1,5 +1,7 @@
 # ITaskService
 
+This service provides helper methods to do asynchronous tasks.
+
 ```csharp
 void RunOnMainThread(Action action, float delay = 0f);
 
