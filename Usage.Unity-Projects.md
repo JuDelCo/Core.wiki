@@ -13,17 +13,15 @@ public static class Bootstrap
 	private static void Init()
 	{
 		// Core services
-
 		ServiceContainer.RegisterService<IEventBusService, EventBusService>();
 		ServiceContainer.RegisterService<ITaskService, TaskService>();
 		ServiceContainer.RegisterService<ICoroutineService, CoroutineService>();
 		ServiceContainer.RegisterService<IDataService, DataService>();
 
 		// Unity related services
-
 		ServiceContainer.RegisterService<ILogUnityService, LogUnityService>();
-		ServiceContainer.RegisterService<IInputService, InputUnityService>();
 		ServiceContainer.RegisterService<IUnityService, UnityService>();
+		ServiceContainer.RegisterService<IInputService, InputUnityService>();
 
 		// Register your custom services here
 	}
@@ -32,4 +30,8 @@ public static class Bootstrap
 
 You can rename the class and the method to whatever you want.
 
-**If you don't like this method and you want to control whenever the services get registered**, you can read [[how to do it manually here|Usage.Service Container]] (just keep in mind that the UnityService will fire all the loop events and dispose the Service Container automatically).
+### Alternative (register services manually)
+
+If you don't like the previous method and you want to control whenever the services get registered, you can read [[how to do it manually here|Usage.Service Container]].
+
+Keep in mind that the UnityService will fire all the loop events and dispose the Service Container automatically.
