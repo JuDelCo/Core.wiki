@@ -1,0 +1,37 @@
+# ICoroutineService
+
+This service handles coroutines and their lifecycle.
+
+```csharp
+Coroutine StartCoroutine(ILinkHandler handle, IEnumerator routine);
+```
+> _Refs: [[ILinkHandler|Usage.LinkHandlers]]_
+
+### YieldInstructions
+
+This framework provides also some classes to control the flow of your coroutine:
+
+* `TaskWaitUntil`
+* `TaskWaitWhile`
+
+### Usage (Examples)
+
+```csharp
+private void StartCoroutines()
+{
+	Core.Coroutine.CoroutineStart(new ObjectLinkHandler<IService>(this), CustomCoroutine());
+}
+
+private IEnumerator CustomCoroutine()
+{
+	// Yield until the next update tick
+	yield return null;
+
+	// Yield until condition is true
+	yield return new TaskWaitUntil(condition);
+
+	// Yield until condition is false
+	yield return new TaskWaitWhile(condition);
+}
+```
+> _Refs: [[ILinkHandler|Usage.LinkHandlers]]_
