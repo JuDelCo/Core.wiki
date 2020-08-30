@@ -1,29 +1,14 @@
 # JuCore Wiki
 
-* [[Home|Home]]
-* Manual
-  * [[Getting Started|Usage.Getting Started]]
-  * [[Unity Projects|Usage.Unity Projects]]
-  * [[Native C# Projects|Usage.Native CSharp Projects]]
-  * [[Service Container|Usage.Service Container]]
-  * [[Services|Usage.Services]]
-  * [[LoopUpdate Events|Usage.LoopUpdate Events]]
-  * [[LinkHandlers|Usage.LinkHandlers]]
-* Services API Reference
-  * [[Coroutine|API.Service.Coroutine]]
-  * [[Data|API.Service.Coroutine]]
-  * [[EventBus|API.Service.Coroutine]]
-  * [[Input|API.Service.Coroutine]]
-  * [[Log|API.Service.Coroutine]]
-  * [[Task|API.Service.Coroutine]]
-* Util API Reference
-  * [[Color|API.Util.Color]]
-  * [[Extensions|API.Util.Extensions]]
-  * [[FSM|API.Util.FSM]]
-  * [[ObjectPool|API.Util.ObjectPool]]
-  * [[Observables|API.Util.Observables]]
-  * [[Promises|API.Util.Promises]]
-  * [[Time|API.Util.Time]]
-* Unity Integration
-  * [[Service Extensions|API.Unity.Service Extensions]]
-  * [[Util Extensions|API.Unity.Util Extensions]]
+Welcome to the Wiki !
+
+If you are new, jump straight to the [[Getting Started|Usage.Getting Started]] page. You will learn how to setup this package whenever you are using Unity or creating a native C# application.
+
+Don't forget to read [[how to use the Service Container|Usage.Service Container]] and [[how to create your own Services|Usage.Services]].
+
+It's also recommended to read about the [[LoopUpdate Events|Usage.LoopUpdate Events]] and about [[LinkHandlers|Usage.LinkHandlers]] and how to use them.
+
+Finally, you can check the API for the bundled services and util classes. Use the sidebar to navigate !
+
+
+Happy coding !
