@@ -4,7 +4,7 @@ Welcome to the Wiki !
 
 If you are new, jump straight to the [[Getting Started|Usage.Getting Started]] page. You will learn how to setup this package whenever you are using Unity or creating a native C# application.
 
-Don't forget to read [[how to use the Service Container|Usage.Service Container]] and [[how to create your own Services|Usage.Services]].
+Don't forget to read [[how to use the Service Container|Usage.Service Container]] and [[how to create your own custom services|Usage.Services]].
 
 It's also recommended to read about the [[LoopUpdate Events|Usage.LoopUpdate Events]] and about [[LinkHandlers|Usage.LinkHandlers]] and how to use them.
 
