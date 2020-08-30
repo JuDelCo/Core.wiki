@@ -16,7 +16,6 @@ void Notice(string message, params object[] args);
 void Warning(string message, params object[] args);
 void Error(string message, params object[] args);
 ```
-> _Refs: [[IPromise|API.Util.Promises]], [[ILinkHandler|Usage.LinkHandlers]]_
 
 ##### `SetLogLevel(LogLevel logLevel)`
 
