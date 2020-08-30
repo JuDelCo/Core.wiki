@@ -1,7 +1,7 @@
 Service Container Lifecycle
 =====================
 
-**In native C# applications**, you need to ensure the lifecycle of the Service Container and some events (this is all handled by the Unity Service in Unity projects).
+**In native C# applications**, you need to ensure the lifecycle of the Service Container and fire some events (this is all handled by the Unity Service in Unity projects).
 
 ## Start:
 
