@@ -26,7 +26,7 @@ Here is an example where a method named `Update` will be run each time the `Loop
 ```csharp
 private void SubscribeToEvents()
 {
-	ServiceContainer.Get<IEventBusService>().Subscribe<LoopUpdateEvent>(new KeepLinkHandler(), e => Update(e.DeltaTime));
+	Core.Event.Subscribe<LoopUpdateEvent>(new KeepLinkHandler(), e => Update(e.DeltaTime));
 }
 
 private void Update(float deltaTime)
