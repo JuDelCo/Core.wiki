@@ -1,0 +1,38 @@
+# IService Extensions
+
+These extensions can be used inside of a custom service that implements the IService interface.
+
+You only need to add using AAAAA; and you're ready.
+
+```csharp
+void EventSubscribe<T>(Action<T> action);
+void EventSubscribe<T>(Action action);
+void EventSubscribe<T>(Action<T> action, Func<T, bool> filter);
+void EventSubscribe<T>(Action action, Func<T, bool> filter);
+
+Coroutine CoroutineStart(IEnumerator routine);
+
+IPromise WaitUntil(Func<bool> condition);
+IPromise WaitWhile(Func<bool> condition);
+IPromise WaitForSeconds(float delay);
+```
+
+### Usage (Examples)
+
+```csharp
+private void SubscribeEvents()
+{
+	this.EventSubscribe<CustomEvent>(MyEventCallback);
+}
+
+private void StartCoroutine()
+{
+	this.CoroutineStart(CustomCoroutine());
+}
+
+private IPromise DownloadFile()
+{
+	DownloadFile();
+	return this.WaitWhile(() => return !fileIsLoaded);
+}
+```
