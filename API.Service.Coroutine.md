@@ -13,6 +13,8 @@ This framework provides also some classes to control the flow of your coroutine:
 
 * `TaskWaitUntil`
 * `TaskWaitWhile`
+* `TaskWaitForSeconds<T>`
+* `TaskWaitForFrames<T>`
 
 ### Usage (Examples)
 
@@ -32,6 +34,15 @@ private IEnumerator CustomCoroutine()
 
 	// Yield until condition is false
 	yield return new TaskWaitWhile(condition);
+	
+	// Yield for 2 seconds
+	yield return new TaskWaitForSeconds<LoopUpdateEvent>(2f);
+
+	// Yield for 5 frames
+	yield return new TaskWaitForFrames<LoopUpdateEvent>(5);
+
+	// Yield for 12 fixed frames
+	yield return new TaskWaitForFrames<LoopFixedUpdateEvent>(12);
 }
 ```
 > _Refs: [[ILinkHandler|Usage.LinkHandlers]]_
