@@ -1,8 +1,8 @@
 # IService Extensions
 
-These extensions can be used inside of a custom service that implements the IService interface.
+These extensions can be used inside of a custom service that implements the `IService` interface.
 
-You only need to add using AAAAA; and you're ready.
+You only need to add `using Ju.Services.Extensions;` and you're ready.
 
 ```csharp
 void EventSubscribe<T>(Action<T> action);
@@ -36,3 +36,5 @@ private IPromise DownloadFile()
 	return this.WaitWhile(() => return !fileIsLoaded);
 }
 ```
+
+Remember to add `using Ju.Services.Extensions;` at the top of your file.
