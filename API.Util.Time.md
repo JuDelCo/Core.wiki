@@ -27,6 +27,7 @@ Span GetTimeElapsed();
 ```csharp
 void Dispose();
 
+Timer(float seconds);
 Timer(float seconds, Action onCompleted);
 Timer(float seconds, Action onCompleted, Func<bool> updateCondition);
 
@@ -57,6 +58,7 @@ int GetElapsedFrames();
 ```csharp
 void Dispose();
 
+FrameTimer(int frames);
 FrameTimer(int frames, Action onCompleted);
 FrameTimer(int frames, Action onCompleted, Func<bool> updateCondition);
 
