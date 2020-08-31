@@ -1,0 +1,87 @@
+# Clock
+
+```csharp
+void Dispose();
+
+Clock();
+Clock(float elapsedSeconds);
+Clock(Func<bool> updateCondition);
+Clock(float elapsedSeconds, Func<bool> updateCondition);
+
+Span Reset();
+Span GetElapsedTime();
+```
+
+# ClockPrecise
+
+```csharp
+ClockPrecise();
+ClockPrecise(float elapsedSeconds);
+
+Span Reset();
+Span GetTimeElapsed();
+```
+
+# Timer
+
+```csharp
+void Dispose();
+
+Timer(float seconds, Action onCompleted);
+Timer(float seconds, Action onCompleted, Func<bool> updateCondition);
+
+void Reset();
+void Stop();
+
+Span GetDuration();
+Span GetElapsedTime();
+Span GetTimeLeft();
+```
+
+# FrameClock
+
+```csharp
+void Dispose();
+
+FrameClock();
+FrameClock(int elapsedFrames);
+FrameClock(Func<bool> updateCondition);
+FrameClock(int elapsedFrames, Func<bool> updateCondition);
+
+int Reset();
+int GetElapsedFrames();
+```
+
+# FrameTimer
+
+```csharp
+void Dispose();
+
+FrameTimer(int frames, Action onCompleted);
+FrameTimer(int frames, Action onCompleted, Func<bool> updateCondition);
+
+void Reset();
+void Stop();
+
+int GetDuration();
+int GetElapsedFrames();
+int GetFramesLeft();
+```
+
+# Span
+
+```csharp
+float seconds;
+int milliseconds;
+long microseconds;
+```
+
+# Span (Static)
+
+```csharp
+Span zero;
+Span Now();
+Span Seconds(float amount);
+Span Milliseconds(int amount);
+Span Microseconds(long amount);
+```
