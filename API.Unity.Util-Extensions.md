@@ -1,19 +1,38 @@
-### Observable Extensions
+### Behaviour Extensions
 
 ```csharp
+Vector3 GetPosition();
+Vector3 GetLocalPosition();
+Quaternion GetRotation();
+Quaternion GetLocalRotation();
+Vector3 GetScale();
+
+void EventSubscribe<T>(Action<T> action, bool alwaysActive = false);
+void EventSubscribe<T>(Action action, bool alwaysActive = false);
+void EventSubscribe<T>(Action<T> action, Func<T, bool> filter, bool alwaysActive = false);
+void EventSubscribe<T>(Action action, Func<T, bool> filter, bool alwaysActive = false);
+
+Coroutine CoroutineStart(IEnumerator routine, bool alwaysActive = true);
+
+IPromise WaitUntil(Func<bool> condition, bool alwaysActive = false);
+IPromise WaitWhile(Func<bool> condition, bool alwaysActive = false);
+IPromise WaitForSeconds(float delay, bool alwaysActive = false);
+
+Clock<T> NewClock<T>(bool alwaysActive = false);
+Clock<T> NewClock<T>(float elapsedSeconds, bool alwaysActive = false);
+Timer<T> NewTimer<T>(float seconds, Action onCompleted, bool alwaysActive = false);
+FrameTimer<T> NewFrameTimer<T>(int frames, Action onCompleted, bool alwaysActive = false);
 ```
+
+### Color & Color32
+
+Allows implicit and explicit conversion of Color & Color32 structs to and from the Unity ones.
 
 ### Observable Extensions
 
-```csharp
-```
-
-### Observable Extensions
+This method will use a `BehaviourLinkHandler` to subscribe the `Behaviour` to the Observable.
 
 ```csharp
+void Subscribe<T>(Behaviour actor, Action<T> action, bool alwaysActive = false);
 ```
 
-### Observable Extensions
-
-```csharp
-```
