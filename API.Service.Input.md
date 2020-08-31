@@ -125,3 +125,7 @@ float GetAxis(GamepadAxisRaw axis);
 void GetAxisRaw(GamepadAxis axis, out float axisX, out float axisY);
 GamepadAxis FirstPressedAxis();
 ```
+
+### CustomController : IGamepadController
+
+Abstract class, you can implement it to create custom virtual controllers.
