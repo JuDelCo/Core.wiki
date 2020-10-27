@@ -1,4 +1,10 @@
+### Important
+
+Add first `using Ju.Extensions;` so you can use these extension methods.
+
 ### Behaviour Extensions
+
+You can use these on all classes inherited from Behaviour like `MonoBehaviour` or `UIBehaviour`.
 
 ```csharp
 Vector3 GetPosition();
