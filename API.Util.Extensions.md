@@ -1,3 +1,7 @@
+### Important
+
+Add first `using Ju.Extensions;` so you can use these extension methods.
+
 # String Extensions
 
 ```csharp
