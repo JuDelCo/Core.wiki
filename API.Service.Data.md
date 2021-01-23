@@ -22,12 +22,12 @@ IEnumerable<Type> ListGetTypes();
 ### Extensions
 
 ```csharp
-void Set<T>(T obj);
+void Set<T>(T obj, bool overwrite = true);
 T Get<T>();
 void Unset<T>();
 
 void ListAdd<T>(T obj);
-IEnumerable<T> ListGet<T>();
+List<T> ListGet<T>();
 void ListRemove<T>(T obj);
 ```
 
