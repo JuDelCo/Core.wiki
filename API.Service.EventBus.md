@@ -5,18 +5,24 @@ This service provides an event bus. Used by several other services as well.
 ```csharp
 event EventBusServiceFiredEvent OnEventFired;
 
-void Subscribe<T>(ILinkHandler handle, Action<T> action);
-void Fire<T>();
-void Fire<T>(T data);
+void Subscribe<T>(ChannelId channel, ILinkHandler handle, Action<T> action);
+void Fire<T>(ChannelId channel, T data);
 ```
 > _Refs: [[ILinkHandler|Usage.LinkHandlers]]_
 
 ### Extensions
 
 ```csharp
+void Fire<T>(T data);
+void Fire<T>() where T : struct;
+void Fire<T>(ChannelId channel) where T : struct;
+void Subscribe<T>(ILinkHandler handle, Action<T> action);
 void Subscribe<T>(ILinkHandler handle, Action action);
 void Subscribe<T>(ILinkHandler handle, Action<T> action, Func<T, bool> filter);
 void Subscribe<T>(ILinkHandler handle, Action action, Func<T, bool> filter);
+void Subscribe<T>(ChannelId channel, ILinkHandler handle, Action action);
+void Subscribe<T>(ChannelId channel, ILinkHandler handle, Action<T> action, Func<T, bool> filter);
+void Subscribe<T>(ChannelId channel, ILinkHandler handle, Action action, Func<T, bool> filter);
 ```
 > _Refs: [[ILinkHandler|Usage.LinkHandlers]]_
 
