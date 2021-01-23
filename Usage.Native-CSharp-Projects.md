@@ -13,6 +13,9 @@ ServiceContainer.RegisterService<ITaskService, TaskService>();
 ServiceContainer.RegisterService<ICoroutineService, CoroutineService>();
 ServiceContainer.RegisterService<IDataService, DataService>();
 
+// Note: A C# native ITimeService provider is not developed yet, but should be easy implementing your own!
+// ServiceContainer.RegisterService<ITimeService, TimeService>();
+
 // Register your custom services (optional)
 ```
 
