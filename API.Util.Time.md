@@ -24,7 +24,9 @@ Span Reset();
 Span GetTimeElapsed();
 ```
 
-# Timer
+# Timer < T >
+
+where T : ILoopTimeEvent
 
 ```csharp
 void Dispose();
