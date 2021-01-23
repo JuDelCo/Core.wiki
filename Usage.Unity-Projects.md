@@ -20,8 +20,9 @@ public static class Bootstrap
 
 		// Unity related services
 		ServiceContainer.RegisterService<ILogUnityService, LogUnityService>();
-		ServiceContainer.RegisterService<IUnityService, UnityService>();
 		ServiceContainer.RegisterService<IInputService, InputUnityService>();
+		ServiceContainer.RegisterService<ITimeService, UnityTimeService>();
+		ServiceContainer.RegisterService<IUnityService, UnityService>();
 
 		// Register your custom services here
 	}
