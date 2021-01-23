@@ -5,7 +5,7 @@ This service provides a centralized storage of objects. Can be used to store and
 You can also store list of objects of the same type and retrieve all the objects at once.
 
 ```csharp
-void Set<T>(T obj, string id);
+void Set<T>(T obj, string id, bool overwrite = true);
 T Get<T>(string id);
 void Unset<T>(string id);
 IEnumerable<Type> GetTypes();
@@ -14,7 +14,7 @@ event DataServiceListEvent OnListAdd;
 event DataServiceListEvent OnListRemove;
 
 void ListAdd<T>(T obj, string id);
-IEnumerable<T> ListGet<T>(string id);
+List<T> ListGet<T>(string id);
 void ListRemove<T>(T obj, string id);
 IEnumerable<Type> ListGetTypes();
 ```
