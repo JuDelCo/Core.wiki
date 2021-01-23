@@ -16,6 +16,7 @@
   * [[Input|API.Service.Input]]
   * [[Log|API.Service.Log]]
   * [[Task|API.Service.Task]]
+  * [[Time|API.Service.Time]]
   * [[Extensions|API.Service.Extensions]]
 * Util API Reference
   * [[Color|API.Util.Color]]
