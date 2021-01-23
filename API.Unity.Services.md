@@ -13,17 +13,17 @@ The used backend will be selected **automatically** depending on if you have ena
 There are also extension methods provided for easier use in Unity.
 
 ```csharp
-# For IGamepadController
+// For IGamepadController
 Vector2 GetAxisRaw(GamepadAxis axis);
 
-# For IMouseController
+// For IMouseController
 Vector2Int GetPosition();
 Vector2 GetPositionDelta();
 
-# For IInputAction
+// For IInputAction
 Vector2 GetAxisRawValue();
 
-# For IAIInputAction
+// For IAIInputAction
 Set(Vector2 value);
 ```
 
