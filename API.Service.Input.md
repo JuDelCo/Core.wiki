@@ -29,7 +29,9 @@ IEnumerable<IInputAction> Actions;
 IEnumerable<IController> Controllers;
 
 IInputAction AddAction(string actionId);
+IInputAction GetAction(string actionId);
 void RemoveAction(IInputAction action);
+
 void BindController(IController controller);
 void UnbindController(IController controller);
 ```
@@ -44,28 +46,45 @@ event InputServiceActionEvent OnReleased;
 string Id;
 IInputPlayer Player;
 bool Enabled;
+
 IEnumerable<MouseButton> MouseButtonBindings;
 IEnumerable<KeyboardKey> KeyboardKeyBindings;
 IEnumerable<GamepadButton> GamepadButtonBindings;
 IEnumerable<GamepadAxis> GamepadAxisBindings;
 
-void SetEnabled(bool enabled);
 void ResetBindings();
 
-void AddBinding(MouseButton button);
-void AddBinding(KeyboardKey key);
-void AddBinding(GamepadButton button);
+IInputAction AddBinding(MouseButton button);
+IInputAction AddBinding(MouseButton positiveButton, MouseButton negativeButton);
+IInputAction AddBinding(KeyboardKey key);
+IInputAction AddBinding(KeyboardKey positiveKey, KeyboardKey negativeKey);
+IInputAction AddBinding(GamepadButton button);
+IInputAction AddBinding(GamepadButton positiveButton, GamepadButton negativeButton);
 void RemoveBinding(MouseButton button);
 void RemoveBinding(KeyboardKey key);
 void RemoveBinding(GamepadButton button);
 bool IsPressed();
 bool IsHeld();
+float HeldDuration();
 bool IsReleased();
 
-void AddBinding(GamepadAxis axis);
+IInputAction AddBinding(GamepadAxis axis);
 void RemoveBinding(GamepadAxis axis);
 float GetAxisValue();
 void GetAxisRawValue(out float axisX, out float axisY);
+```
+
+### IAIInputAction
+
+```csharp
+string Id;
+
+void ResetState();
+void CheckState(float deltaTime);
+
+void Set(bool value);
+void Set(float value);
+void Set(float valueX, float valueY);
 ```
 
 ### IController
@@ -89,6 +108,9 @@ string GetInputString();
 ### IMouseController : IController
 
 ```csharp
+MouseLockMode LockMode;
+bool Visible;
+
 bool IsAnyButtonPressed();
 bool IsButtonPressed(MouseButton button);
 bool IsButtonHeld(MouseButton button);
@@ -96,11 +118,8 @@ bool IsButtonReleased(MouseButton button);
 
 MouseButton FirstPressedButton();
 void GetPosition(out int mouseX, out int mouseY);
-void GetPositionDelta(out int mouseX, out int mouseY);
+void GetPositionDelta(out float mouseX, out float mouseY);
 float GetWheelDelta();
-
-void SetLockMode(MouseLockMode mode);
-void SetCursorVisible(bool visible);
 ```
 
 ### IGamepadController : IController
@@ -109,7 +128,6 @@ void SetCursorVisible(bool visible);
 bool Enabled;
 float Deadzone;
 
-void SetDeadzone(float deadzone);
 bool IsAnyButtonPressed();
 bool IsButtonPressed(GamepadButton button);
 bool IsButtonPressed(GamepadButtonRaw button);
@@ -128,4 +146,4 @@ GamepadAxis FirstPressedAxis();
 
 ### CustomController : IGamepadController
 
-Abstract class, you can implement it to create custom virtual controllers.
+Abstract virtual class, you can implement it to create custom virtual controllers.
