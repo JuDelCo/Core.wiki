@@ -21,6 +21,13 @@ event UnityServiceQuitRequestedEvent OnApplicationWantsToQuit;
 event UnityServiceQuitEvent OnApplicationQuit;
 ```
 
+It also fires some lifecycle events as well.
+
+```csharp
+UnitySceneLoadedEvent
+UnityApplicationFocusEvent
+```
+
 # IDataService (Extensions)
 
 Extension methods to allow using the `IDataService` with ScriptableObjects
