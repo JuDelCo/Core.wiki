@@ -12,7 +12,8 @@ GetDeterministicHashCode();
 # Bool Extension
 
 ```csharp
-uint ToInt();
+int ToInt();
+uint ToUInt();
 ```
 
 # ICollection Extension
