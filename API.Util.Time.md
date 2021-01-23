@@ -1,4 +1,6 @@
-# Clock
+# Clock < T >
+
+where T : ILoopTimeEvent
 
 ```csharp
 void Dispose();
@@ -39,7 +41,9 @@ Span GetElapsedTime();
 Span GetTimeLeft();
 ```
 
-# FrameClock
+# FrameClock < T >
+
+where T : ILoopEvent
 
 ```csharp
 void Dispose();
@@ -53,7 +57,9 @@ int Reset();
 int GetElapsedFrames();
 ```
 
-# FrameTimer
+# FrameTimer < T >
+
+where T : ILoopEvent
 
 ```csharp
 void Dispose();
