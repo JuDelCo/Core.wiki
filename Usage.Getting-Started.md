@@ -43,6 +43,7 @@ public static class Core
 	public static ITaskService Task =>               ServiceContainer.Get<ITaskService>();
 	public static ICoroutineService Coroutine =>     ServiceContainer.Get<ICoroutineService>();
 	public static IDataService Data =>               ServiceContainer.Get<IDataService>();
+	public static ITimeService Time =>               ServiceContainer.Get<ITimeService>();
 
 	// Note: Comment out if you are using Unity
 	//public static IUnityService Unity =>           ServiceContainer.Get<IUnityService>();
