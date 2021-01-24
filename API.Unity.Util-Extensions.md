@@ -30,6 +30,13 @@ Timer<T> NewTimer<T>(float seconds, Action onCompleted, bool alwaysActive = fals
 FrameTimer<T> NewFrameTimer<T>(int frames, Action onCompleted, bool alwaysActive = false);
 ```
 
+### Layer Mask Extensions
+
+```csharp
+# For GameObject, Collision and Collider classes
+bool IsInLayerMask(LayerMask layerMask);
+```
+
 ### Color & Color32
 
 Allows implicit and explicit conversion of Color & Color32 structs to and from the Unity ones.
