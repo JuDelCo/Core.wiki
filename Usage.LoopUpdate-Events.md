@@ -7,9 +7,10 @@ All these events have a float property called `DeltaTime`.
 ---
 
 #### Normal update (per frame) order of execution:
-> `PreUpdate > Update > [Unity Update] > PostUpdate > [Unity LateUpdate]`
+> `PreUpdate` > `Update` > **Unity Update** > `PostUpdate` > **Unity LateUpdate**
+
 #### Fixed update (per physics tick) order of execution:
-> `PreFixedUpdate > FixedUpdate > [Unity FixedUpdate] > PreCollisionUpdate > [Unity OnTrigger* and OnCollision*] > PostCollisionUpdate > PostFixedUpdate`
+> `PreFixedUpdate` > `FixedUpdate` > **Unity FixedUpdate** > `PreCollisionUpdate` > **Unity OnTrigger&ast;** > **Unity OnCollision&ast;** > `PostCollisionUpdate` > `PostFixedUpdate`
 
 ---
 
