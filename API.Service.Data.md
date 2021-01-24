@@ -31,6 +31,8 @@ List<T> ListGet<T>();
 void ListRemove<T>(T obj);
 ```
 
+---
+
 ##### `GetTypes()`
 
 Get all the object types stored in the service.
