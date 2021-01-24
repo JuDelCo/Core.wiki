@@ -19,6 +19,8 @@ void Warning(string message, params object[] args);
 void Error(string message, params object[] args);
 ```
 
+---
+
 ##### `SetLogLevel(LogLevel logLevel)`
 
 Sets the minimum log level to prevent debug messages (for example) to be processed in production environments.
