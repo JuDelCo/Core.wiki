@@ -33,7 +33,7 @@ FrameTimer<T> NewFrameTimer<T>(int frames, Action onCompleted, bool alwaysActive
 ### Layer Mask Extensions
 
 ```csharp
-# For GameObject, Collision and Collider classes
+// For GameObject, Collision and Collider classes
 bool IsInLayerMask(LayerMask layerMask);
 ```
 
