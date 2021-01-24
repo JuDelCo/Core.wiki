@@ -32,4 +32,5 @@ void Subscribe<T>(byte channel, ILinkHandler handle, Action action, Func<T, bool
 
 The action callback won't be run if the **filter** returns false.
 
-Useful to filter events if the value of its payload doesn't meet your requirements. Alternatively you can use channels (will be faster).
+Useful to filter events if the value of its payload doesn't meet your requirements.
+Alternatively you can use channels (will be faster).
