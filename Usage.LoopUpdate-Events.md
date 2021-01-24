@@ -4,6 +4,15 @@ In order to provide callbacks of the most common loop events (update, fixed upda
 
 All these events have a float property called `DeltaTime`.
 
+---
+
+#### Normal update order of execution:
+> `PreUpdate -> Update -> [Unity Update] -> PostUpdate`
+#### Fixed update (physics) order of execution:
+> `PreFixedUpdate -> FixedUpdate -> [Unity FixedUpdate] -> PreCollisionUpdate -> [Unity OnCollison* and OnTrigger*] -> PostCollisionUpdate -> PostFixedUpdate`
+
+---
+
 ### `LoopPreUpdateEvent`
 
 It will be called before the `LoopUpdateEvent`. Useful for early logic that you need to ensure that will be run **before the Update**.
@@ -17,9 +26,25 @@ The most common event. Useful for any code that needs to be run **every tick** o
 It will be called after the `LoopUpdateEvent`. Useful for late logic that you need to ensure that will be run **after the Update**.
 In Unity, this is equivalent to `LateUpdate` in MonoBehaviours.
 
+### `LoopPreFixedUpdateEvent`
+
+It will be called before the `LoopFixedUpdateEvent`. Useful for early logic that you need to ensure that will be run **before the FixedUpdate**.
+
 ### `LoopFixedUpdateEvent`
 
 The second most common event. Useful for any code that needs to be run every tick with the **same frequency**. Heavy code that doesn't need to run every normal tick like physics or pathfinding usually goes here.
+
+### `LoopPreCollisionUpdateEvent`
+
+It will be called just after the `LoopFixedUpdateEvent` and before the `LoopPostCollisionUpdateEvent`. Useful for logic that needs to be run **after the FixedUpdate logic but just before the OnCollision and OnTrigger events**.
+
+### `LoopPostCollisionUpdateEvent`
+
+It will be called after the `LoopPreCollisionUpdateEvent` and before the `LoopPostFixedUpdateEvent`. Useful for late logic that you need to ensure that will be run **after the OnCollision and OnTrigger events but before the PostFixedUpdate event**.
+
+### `LoopPostFixedUpdateEvent`
+
+It will be called after the `LoopFixedUpdateEvent`. Useful for late logic that you need to ensure that will be run **after the FixedUpdate, PreCollision and PostCollision events**.
 
 # Usage
 
