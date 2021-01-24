@@ -30,7 +30,7 @@ Timer<T> NewTimer<T>(float seconds, Action onCompleted, bool alwaysActive = fals
 FrameTimer<T> NewFrameTimer<T>(int frames, Action onCompleted, bool alwaysActive = false);
 ```
 
-### Layer Mask Extensions
+### LayerMask Extensions
 
 ```csharp
 // For GameObject, Collision and Collider classes
