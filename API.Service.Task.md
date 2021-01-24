@@ -11,6 +11,8 @@ IPromise WaitForSeconds(ILinkHandler handle, float delay);
 ```
 > _Refs: [[IPromise|API.Util.Promises]], [[ILinkHandler|Usage.LinkHandlers]]_
 
+---
+
 ##### `RunOnMainThread(Action action, float delay = 0f)`
 
 Runs the action (with an optional delay) in the next update loop event in the main thread.
