@@ -32,22 +32,24 @@ using Ju.Services;
 
 public static class Core
 {
-	public static T Get<T>() =>                      ServiceContainer.Get<T>();
-	public static T Get<T>(string id) =>             ServiceContainer.Get<T>(id);
+	public static T Get<T>() =>                                  ServiceContainer.Get<T>();
+	public static T Get<T>(string id) =>                         ServiceContainer.Get<T>(id);
 
-	public static void Fire<T>() where T : struct => ServiceContainer.Get<IEventBusService>().Fire<T>();
-	public static void Fire<T>(T msg) =>             ServiceContainer.Get<IEventBusService>().Fire(msg);
+	public static void Fire<T>() where T : struct =>             ServiceContainer.Get<IEventBusService>().Fire<T>();
+	public static void Fire<T>(T data) =>                        ServiceContainer.Get<IEventBusService>().Fire(data);
+	public static void Fire<T>(byte channel) where T : struct => ServiceContainer.Get<IEventBusService>().Fire<T>(channel);
+	public static void Fire<T>(byte channel, T data) =>          ServiceContainer.Get<IEventBusService>().Fire(channel, data);
 
-	public static ILogService Log =>                 ServiceContainer.Get<ILogService>();
-	public static IEventBusService Event =>          ServiceContainer.Get<IEventBusService>();
-	public static ITaskService Task =>               ServiceContainer.Get<ITaskService>();
-	public static ICoroutineService Coroutine =>     ServiceContainer.Get<ICoroutineService>();
-	public static IDataService Data =>               ServiceContainer.Get<IDataService>();
-	public static ITimeService Time =>               ServiceContainer.Get<ITimeService>();
+	public static ILogService Log =>                             ServiceContainer.Get<ILogService>();
+	public static IEventBusService Event =>                      ServiceContainer.Get<IEventBusService>();
+	public static ITaskService Task =>                           ServiceContainer.Get<ITaskService>();
+	public static ICoroutineService Coroutine =>                 ServiceContainer.Get<ICoroutineService>();
+	public static IDataService Data =>                           ServiceContainer.Get<IDataService>();
+	public static ITimeService Time =>                           ServiceContainer.Get<ITimeService>();
 
 	// Note: Comment out if you are using Unity
-	//public static IUnityService Unity =>           ServiceContainer.Get<IUnityService>();
-	//public static IInputService Input =>           ServiceContainer.Get<IInputService>();
+	//public static IUnityService Unity =>                       ServiceContainer.Get<IUnityService>();
+	//public static IInputService Input =>                       ServiceContainer.Get<IInputService>();
 
 	// ... add more shorthands as you need
 }
