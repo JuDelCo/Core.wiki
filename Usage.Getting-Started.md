@@ -35,11 +35,6 @@ public static class Core
 	public static T Get<T>() =>                                  ServiceContainer.Get<T>();
 	public static T Get<T>(string id) =>                         ServiceContainer.Get<T>(id);
 
-	public static void Fire<T>() where T : struct =>             ServiceContainer.Get<IEventBusService>().Fire<T>();
-	public static void Fire<T>(T data) =>                        ServiceContainer.Get<IEventBusService>().Fire(data);
-	public static void Fire<T>(byte channel) where T : struct => ServiceContainer.Get<IEventBusService>().Fire<T>(channel);
-	public static void Fire<T>(byte channel, T data) =>          ServiceContainer.Get<IEventBusService>().Fire(channel, data);
-
 	public static ILogService Log =>                             ServiceContainer.Get<ILogService>();
 	public static IEventBusService Event =>                      ServiceContainer.Get<IEventBusService>();
 	public static ITaskService Task =>                           ServiceContainer.Get<ITaskService>();
@@ -59,7 +54,7 @@ Now you can use anywhere a static class named `Core` (you can rename it as you l
 
 ```csharp
 // Fire damage event
-Core.Fire<DamageEvent>();
+Core.Event.Fire<DamageEvent>();
 
 // Check if Space key is held
 Core.Input.Keyboard.IsKeyHeld(KeyboardKey.Space); 
