@@ -29,12 +29,12 @@ During the update loop of your application you need to fire events so some Servi
 
 ```csharp
 // Update loop
-Core.Fire(new LoopPreUpdateEvent(deltaTime));
-Core.Fire(new LoopUpdateEvent(deltaTime));
-Core.Fire(new LoopPostUpdateEvent(deltaTime));
+Core.Event.Fire(new LoopPreUpdateEvent(deltaTime));
+Core.Event.Fire(new LoopUpdateEvent(deltaTime));
+Core.Event.Fire(new LoopPostUpdateEvent(deltaTime));
 
 // Fixed update loop
-Core.Fire(new LoopFixedUpdateEvent(fixedDeltaTime));
+Core.Event.Fire(new LoopFixedUpdateEvent(fixedDeltaTime));
 ```
 
 ## Dispose
