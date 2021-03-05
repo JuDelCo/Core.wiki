@@ -40,7 +40,7 @@ Core.Event
 
 ### `RegisterLazyService<T>()`
 
-This works the same as the previous methods but the service won't load **until** you get it for the first time using `Get`.
+This works the same as the previous method but the service won't load **until** you get it for the first time using `Get`.
 
 ### `RegisterFactory<T>(Func<T> classConstructor)`
 
