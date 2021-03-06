@@ -23,6 +23,11 @@ IPromise WaitForSeconds(float seconds);
 IPromise WaitForTicks<T>(int ticks) where T : ILoopEvent;
 IPromise WaitForNextUpdate();
 IPromise WaitForNextFixedUpdate();
+
+IClock NewClock<T>() where T : ILoopTimeEvent;
+IClock NewClock<T>(float elapsedSeconds) where T : ILoopTimeEvent;
+ITimer NewTimer<T>(float seconds, Action onCompleted) where T : ILoopTimeEvent;
+IFrameTimer NewFrameTimer<T>(int frames, Action onCompleted) where T : ILoopEvent;
 ```
 
 ### Usage (Examples)
