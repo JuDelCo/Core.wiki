@@ -1,4 +1,4 @@
-# Clock < T >
+# Clock < T > : IClock
 
 where T : ILoopTimeEvent
 
@@ -14,7 +14,7 @@ Span Reset();
 Span GetElapsedTime();
 ```
 
-# ClockPrecise
+# ClockPrecise : IClock
 
 ```csharp
 ClockPrecise();
@@ -24,7 +24,7 @@ Span Reset();
 Span GetTimeElapsed();
 ```
 
-# Timer < T >
+# Timer < T > : ITimer
 
 where T : ILoopTimeEvent
 
@@ -43,7 +43,7 @@ Span GetElapsedTime();
 Span GetTimeLeft();
 ```
 
-# FrameClock < T >
+# FrameClock < T > : IFrameClock
 
 where T : ILoopEvent
 
@@ -59,7 +59,7 @@ int Reset();
 int GetElapsedFrames();
 ```
 
-# FrameTimer < T >
+# FrameTimer < T > : IFrameTimer
 
 where T : ILoopEvent
 
