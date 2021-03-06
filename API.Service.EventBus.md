@@ -56,7 +56,7 @@ void ClearSticky<T>();
 
 ---
 
-##### `Subscribe<T>(byte channel, ILinkHandler handle, Action<T> action, Func<T, bool> filter, int priority = 0)`
+##### `void Subscribe<T>(byte channel, ILinkHandler handle, Action<T> action, Func<T, bool> filter, int priority = 0)`
 
 Subscribe for events in the specified **channel**. For methods without this parameter the default channel is 0.
 
@@ -64,3 +64,47 @@ The action callback won't be run if the **filter** returns false. Useful to filt
 
 Subscribers will be called in order sorted by the priority parameter (positive values will be called first). If the priority value is the same they will be called in the order they subscribed.
 
+
+
+
+##### `void Fire<T>(byte channel, T data)`
+
+Fires an event in the specified **channel**. For methods without this parameter the default channel is 0.
+
+##### `void FireAsync<T>(byte channel, T data)`
+
+Fires an asynchronous event in the specified **channel**. For methods without this parameter the default channel is 0.
+
+All async events will enqueue and will be fired in the next [[LoopPostUpdateEvent|Usage.LoopUpdate-Events]] tick.
+
+##### `void FireSticky<T>(byte channel, T data)`
+
+Fires a sticky event in the specified **channel**. For methods without this parameter the default channel is 0.
+
+The data of the last sticky event will be cached (per event type) and all new subscribers will receive automatically an event with that data when they subscribe.
+
+##### `void FireStickyAsync<T>(byte channel, T data)`
+
+Fires an asynchronous sticky event in the specified **channel**. For methods without this parameter the default channel is 0.
+
+All async events will enqueue and will be fired in the next [[LoopPostUpdateEvent|Usage.LoopUpdate-Events]] tick.
+
+The data of the last sticky event will be cached (per event type) and all new subscribers will receive automatically an event with that data when they subscribe.
+
+##### `T GetSticky<T>(byte channel)`
+
+Gets the data of the last sticky event fired on that **channel**. For methods without this parameter the default channel is 0.
+
+##### `void ClearSticky<T>(byte channel)`
+
+Clears the data of the last sticky event fired on that **channel**. For methods without this parameter the default channel is 0.
+
+##### `void ClearAllSticky()`
+
+Clears all sticky data for all channels.
+
+##### `void StopCurrentEventPropagation()`
+
+Stops the current event propagation.
+
+For example if you have multiple subscribers to handle a close app event, if one of those subscribers calls this method the event won't be fired in the remaining subscribers.
