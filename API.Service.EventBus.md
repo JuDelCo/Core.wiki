@@ -7,8 +7,19 @@ You can use channels to control the events that will be fired to the subscribers
 ```csharp
 event EventBusServiceFiredEvent OnEventFired;
 
-void Subscribe<T>(byte channel, ILinkHandler handle, Action<T> action);
+void Subscribe<T>(byte channel, ILinkHandler handle, Action<T> action, int priority = 0);
+
 void Fire<T>(byte channel, T data);
+void FireAsync<T>(byte channel, T data);
+
+void FireSticky<T>(byte channel, T data);
+void FireStickyAsync<T>(byte channel, T data);
+
+T GetSticky<T>(byte channel);
+void ClearSticky<T>(byte channel);
+void ClearAllSticky();
+
+void StopCurrentEventPropagation();
 ```
 > _Refs: [[ILinkHandler|Usage.LinkHandlers]]_
 
