@@ -12,6 +12,13 @@ IPromise WaitForTicks(ILinkHandler handle, int ticks) where T : ILoopEvent;
 ```
 > _Refs: [[IPromise|API.Util.Promises]], [[ILinkHandler|Usage.LinkHandlers]], [[ILoopTimeEvent|Usage.LoopUpdate-Events]], [[ILoopEvent|Usage.LoopUpdate-Events]]_
 
+### Extensions
+
+```csharp
+IPromise WaitForNextUpdate(ILinkHandler handle);
+IPromise WaitForNextFixedUpdate(ILinkHandler handle);
+```
+
 ---
 
 ##### `RunOnMainThread(Action action, float delay = 0f)`
@@ -35,3 +42,11 @@ Waits an amount of time (seconds) and then resolves the returned promise.
 ##### `IPromise WaitForTicks(ILinkHandler handle, int ticks)`
 
 Waits an amount of frames (ticks) and then resolves the returned promise.
+
+##### `IPromise WaitForNextUpdate(ILinkHandler handle)`
+
+Waits until next update and then resolves the returned promise.
+
+##### `IPromise WaitForNextFixedUpdate(ILinkHandler handle)`
+
+Waits until next fixed update and then resolves the returned promise.
