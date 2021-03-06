@@ -45,8 +45,11 @@ void ClearSticky<T>();
 
 ---
 
-##### `Subscribe<T>(ILinkHandler handle, Action<T> action, Func<T, bool> filter)`
+##### `Subscribe<T>(byte channel, ILinkHandler handle, Action<T> action, Func<T, bool> filter, int priority = 0)`
 
-The action callback won't be run if the **filter** returns false. Useful to filter events if the value of its payload doesn't meet your requirements.
+Subscribe for events in the specified **channel**. For methods without this parameter the default channel is 0.
 
-Alternatively you can use channels (will be faster).
+The action callback won't be run if the **filter** returns false. Useful to filter events if its payload data doesn't meet your requirements.
+
+Subscribers will be called in order sorted by the priority parameter (positive values will be called first). If the priority value is the same they will be called in the order they subscribed.
+
