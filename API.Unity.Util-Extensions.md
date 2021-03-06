@@ -22,7 +22,7 @@ Coroutine CoroutineStart(IEnumerator routine, bool alwaysActive = true);
 
 IPromise WaitUntil(Func<bool> condition, bool alwaysActive = false);
 IPromise WaitWhile(Func<bool> condition, bool alwaysActive = false);
-IPromise WaitForSeconds(float delay, bool alwaysActive = false);
+IPromise WaitForSeconds(float seconds, bool alwaysActive = false);
 
 Clock<T> NewClock<T>(bool alwaysActive = false);
 Clock<T> NewClock<T>(float elapsedSeconds, bool alwaysActive = false);
