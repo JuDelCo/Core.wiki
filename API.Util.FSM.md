@@ -61,10 +61,10 @@ IPromise WaitForTicks<T>(int ticks) where T : ILoopEvent;
 IPromise WaitForNextUpdate();
 IPromise WaitForNextFixedUpdate();
 
-Clock<T> NewClock<T>() where T : ILoopTimeEvent;
-Clock<T> NewClock<T>(float elapsedSeconds) where T : ILoopTimeEvent;
-Timer<T> NewTimer<T>(float seconds, Action onCompleted) where T : ILoopTimeEvent;
-FrameTimer<T> NewFrameTimer<T>(int frames, Action onCompleted) where T : ILoopEvent;
+IClock NewClock<T>() where T : ILoopTimeEvent;
+IClock NewClock<T>(float elapsedSeconds) where T : ILoopTimeEvent;
+ITimer NewTimer<T>(float seconds, Action onCompleted) where T : ILoopTimeEvent;
+IFrameTimer NewFrameTimer<T>(int frames, Action onCompleted) where T : ILoopEvent;
 ```
 
 # SimpleFSM
