@@ -13,21 +13,29 @@ Quaternion GetRotation();
 Quaternion GetLocalRotation();
 Vector3 GetScale();
 
-void EventSubscribe<T>(Action<T> action, bool alwaysActive = false);
-void EventSubscribe<T>(Action action, bool alwaysActive = false);
-void EventSubscribe<T>(Action<T> action, Func<T, bool> filter, bool alwaysActive = false);
-void EventSubscribe<T>(Action action, Func<T, bool> filter, bool alwaysActive = false);
+void EventSubscribe<T>(Action<T> action, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(Action action, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(Action<T> action, Func<T, bool> filter, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(Action action, Func<T, bool> filter, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(byte channel, Action<T> action, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(byte channel, Action action, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(byte channel, Action<T> action, Func<T, bool> filter, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(byte channel, Action action, Func<T, bool> filter, int priority = 0, bool alwaysActive = false);
 
 Coroutine CoroutineStart(IEnumerator routine, bool alwaysActive = true);
 
 IPromise WaitUntil(Func<bool> condition, bool alwaysActive = false);
 IPromise WaitWhile(Func<bool> condition, bool alwaysActive = false);
+IPromise WaitForSeconds<T>(float seconds, bool alwaysActive = false) where T : ILoopTimeEvent;
 IPromise WaitForSeconds(float seconds, bool alwaysActive = false);
+IPromise WaitForTicks<T>(int ticks, bool alwaysActive = false) where T : ILoopEvent;
+IPromise WaitForNextUpdate(bool alwaysActive = false);
+IPromise WaitForNextFixedUpdate(bool alwaysActive = false);
 
-Clock<T> NewClock<T>(bool alwaysActive = false);
-Clock<T> NewClock<T>(float elapsedSeconds, bool alwaysActive = false);
-Timer<T> NewTimer<T>(float seconds, Action onCompleted, bool alwaysActive = false);
-FrameTimer<T> NewFrameTimer<T>(int frames, Action onCompleted, bool alwaysActive = false);
+Clock<T> NewClock<T>(bool alwaysActive = false) where T : ILoopTimeEvent;
+Clock<T> NewClock<T>(float elapsedSeconds, bool alwaysActive = false) where T : ILoopTimeEvent;
+Timer<T> NewTimer<T>(float seconds, Action onCompleted, bool alwaysActive = false) where T : ILoopTimeEvent;
+FrameTimer<T> NewFrameTimer<T>(int frames, Action onCompleted, bool alwaysActive = false) where T : ILoopEvent;
 ```
 
 ### LayerMask Extensions
