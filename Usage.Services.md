@@ -23,7 +23,7 @@ But there are two special interfaces (that implement `IService` as well) that ca
 # IServiceLoad
 
 ```csharp
-void Setup();
+void Load();
 ```
 
 The `IServiceLoad` interface provides one method that will be called when the service is created (**when** will depend of how it was registered, you can learn more about the Service Container [[here|Usage.Service-Container]]).
@@ -33,7 +33,7 @@ public class MyCustomService : IServiceLoad
 {
 	private IMyOtherCustomService otherService;
 
-	public void Setup()
+	public void Load()
 	{
 		// Initialize your service.
 
@@ -103,13 +103,13 @@ public class MyCustomService : IMyCustomService
 
 	private IMyOtherCustomService otherService;
 
-	public void Setup()
+	public void Load()
 	{
 		// Initialize your service.
 
 		// Get and cache other service references (after initialization).
 		otherService = Core.Get<IMyOtherCustomService>();
-		OnLogDebug("MyCustomService Setup");
+		OnLogDebug("MyCustomService Load");
 	}
 
 	public void Unload()
