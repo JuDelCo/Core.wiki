@@ -51,7 +51,7 @@ Coroutine CoroutineStart(IEnumerator routine);
 
 IPromise WaitUntil(Func<bool> condition);
 IPromise WaitWhile(Func<bool> condition);
-IPromise WaitForSeconds(float delay);
+IPromise WaitForSeconds(float seconds);
 
 Clock<T> NewClock<T>() where T : ILoopTimeEvent;
 Clock<T> NewClock<T>(float elapsedSeconds) where T : ILoopTimeEvent;
