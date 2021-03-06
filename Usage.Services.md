@@ -1,8 +1,8 @@
 Services are a great way to have a piece of code **with state** anywhere avaliable.
 
-If you don't need state, you may consider using public static classes with static methods instead (functional programming).
+If you don't need state, you may consider using extension methods instead (functional programming).
 
-It's **not** recommended handling references or manipulating GameObjects in a Unity scene, use MonoBehaviours for that.
+It's **not** recommended for handling references or manipulating GameObjects in a Unity scene, use MonoBehaviours for that.
 
 # IService
 
@@ -24,14 +24,9 @@ But there are two special interfaces (that implement `IService` as well) that ca
 
 ```csharp
 void Setup();
-void Start();
 ```
 
-The `IServiceLoad` interface provides two methods that will be called when the service is created depending of how it was registered (you can learn more about the Service Container [[here|Usage.Service-Container]]).
-
-The method `Setup` will be called first and you can use it to initialize any internal dependency or state on your service. But **you mustn't get references to other services here**.
-
-The method `Start` will be called just **after** the `Setup` method was called for all services implementing the `IServiceLoad` interface. You can use it to get and cache other services references if you need, as they will be loaded and ready. This prevents circular dependencies.
+The `IServiceLoad` interface provides one method that will be called when the service is created (**when** will depend of how it was registered, you can learn more about the Service Container [[here|Usage.Service-Container]]).
 
 ```csharp
 public class MyCustomService : IServiceLoad
@@ -41,11 +36,8 @@ public class MyCustomService : IServiceLoad
 	public void Setup()
 	{
 		// Initialize your service.
-	}
 
-	public void Start()
-	{
-		// Get and cache other service references.
+		// Get and cache other service references (after initialization).
 		otherService = Core.Get<IMyOtherCustomService>();
 	}
 
@@ -55,6 +47,8 @@ public class MyCustomService : IServiceLoad
 	}
 }
 ```
+
+Just make sure that the service is fully initialized before getting other service references. That will prevent circular dependencies (if any) related problems.
 
 # IServiceUnload
 
@@ -112,14 +106,10 @@ public class MyCustomService : IMyCustomService
 	public void Setup()
 	{
 		// Initialize your service.
-		OnLogDebug("MyCustomService Setup");
-	}
 
-	public void Start()
-	{
-		// Get and cache other service references.
+		// Get and cache other service references (after initialization).
 		otherService = Core.Get<IMyOtherCustomService>();
-		OnLogDebug("MyCustomService Start");
+		OnLogDebug("MyCustomService Setup");
 	}
 
 	public void Unload()
