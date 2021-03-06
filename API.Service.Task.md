@@ -7,9 +7,10 @@ void RunOnMainThread(Action action, float delay = 0f);
 
 IPromise WaitUntil(ILinkHandler handle, Func<bool> condition);
 IPromise WaitWhile(ILinkHandler handle, Func<bool> condition);
-IPromise WaitForSeconds(ILinkHandler handle, float delay);
+IPromise WaitForSeconds(ILinkHandler handle, float seconds) where T : ILoopTimeEvent;
+IPromise WaitForTicks(ILinkHandler handle, int ticks) where T : ILoopEvent;
 ```
-> _Refs: [[IPromise|API.Util.Promises]], [[ILinkHandler|Usage.LinkHandlers]]_
+> _Refs: [[IPromise|API.Util.Promises]], [[ILinkHandler|Usage.LinkHandlers]], [[ILoopTimeEvent|Usage.LoopUpdate-Events]], [[ILoopEvent|Usage.LoopUpdate-Events]]_
 
 ---
 
@@ -27,6 +28,10 @@ Waits until the condition is true to resolve the returned promise.
 
 Waits until the condition is false to resolve the returned promise.
 
-##### `IPromise WaitForSeconds(ILinkHandler handle, float delay)`
+##### `IPromise WaitForSeconds(ILinkHandler handle, float seconds)`
 
-Waits an amount of time (delay) and then resolves the returned promise.
+Waits an amount of time (seconds) and then resolves the returned promise.
+
+##### `IPromise WaitForTicks(ILinkHandler handle, int ticks)`
+
+Waits an amount of frames (ticks) and then resolves the returned promise.
