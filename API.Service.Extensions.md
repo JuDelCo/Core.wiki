@@ -14,7 +14,7 @@ Coroutine CoroutineStart(IEnumerator routine);
 
 IPromise WaitUntil(Func<bool> condition);
 IPromise WaitWhile(Func<bool> condition);
-IPromise WaitForSeconds(float delay);
+IPromise WaitForSeconds(float seconds);
 ```
 
 ### Usage (Examples)
