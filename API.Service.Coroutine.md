@@ -13,6 +13,8 @@ This framework provides also some classes to control the flow of your coroutine:
 
 * `TaskWaitUntil`
 * `TaskWaitWhile`
+* `TaskWaitForNextUpdate`
+* `TaskWaitForNextFixedUpdate`
 * `TaskWaitForSeconds<T>`
 * `TaskWaitForFrames<T>`
 
@@ -34,7 +36,13 @@ private IEnumerator CustomCoroutine()
 
 	// Yield until condition is false
 	yield return new TaskWaitWhile(condition);
-	
+
+	// Yield until next update
+	yield return new TaskWaitForNextUpdate();
+
+	// Yield until next fixed update
+	yield return new TaskWaitForNextFixedUpdate();
+
 	// Yield for 2 seconds
 	yield return new TaskWaitForSeconds<LoopUpdateEvent>(2f);
 
