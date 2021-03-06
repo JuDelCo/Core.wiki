@@ -32,10 +32,10 @@ IPromise WaitForTicks<T>(int ticks, bool alwaysActive = false) where T : ILoopEv
 IPromise WaitForNextUpdate(bool alwaysActive = false);
 IPromise WaitForNextFixedUpdate(bool alwaysActive = false);
 
-Clock<T> NewClock<T>(bool alwaysActive = false) where T : ILoopTimeEvent;
-Clock<T> NewClock<T>(float elapsedSeconds, bool alwaysActive = false) where T : ILoopTimeEvent;
-Timer<T> NewTimer<T>(float seconds, Action onCompleted, bool alwaysActive = false) where T : ILoopTimeEvent;
-FrameTimer<T> NewFrameTimer<T>(int frames, Action onCompleted, bool alwaysActive = false) where T : ILoopEvent;
+IClock NewClock<T>(bool alwaysActive = false) where T : ILoopTimeEvent;
+IClock NewClock<T>(float elapsedSeconds, bool alwaysActive = false) where T : ILoopTimeEvent;
+ITimer NewTimer<T>(float seconds, Action onCompleted, bool alwaysActive = false) where T : ILoopTimeEvent;
+IFrameTimer NewFrameTimer<T>(int frames, Action onCompleted, bool alwaysActive = false) where T : ILoopEvent;
 ```
 
 ### LayerMask Extensions
