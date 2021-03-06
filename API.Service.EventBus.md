@@ -15,16 +15,31 @@ void Fire<T>(byte channel, T data);
 ### Extensions
 
 ```csharp
+void Subscribe<T>(ILinkHandler handle, Action<T> action, int priority = 0);
+void Subscribe<T>(ILinkHandler handle, Action action, int priority = 0);
+void Subscribe<T>(ILinkHandler handle, Action<T> action, Func<T, bool> filter, int priority = 0);
+void Subscribe<T>(ILinkHandler handle, Action action, Func<T, bool> filter, int priority = 0);
+void Subscribe<T>(byte channel, ILinkHandler handle, Action<T> action, int priority = 0);
+void Subscribe<T>(byte channel, ILinkHandler handle, Action action, int priority = 0);
+void Subscribe<T>(byte channel, ILinkHandler handle, Action<T> action, Func<T, bool> filter, int priority = 0);
+void Subscribe<T>(byte channel, ILinkHandler handle, Action action, Func<T, bool> filter, int priority = 0);
+
 void Fire<T>(T data);
 void Fire<T>() where T : struct;
 void Fire<T>(byte channel) where T : struct;
-void Subscribe<T>(ILinkHandler handle, Action<T> action);
-void Subscribe<T>(ILinkHandler handle, Action action);
-void Subscribe<T>(ILinkHandler handle, Action<T> action, Func<T, bool> filter);
-void Subscribe<T>(ILinkHandler handle, Action action, Func<T, bool> filter);
-void Subscribe<T>(byte channel, ILinkHandler handle, Action action);
-void Subscribe<T>(byte channel, ILinkHandler handle, Action<T> action, Func<T, bool> filter);
-void Subscribe<T>(byte channel, ILinkHandler handle, Action action, Func<T, bool> filter);
+void FireAsync<T>(T data);
+void FireAsync<T>() where T : struct;
+void FireAsync<T>(byte channel) where T : struct;
+
+void FireSticky<T>(T data);
+void FireSticky<T>() where T : struct;
+void FireSticky<T>(byte channel) where T : struct;
+void FireStickyAsync<T>(T data);
+void FireStickyAsync<T>() where T : struct;
+void FireStickyAsync<T>(byte channel) where T : struct;
+
+T GetSticky<T>();
+void ClearSticky<T>();
 ```
 > _Refs: [[ILinkHandler|Usage.LinkHandlers]]_
 
