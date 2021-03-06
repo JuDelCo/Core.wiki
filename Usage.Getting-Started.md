@@ -77,6 +77,8 @@ public static class Log
 
 Now you can use `Log.Debug("foo")` anywhere in your code !
 
+**Note**: Consider caching the service references in a private variable if you need to use the service a lot.
+
 Next steps
 =====================
 
