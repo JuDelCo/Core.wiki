@@ -23,6 +23,7 @@ public static class Bootstrap
 		ServiceContainer.RegisterService<IInputService, InputUnityService>();
 		ServiceContainer.RegisterService<ITimeService, UnityTimeService>();
 		ServiceContainer.RegisterService<IUnityService, UnityService>();
+		ServiceContainer.RegisterService<IPrefabPoolService, PrefabPoolService>();
 
 		// Register your custom services here
 	}
