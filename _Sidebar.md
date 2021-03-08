@@ -24,6 +24,7 @@
   * [[ObjectPool|API.Util.ObjectPool]]
   * [[Observables|API.Util.Observables]]
   * [[Promises|API.Util.Promises]]
+  * [[Random|API.Util.Random]]
   * [[Time|API.Util.Time]]
   * [[Extensions|API.Util.Extensions]]
 * Unity Integration
