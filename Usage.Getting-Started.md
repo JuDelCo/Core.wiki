@@ -67,11 +67,11 @@ And since the ```Log``` service usage is very common, you can even use an additi
 ```csharp
 public static class Log
 {
-	public static void Debug(string msg, params object[] args) =>   Core.Log.Debug(msg, args);
-	public static void Info(string msg, params object[] args) =>    Core.Log.Info(msg, args);
-	public static void Notice(string msg, params object[] args) =>  Core.Log.Notice(msg, args);
-	public static void Warning(string msg, params object[] args) => Core.Log.Warning(msg, args);
-	public static void Error(string msg, params object[] args) =>   Core.Log.Error(msg, args);
+	public static void Debug(object msg, params object[] args) =>   Core.Log.Debug(msg.ToString(), args);
+	public static void Info(object msg, params object[] args) =>    Core.Log.Info(msg.ToString(), args);
+	public static void Notice(object msg, params object[] args) =>  Core.Log.Notice(msg.ToString(), args);
+	public static void Warning(object msg, params object[] args) => Core.Log.Warning(msg.ToString(), args);
+	public static void Error(object msg, params object[] args) =>   Core.Log.Error(msg.ToString(), args);
 }
 ```
 
