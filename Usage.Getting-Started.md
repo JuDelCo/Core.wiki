@@ -45,6 +45,7 @@ public static class Core
 	// Note: Comment out if you are using Unity
 	//public static IUnityService Unity =>                       ServiceContainer.Get<IUnityService>();
 	//public static IInputService Input =>                       ServiceContainer.Get<IInputService>();
+	//public static IPrefabPoolService Pool =>                   ServiceContainer.Get<IPrefabPoolService>();
 
 	// ... add more shorthands as you need
 }
