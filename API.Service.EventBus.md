@@ -64,7 +64,7 @@ Subscribe for events in the specified **channel**. For methods without this para
 
 The action callback won't be run if the **filter** returns false. Useful to filter events if its payload data doesn't meet your requirements.
 
-Subscribers will be called in order sorted by the priority parameter (positive values will be called first). If the priority value is the same they will be called in the order they subscribed.
+Subscribers will be called in order sorted by the priority parameter (negative values will be called first [-> ...,-1,0,1,...]). If the priority value is the same they will be called in the order they subscribed.
 
 
 
