@@ -18,7 +18,7 @@ ServiceContainer.RegisterService<IDataService, DataService>();
 // Register your custom services (optional)
 ```
 
-**Note**: The IEventBusService is registered automatically.
+**Note**: The IEventBusService is core and therefore is registered automatically, you can't unload this service.
 
 Read more on **[[how to use the Service Container here|Usage.Service Container]]**.
 
