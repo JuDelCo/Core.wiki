@@ -53,20 +53,6 @@ All pooled GameObjects will be inside an indestructible GameObject in the root m
 
 ```csharp
 GameObject Spawn(GameObject prefab, Transform parent, Vector3 position, Quaternion rotation);
-void Recycle(GameObject target);
-
-int Count(GameObject prefab);
-int CountAll();
-
-void SetCapacity(GameObject prefab, int capacity);
-void Shrink(GameObject prefab, int maxSize, bool clearSpawned = false);
-void Clear(GameObject prefab, bool clearSpawned = false);
-void ClearAll(bool clearSpawned = false);
-```
-
-# IPrefabPoolService (Extensions)
-
-```csharp
 GameObject Spawn(GameObject prefab, Transform parent, Vector3 position);
 GameObject Spawn(GameObject prefab, Transform parent);
 GameObject Spawn(GameObject prefab, Vector3 position, Quaternion rotation);
@@ -80,7 +66,16 @@ T Spawn<T>(T prefabComponent, Vector3 position, Quaternion rotation) where T : C
 T Spawn<T>(T prefabComponent, Vector3 position) where T : Component;
 T Spawn<T>(T prefabComponent) where T : Component;
 
+void Recycle(GameObject target);
 void Recycle<T>(T targetComponent) where T : Component;
+
+int Count(GameObject prefab);
+int CountAll();
+
+void SetCapacity(GameObject prefab, int capacity);
+void Shrink(GameObject prefab, int maxSize, bool clearSpawned = false);
+void Clear(GameObject prefab, bool clearSpawned = false);
+void ClearAll(bool clearSpawned = false);
 ```
 
 # IDataService (Extensions)
