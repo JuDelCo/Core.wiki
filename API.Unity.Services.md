@@ -34,15 +34,17 @@ This service handles the Time Update events and expose new ones.
 It's also responsible to manage the lifecycle of the ServiceContainer for you in Unity projects.
 
 ```csharp
-event UnityServiceQuitRequestedEvent OnApplicationWantsToQuit;
-event UnityServiceQuitEvent OnApplicationQuit;
+void CancelAppQuit();
 ```
 
-It also fires some lifecycle events as well.
+### Events
 
 ```csharp
-UnitySceneLoadedEvent
-UnityApplicationFocusEvent
+UnityAppFocusEvent(bool hasFocus);
+UnitySceneLoadedEvent(int sceneIndex, string sceneName, LoadSceneMode loadMode);
+
+UnityQuitRequestedEvent;
+UnityQuitEvent;
 ```
 
 # IPrefabPoolService
