@@ -13,13 +13,22 @@ Quaternion GetRotation();
 Quaternion GetLocalRotation();
 Vector3 GetScale();
 
+void EventSubscribe<T>(Action<T> action, bool alwaysActive);
 void EventSubscribe<T>(Action<T> action, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(Action action, bool alwaysActive);
 void EventSubscribe<T>(Action action, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(Action<T> action, Func<T, bool> filter, bool alwaysActive);
 void EventSubscribe<T>(Action<T> action, Func<T, bool> filter, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(Action action, Func<T, bool> filter, bool alwaysActive);
 void EventSubscribe<T>(Action action, Func<T, bool> filter, int priority = 0, bool alwaysActive = false);
+
+void EventSubscribe<T>(byte channel, Action<T> action, bool alwaysActive);
 void EventSubscribe<T>(byte channel, Action<T> action, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(byte channel, Action action, bool alwaysActive);
 void EventSubscribe<T>(byte channel, Action action, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(byte channel, Action<T> action, Func<T, bool> filter, bool alwaysActive);
 void EventSubscribe<T>(byte channel, Action<T> action, Func<T, bool> filter, int priority = 0, bool alwaysActive = false);
+void EventSubscribe<T>(byte channel, Action action, Func<T, bool> filter, bool alwaysActive);
 void EventSubscribe<T>(byte channel, Action action, Func<T, bool> filter, int priority = 0, bool alwaysActive = false);
 
 Coroutine CoroutineStart(IEnumerator routine, bool alwaysActive = true);
