@@ -18,16 +18,16 @@ Coroutine CoroutineStart(IEnumerator routine);
 
 IPromise WaitUntil(Func<bool> condition);
 IPromise WaitWhile(Func<bool> condition);
-IPromise WaitForSeconds<T>(float seconds) where T : ILoopTimeEvent;
+IPromise WaitForSeconds<T>(float seconds) where T : ITimeDeltaEvent;
 IPromise WaitForSeconds(float seconds);
-IPromise WaitForTicks<T>(int ticks) where T : ILoopEvent;
+IPromise WaitForTicks<T>(int ticks) where T : ITimeEvent;
 IPromise WaitForNextUpdate();
 IPromise WaitForNextFixedUpdate();
 
-IClock NewClock<T>() where T : ILoopTimeEvent;
-IClock NewClock<T>(float elapsedSeconds) where T : ILoopTimeEvent;
-ITimer NewTimer<T>(float seconds, Action onCompleted) where T : ILoopTimeEvent;
-IFrameTimer NewFrameTimer<T>(int frames, Action onCompleted) where T : ILoopEvent;
+IClock NewClock<T>() where T : ITimeDeltaEvent;
+IClock NewClock<T>(float elapsedSeconds) where T : ITimeDeltaEvent;
+ITimer NewTimer<T>(float seconds, Action onCompleted) where T : ITimeDeltaEvent;
+IFrameTimer NewFrameTimer<T>(int frames, Action onCompleted) where T : ITimeEvent;
 ```
 
 ### Usage (Examples)
