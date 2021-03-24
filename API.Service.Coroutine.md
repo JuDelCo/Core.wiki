@@ -44,13 +44,13 @@ private IEnumerator CustomCoroutine()
 	yield return new TaskWaitForNextFixedUpdate();
 
 	// Yield for 2 seconds
-	yield return new TaskWaitForSeconds<LoopUpdateEvent>(2f);
+	yield return new TaskWaitForSeconds<TimeUpdateEvent>(2f);
 
 	// Yield for 5 frames
-	yield return new TaskWaitForFrames<LoopUpdateEvent>(5);
+	yield return new TaskWaitForFrames<TimeUpdateEvent>(5);
 
 	// Yield for 12 fixed frames
-	yield return new TaskWaitForFrames<LoopFixedUpdateEvent>(12);
+	yield return new TaskWaitForFrames<TimeFixedUpdateEvent>(12);
 }
 ```
 > _Refs: [[ILinkHandler|Usage.LinkHandlers]]_
