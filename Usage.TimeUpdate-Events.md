@@ -7,45 +7,45 @@ All these events have a float property called `DeltaTime`.
 ---
 
 #### Normal update (per frame) order of execution:
-> [[PreUpdate|Usage.LoopUpdate-Events#looppreupdateevent]] > [[Update|Usage.LoopUpdate-Events#loopupdateevent]] > **Unity Update** > [[PostUpdate|Usage.LoopUpdate-Events#looppostupdateevent]] > **Unity LateUpdate**
+> [[PreUpdate|Usage.TimeUpdate-Events#timepreupdateevent]] > [[Update|Usage.TimeUpdate-Events#timeupdateevent]] > **Unity Update** > [[PostUpdate|Usage.TimeUpdate-Events#timepostupdateevent]] > **Unity LateUpdate**
 
 #### Fixed update (per physics tick) order of execution:
-> [[PreFixedUpdate|Usage.LoopUpdate-Events#loopprefixedupdateevent]] > [[FixedUpdate|Usage.LoopUpdate-Events#loopfixedupdateevent]] > **Unity FixedUpdate** > [[PreCollisionUpdate|Usage.LoopUpdate-Events#loopprecollisionupdateevent]] > **Unity OnTrigger&ast;** > **Unity OnCollision&ast;** > [[PostCollisionUpdate|Usage.LoopUpdate-Events#looppostcollisionupdateevent]] > [[PostFixedUpdate|Usage.LoopUpdate-Events#looppostfixedupdateevent]]
+> [[PreFixedUpdate|Usage.TimeUpdate-Events#timeprefixedupdateevent]] > [[FixedUpdate|Usage.TimeUpdate-Events#timefixedupdateevent]] > **Unity FixedUpdate** > [[PreCollisionUpdate|Usage.TimeUpdate-Events#timeprecollisionupdateevent]] > **Unity OnTrigger&ast;** > **Unity OnCollision&ast;** > [[PostCollisionUpdate|Usage.TimeUpdate-Events#timepostcollisionupdateevent]] > [[PostFixedUpdate|Usage.TimeUpdate-Events#timepostfixedupdateevent]]
 
 ---
 
-### `LoopPreUpdateEvent`
+### `TimePreUpdateEvent`
 
-It will be called before the `LoopUpdateEvent`. Useful for early logic that you need to ensure that will be run **before the Update**.
+It will be called before the `TimeUpdateEvent`. Useful for early logic that you need to ensure that will be run **before the Update**.
 
-### `LoopUpdateEvent`
+### `TimeUpdateEvent`
 
 The most common event. Useful for any code that needs to be run **every tick** of your application.
 
-### `LoopPostUpdateEvent`
+### `TimePostUpdateEvent`
 
-It will be called after the `LoopUpdateEvent`. Useful for late logic that you need to ensure that will be run **after the Update**.
+It will be called after the `TimeUpdateEvent`. Useful for late logic that you need to ensure that will be run **after the Update**.
 In Unity, this is equivalent to `LateUpdate` in MonoBehaviours.
 
-### `LoopPreFixedUpdateEvent`
+### `TimePreFixedUpdateEvent`
 
-It will be called before the `LoopFixedUpdateEvent`. Useful for early logic that you need to ensure that will be run **before the FixedUpdate**.
+It will be called before the `TimeFixedUpdateEvent`. Useful for early logic that you need to ensure that will be run **before the FixedUpdate**.
 
-### `LoopFixedUpdateEvent`
+### `TimeFixedUpdateEvent`
 
 The second most common event. Useful for any code that needs to be run every tick with the **same frequency**. Heavy code that doesn't need to run every normal tick like physics or pathfinding usually goes here.
 
-### `LoopPreCollisionUpdateEvent`
+### `TimePreCollisionUpdateEvent`
 
-It will be called just after the `LoopFixedUpdateEvent` and before the `LoopPostCollisionUpdateEvent`. Useful for logic that needs to be run **after the FixedUpdate logic but just before the OnCollision and OnTrigger events**.
+It will be called just after the `TimeFixedUpdateEvent` and before the `TimePostCollisionUpdateEvent`. Useful for logic that needs to be run **after the FixedUpdate logic but just before the OnCollision and OnTrigger events**.
 
-### `LoopPostCollisionUpdateEvent`
+### `TimePostCollisionUpdateEvent`
 
-It will be called after the `LoopPreCollisionUpdateEvent` and before the `LoopPostFixedUpdateEvent`. Useful for late logic that you need to ensure that will be run **after the OnCollision and OnTrigger events but before the PostFixedUpdate event**.
+It will be called after the `TimePreCollisionUpdateEvent` and before the `TimePostFixedUpdateEvent`. Useful for late logic that you need to ensure that will be run **after the OnCollision and OnTrigger events but before the PostFixedUpdate event**.
 
-### `LoopPostFixedUpdateEvent`
+### `TimePostFixedUpdateEvent`
 
-It will be called after the `LoopFixedUpdateEvent`. Useful for late logic that you need to ensure that will be run **after the FixedUpdate, PreCollision and PostCollision events**.
+It will be called after the `TimeFixedUpdateEvent`. Useful for late logic that you need to ensure that will be run **after the FixedUpdate, PreCollision and PostCollision events**.
 
 # Usage
 
