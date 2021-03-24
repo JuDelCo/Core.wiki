@@ -47,6 +47,12 @@ void StopCurrentEventPropagation();
 ```
 > _Refs: [[ILinkHandler|Usage.LinkHandlers]]_
 
+### Events
+
+```csharp
+EventFiredEvent(byte channel, Type type, string data, int subscribersCount);
+```
+
 ---
 
 ##### `void Subscribe<T>(byte channel, ILinkHandler handle, Action<T> action, Func<T, bool> filter, int priority = 0)`
