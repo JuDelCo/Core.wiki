@@ -4,6 +4,9 @@
 Promise();
 Promise(Action<Action, Action<Exception>> resolver);
 
+IPromise Then(Action onResolved);
+IPromise Then(Func<IPromise> onResolved);
+IPromise<T> Then<T>(Func<IPromise<T>> onResolved);
 IPromise Then(Action onResolved, Action<Exception> onRejected);
 IPromise Then(Func<IPromise> onResolved, Action<Exception> onRejected);
 IPromise<T> Then<T>(Func<IPromise<T>> onResolved, Func<Exception, IPromise<T>> onRejected);
@@ -17,19 +20,10 @@ IPromise ContinueWith(Func<IPromise> onComplete);
 IPromise Finally(Action onComplete);
 
 void Done();
-void Resolve();
-void Reject(Exception e);
-```
-
-### Extensions
-
-```csharp
-IPromise Then(Action onResolved);
-IPromise Then(Func<IPromise> onResolved);
-IPromise<T> Then<T>(Func<IPromise<T>> onResolved);
-
 void Done(Action onResolved);
 void Done(Action onResolved, Action<Exception> onRejected);
+void Resolve();
+void Reject(Exception e);
 ```
 
 # IPromise < T >
@@ -38,6 +32,9 @@ void Done(Action onResolved, Action<Exception> onRejected);
 Promise();
 Promise(Action<Action<T>, Action<Exception>> resolver);
 
+IPromise<T> Then(Action<T> onResolved);
+IPromise Then(Func<T, IPromise> onResolved);
+IPromise<U> Then<U>(Func<T, IPromise<U>> onResolved);
 IPromise<T> Then(Action<T> onResolved, Action<Exception> onRejected);
 IPromise Then(Func<T, IPromise> onResolved, Action<Exception> onRejected);
 IPromise<U> Then<U>(Func<T, IPromise<U>> onResolved, Func<Exception, IPromise<U>> onRejected);
@@ -51,19 +48,10 @@ IPromise ContinueWith(Func<IPromise> onComplete);
 IPromise<T> Finally(Action onComplete);
 
 void Done();
-void Resolve(T value);
-void Reject(Exception e);
-```
-
-### Extensions
-
-```csharp
-IPromise<T> Then(Action<T> onResolved);
-IPromise Then(Func<T, IPromise> onResolved);
-IPromise<U> Then<U>(Func<T, IPromise<U>> onResolved);
-
 void Done(Action<T> onResolved);
 void Done(Action<T> onResolved, Action<Exception> onRejected);
+void Resolve(T value);
+void Reject(Exception e);
 ```
 
 # Promise (Static)
