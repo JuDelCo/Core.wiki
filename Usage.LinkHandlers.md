@@ -40,13 +40,13 @@ Please take note that **there are extension methods which will save you from usi
 For example, in a method of one of your custom services (IService), you can do:
 
 ```csharp
-this.EventSubscribe<LoopUpdateEvent>(e => Update(e.DeltaTime));
+this.EventSubscribe<TimeUpdateEvent>(e => Update(e.DeltaTime));
 this.EventSubscribe<CustomEvent>(CustomServiceMethod);
 ```
 
 ... instead of:
 
 ```csharp
-Core.Event.Subscribe<LoopUpdateEvent>(new ObjectLinkHandler<IService>(this), e => Update(e.DeltaTime));
+Core.Event.Subscribe<TimeUpdateEvent>(new ObjectLinkHandler<IService>(this), e => Update(e.DeltaTime));
 Core.Event.Subscribe<CustomEvent>(new ObjectLinkHandler<IService>(this), CustomServiceMethod);
 ```
