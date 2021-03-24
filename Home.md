@@ -6,7 +6,7 @@ If you are new, jump straight to the [[Getting Started|Usage.Getting Started]] p
 
 Don't forget to read [[how to use the Service Container|Usage.Service Container]] and [[how to create your own custom services|Usage.Services]].
 
-It's also recommended to read about the [[LoopUpdate Events|Usage.LoopUpdate Events]] and about [[LinkHandlers|Usage.LinkHandlers]] and how to use them.
+It's also recommended to read about the [[TimeUpdate Events|Usage.TimeUpdate Events]] and about [[LinkHandlers|Usage.LinkHandlers]] and how to use them.
 
 Finally, you can check the API for the bundled services and util classes. **Use the sidebar to navigate** !
 
