@@ -68,7 +68,7 @@ Fires an event in the specified **channel**. For methods without this parameter 
 
 Fires an asynchronous event in the specified **channel**. For methods without this parameter the default channel is 0.
 
-All async events will enqueue and will be fired in the next [[LoopPostUpdateEvent|Usage.LoopUpdate-Events]] tick.
+All async events will enqueue and will be fired in the next [[TimePostUpdateEvent|Usage.TimeUpdate-Events]] tick.
 
 ##### `void FireSticky<T>(byte channel, T data)`
 
@@ -80,7 +80,7 @@ The data of the last sticky event will be cached (per event type) and all new su
 
 Fires an asynchronous sticky event in the specified **channel**. For methods without this parameter the default channel is 0.
 
-All async events will enqueue and will be fired in the next [[LoopPostUpdateEvent|Usage.LoopUpdate-Events]] tick.
+All async events will enqueue and will be fired in the next [[TimePostUpdateEvent|Usage.TimeUpdate-Events]] tick.
 
 The data of the last sticky event will be cached (per event type) and all new subscribers will receive automatically an event with that data when they subscribe.
 
