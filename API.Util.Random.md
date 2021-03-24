@@ -42,12 +42,14 @@ T ListElement<T>(IList<T> list);
 IEnumerable<T> ListElements<T>(IList<T> list, int iterations);
 IEnumerable<T> ListElementsUnique<T>(IList<T> list);
 IEnumerable<T> ListElementsUnique<T>(IList<T> list, int maxIterations);
+T ListRemoveElement<T>(IList<T> list);
 
 // IDictionary
 TValue DictionaryElement<TKey, TValue>(IDictionary<TKey, TValue> dictionary);
 IEnumerable<TValue> DictionaryElements<TKey, TValue>(IDictionary<TKey, TValue> dictionary, int iterations);
 IEnumerable<TValue> DictionaryElementsUnique<TKey, TValue>(IDictionary<TKey, TValue> dictionary);
 IEnumerable<TValue> DictionaryElementsUnique<TKey, TValue>(IDictionary<TKey, TValue> dictionary, int maxIterations);
+TValue DictionaryRemoveElement<TKey, TValue>(IDictionary<TKey, TValue> dictionary);
 
 // Color
 Color Color();
@@ -72,6 +74,7 @@ T RandomElement<T>();
 IEnumerable<T> RandomElements<T>(int iterations);
 IEnumerable<T> RandomElementsUnique<T>();
 IEnumerable<T> RandomElementsUnique<T>(int maxIterations);
+T RandomRemoveElement<T>();
 ```
 
 ### IDictionary Extensions
@@ -81,4 +84,5 @@ TValue RandomElement<TKey, TValue>();
 IEnumerable<TValue> RandomElements<TKey, TValue>(int iterations);
 IEnumerable<TValue> RandomElementsUnique<TKey, TValue>();
 IEnumerable<TValue> RandomElementsUnique<TKey, TValue>(int maxIterations);
+TValue RandomRemoveElement<TKey, TValue>();
 ```
