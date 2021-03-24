@@ -35,16 +35,16 @@ Coroutine CoroutineStart(IEnumerator routine, bool alwaysActive = true);
 
 IPromise WaitUntil(Func<bool> condition, bool alwaysActive = false);
 IPromise WaitWhile(Func<bool> condition, bool alwaysActive = false);
-IPromise WaitForSeconds<T>(float seconds, bool alwaysActive = false) where T : ILoopTimeEvent;
+IPromise WaitForSeconds<T>(float seconds, bool alwaysActive = false) where T : ITimeDeltaEvent;
 IPromise WaitForSeconds(float seconds, bool alwaysActive = false);
-IPromise WaitForTicks<T>(int ticks, bool alwaysActive = false) where T : ILoopEvent;
+IPromise WaitForTicks<T>(int ticks, bool alwaysActive = false) where T : ITimeEvent;
 IPromise WaitForNextUpdate(bool alwaysActive = false);
 IPromise WaitForNextFixedUpdate(bool alwaysActive = false);
 
-IClock NewClock<T>(bool alwaysActive = false) where T : ILoopTimeEvent;
-IClock NewClock<T>(float elapsedSeconds, bool alwaysActive = false) where T : ILoopTimeEvent;
-ITimer NewTimer<T>(float seconds, Action onCompleted, bool alwaysActive = false) where T : ILoopTimeEvent;
-IFrameTimer NewFrameTimer<T>(int frames, Action onCompleted, bool alwaysActive = false) where T : ILoopEvent;
+IClock NewClock<T>(bool alwaysActive = false) where T : ITimeDeltaEvent;
+IClock NewClock<T>(float elapsedSeconds, bool alwaysActive = false) where T : ITimeDeltaEvent;
+ITimer NewTimer<T>(float seconds, Action onCompleted, bool alwaysActive = false) where T : ITimeDeltaEvent;
+IFrameTimer NewFrameTimer<T>(int frames, Action onCompleted, bool alwaysActive = false) where T : ITimeEvent;
 ```
 
 ### LayerMask Extensions
