@@ -11,7 +11,7 @@ Install (Unity)
 Add the following git URL in the package manager:
 
 ```
-https://github.com/JuDelCo/Core.git#v1.30.0
+https://github.com/JuDelCo/Core.git#v1.32.0
 ```
 
 If you keep the version in the URL, Unity will download always that version even if there are new versions of this repository so you can work in a stable environment.
