@@ -1,22 +1,6 @@
-# ILogService
-
-This service handles all logging of your game or application.
+# -
 
 ```csharp
-event LogServiceEvent OnDebugMessage;
-event LogServiceEvent OnInfoMessage;
-event LogServiceEvent OnNoticeMessage;
-event LogServiceEvent OnWarningMessage;
-event LogServiceEvent OnErrorMessage;
-event LogGeneralServiceEvent OnAnyMessage;
-
-void SetLogLevel(LogLevel logLevel);
-
-void Debug(string message, params object[] args);
-void Info(string message, params object[] args);
-void Notice(string message, params object[] args);
-void Warning(string message, params object[] args);
-void Error(string message, params object[] args);
 ```
 
 ---
