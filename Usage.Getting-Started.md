@@ -8,7 +8,7 @@ You can use this package as it is in native C# applications, it will work just f
 Install (Unity)
 =====================
 
-Add the following git URL in the package manager:
+Add the following git URL in the package manager of your project:
 
 ```
 https://github.com/JuDelCo/Core.git#v1.32.0
