@@ -85,4 +85,4 @@ Next steps
 
 Read [[how to use the Service Container|Usage.Service Container]] and [[how to create your own Services|Usage.Services]].
 
-After that, read about the [[LoopUpdate Events|Usage.LoopUpdate Events]] you can use and about what [[LinkHandlers|Usage.LinkHandlers]] are.
+After that, read about the [[TimeUpdate Events|Usage.TimeUpdate Events]] you can use and about what [[LinkHandlers|Usage.LinkHandlers]] are.
