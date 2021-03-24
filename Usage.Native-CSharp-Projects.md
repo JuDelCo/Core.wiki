@@ -29,12 +29,16 @@ During the update loop of your application you need to fire events so some Servi
 
 ```csharp
 // Update loop
-Core.Event.Fire(new LoopPreUpdateEvent(deltaTime));
-Core.Event.Fire(new LoopUpdateEvent(deltaTime));
-Core.Event.Fire(new LoopPostUpdateEvent(deltaTime));
+Core.Event.Fire(new TimePreUpdateEvent(deltaTime));
+Core.Event.Fire(new TimeUpdateEvent(deltaTime));
+Core.Event.Fire(new TimePostUpdateEvent(deltaTime));
 
 // Fixed update loop
-Core.Event.Fire(new LoopFixedUpdateEvent(fixedDeltaTime));
+Core.Event.Fire(new TimePreFixedUpdateEvent(fixedDeltaTime));
+Core.Event.Fire(new TimeFixedUpdateEvent(fixedDeltaTime));
+Core.Event.Fire(new TimePostFixedUpdateEvent(fixedDeltaTime));
+
+// and more ... (physics events)
 ```
 
 ## Dispose
