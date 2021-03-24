@@ -13,11 +13,13 @@ public static class Bootstrap
 	private static void Init()
 	{
 		// Core services
+
 		ServiceContainer.RegisterService<ITaskService, TaskService>();
 		ServiceContainer.RegisterService<ICoroutineService, CoroutineService>();
 		ServiceContainer.RegisterService<IDataService, DataService>();
 
 		// Unity related services
+
 		ServiceContainer.RegisterService<ILogUnityService, LogUnityService>();
 		ServiceContainer.RegisterService<IInputService, InputUnityService>();
 		ServiceContainer.RegisterService<ITimeService, UnityTimeService>();
