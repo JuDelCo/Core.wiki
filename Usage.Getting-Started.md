@@ -25,7 +25,9 @@ Please note that the **minimum** version supported is **Unity 2019.3** or later 
 Add shorthands (optional but recommended)
 =====================
 
-It's recommend to create a static class in your project to improve your experience with the services you use more frequently as syntactic sugar:
+You can create a static class in your project to improve your experience with the services you use more frequently.
+
+**Note**: Consider caching the service references in a private variable if you need to use the service a lot in one class.
 
 ```csharp
 using Ju.Services;
@@ -51,7 +53,7 @@ public static class Core
 }
 ```
 
-Now you can use anywhere a static class named `Core` (you can rename it as you like) to use more easily your services or custom shorthand methods:
+Now you can use anywhere a static class named `Core` (you can name it as you like) to use more easily your services or custom shorthand methods:
 
 ```csharp
 // Fire damage event
@@ -62,8 +64,6 @@ Core.Input.Keyboard.IsKeyHeld(KeyboardKey.Space);
 
 // etc ...
 ```
-
-**Note**: Consider caching the service references in a private variable if you need to use the service a lot.
 
 Next steps
 =====================
