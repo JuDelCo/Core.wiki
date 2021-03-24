@@ -1,7 +1,7 @@
 Service Container Lifecycle (Unity)
 =====================
 
-In order to register automatically the services it's recommended to create this static class anywhere in your project, it will run before any scene so it's the perfect entry point for the services to setup:
+In order to automatically register the services it's recommended to create this static class anywhere in your project, it will run before any scene so it's the perfect entry point for the services to setup:
 
 ```csharp
 using UnityEngine;
