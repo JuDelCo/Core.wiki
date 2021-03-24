@@ -13,7 +13,6 @@ public static class Bootstrap
 	private static void Init()
 	{
 		// Core services
-		ServiceContainer.RegisterService<IEventBusService, EventBusService>();
 		ServiceContainer.RegisterService<ITaskService, TaskService>();
 		ServiceContainer.RegisterService<ICoroutineService, CoroutineService>();
 		ServiceContainer.RegisterService<IDataService, DataService>();
