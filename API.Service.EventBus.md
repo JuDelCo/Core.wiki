@@ -52,6 +52,13 @@ void StopCurrentEventPropagation();
 ```csharp
 EventFiredEvent(byte channel, Type type, string data, int subscribersCount);
 ```
+### ISerializableEvent (Interface)
+
+You can use this interface to debug your custom events, when the event EventFiredEvent (see above) is fired the data property will contain the info returned by the Serialize method of this interface.
+
+```csharp
+string Serialize();
+```
 
 ---
 
