@@ -3,9 +3,6 @@
 This service provides a high level and a low level input API.
 
 ```csharp
-event InputServiceGamepadStatusEvent OnGamepadConnected;
-event InputServiceGamepadStatusEvent OnGamepadDisconnected;
-
 IEnumerable<IInputPlayer> Players;
 IMouseController Mouse;
 IKeyboardController Keyboard;
@@ -39,10 +36,6 @@ void UnbindController(IController controller);
 ### IInputAction
 
 ```csharp
-event InputServiceActionEvent OnPressed;
-event InputServiceActionEvent OnHeld;
-event InputServiceActionEvent OnReleased;
-
 string Id;
 IInputPlayer Player;
 bool Enabled;
