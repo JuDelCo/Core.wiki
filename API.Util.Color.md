@@ -9,11 +9,7 @@ float r;
 float g;
 float b;
 float a;
-```
 
-### Extensions (Color)
-
-```csharp
 float Brightness();
 float BrightnessPerceived();
 Color Grayscale();
@@ -73,11 +69,7 @@ byte r;
 byte g;
 byte b;
 byte a;
-```
 
-### Extensions (Color32)
-
-```csharp
 float Brightness();
 float BrightnessPerceived();
 Color32 Grayscale();
