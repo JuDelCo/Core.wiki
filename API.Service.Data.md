@@ -24,6 +24,13 @@ void ListRemove<T>(T obj, string id);
 IEnumerable<Type> ListGetTypes();
 ```
 
+### Events
+
+```csharp
+DataAddEvent(Type type, object obj);
+DataRemoveEvent(Type type, object obj);
+```
+
 ---
 
 ##### `GetTypes()`
