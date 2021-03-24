@@ -18,13 +18,6 @@ void Tick(float deltaTime);
 void FixedTick();
 ```
 
-### FSM Extensions
-
-```csharp
-void AddState(int stateId, State state);
-void SetState(int stateId);
-```
-
 ## State
 
 ```csharp
