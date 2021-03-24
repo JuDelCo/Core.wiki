@@ -4,6 +4,11 @@ This framework provides some services that will serve as "glue" for the Unity ba
 
 This simple service will pipe all logging of your application to the Unity console.
 
+```csharp
+void SetLogLevel(LogLevel logLevel);
+void ToggleStackTraces(bool enabled);
+```
+
 # InputUnityService
 
 There are two implementations of this service. One will use the **Unity Input Manager** (legacy) as the backend for the Input, the other will use the new **Unity Input System** package.
@@ -43,8 +48,8 @@ void CancelAppQuit();
 UnityAppFocusEvent(bool hasFocus);
 UnitySceneLoadedEvent(int sceneIndex, string sceneName, LoadSceneMode loadMode);
 
-UnityQuitRequestedEvent;
-UnityQuitEvent;
+UnityQuitRequestedEvent();
+UnityQuitEvent();
 ```
 
 # IPrefabPoolService
