@@ -59,8 +59,6 @@ void Reject(Exception e);
 This static class provides methods to create promises more easily.
 
 ```csharp
-event PromiseUnhandledExceptionEvent OnUnhandledException;
-
 IPromise Resolved();
 IPromise Rejected(Exception e);
 IPromise<T> Resolved<T>(T value);
