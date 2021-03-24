@@ -75,3 +75,11 @@ IPromise Race(IEnumerable<IPromise> promises);
 IPromise<T> Race<T>(params IPromise<T>[] promises);
 IPromise<T> Race<T>(IEnumerable<IPromise<T>> promises);
 ```
+
+### Events
+
+This event is fired when a Promise callback throws an unhandled exception.
+
+```csharp
+PromiseUnhandledExceptionEvent(Exception exception);
+```
