@@ -9,15 +9,10 @@ IPromise WaitUntil(ILinkHandler handle, Func<bool> condition);
 IPromise WaitWhile(ILinkHandler handle, Func<bool> condition);
 IPromise WaitForSeconds(ILinkHandler handle, float seconds) where T : ILoopTimeEvent;
 IPromise WaitForTicks(ILinkHandler handle, int ticks) where T : ILoopEvent;
-```
-> _Refs: [[IPromise|API.Util.Promises]], [[ILinkHandler|Usage.LinkHandlers]], [[ILoopTimeEvent|Usage.LoopUpdate-Events]], [[ILoopEvent|Usage.LoopUpdate-Events]]_
-
-### Extensions
-
-```csharp
 IPromise WaitForNextUpdate(ILinkHandler handle);
 IPromise WaitForNextFixedUpdate(ILinkHandler handle);
 ```
+> _Refs: [[IPromise|API.Util.Promises]], [[ILinkHandler|Usage.LinkHandlers]], [[ILoopTimeEvent|Usage.LoopUpdate-Events]], [[ILoopEvent|Usage.LoopUpdate-Events]]_
 
 ---
 
