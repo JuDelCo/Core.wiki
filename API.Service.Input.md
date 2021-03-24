@@ -140,3 +140,14 @@ GamepadAxis FirstPressedAxis();
 ### CustomController : IGamepadController
 
 Abstract virtual class, you can implement it to create custom virtual controllers.
+
+### Events
+
+```csharp
+InputGamepadConnectedEvent(IGamepadController controller);
+InputGamepadDisconnectedEvent(IGamepadController controller);
+
+InputActionPressedEvent(IInputAction action);
+InputActionHeldEvent(IInputAction action);
+InputActionReleased(IInputAction action);
+```
