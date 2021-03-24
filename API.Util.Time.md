@@ -1,6 +1,6 @@
 # Clock < T > : IClock
 
-where T : ILoopTimeEvent
+where T : ITimeDeltaEvent
 
 ```csharp
 void Dispose();
@@ -26,7 +26,7 @@ Span GetTimeElapsed();
 
 # Timer < T > : ITimer
 
-where T : ILoopTimeEvent
+where T : ITimeDeltaEvent
 
 ```csharp
 void Dispose();
@@ -45,7 +45,7 @@ Span GetTimeLeft();
 
 # FrameClock < T > : IFrameClock
 
-where T : ILoopEvent
+where T : ITimeEvent
 
 ```csharp
 void Dispose();
@@ -61,7 +61,7 @@ int GetElapsedFrames();
 
 # FrameTimer < T > : IFrameTimer
 
-where T : ILoopEvent
+where T : ITimeEvent
 
 ```csharp
 void Dispose();
