@@ -1,32 +1,44 @@
 # JuCore Wiki
 
 * [[Home|Home]]
-* Manual
+* Install
   * [[Getting Started|Usage.Getting Started]]
-    - [[Unity Projects|Usage.Unity Projects]]
-    - [[Native C# Projects|Usage.Native CSharp Projects]]
+  * [[Unity Projects|Usage.Unity Projects]]
+  * [[Native C# Projects|Usage.Native CSharp Projects]]
+* Manual
   * [[Service Container|Usage.Service Container]]
-  * [[Services|Usage.Services]]
+  * [[Custom Services|Usage.Services]]
+  * [[Logging|API.Service.Log]]
   * [[TimeUpdate Events|Usage.TimeUpdate Events]]
   * [[LinkHandlers|Usage.LinkHandlers]]
-* Services API Reference
-  * [[Coroutine|API.Service.Coroutine]]
-  * [[Data|API.Service.Data]]
-  * [[EventBus|API.Service.EventBus]]
-  * [[Input|API.Service.Input]]
-  * [[Log|API.Service.Log]]
-  * [[Task|API.Service.Task]]
-  * [[Time|API.Service.Time]]
-  * [[Extensions|API.Service.Extensions]]
-* Util API Reference
-  * [[Color|API.Util.Color]]
-  * [[FSM|API.Util.FSM]]
-  * [[ObjectPool|API.Util.ObjectPool]]
-  * [[Observables|API.Util.Observables]]
-  * [[Promises|API.Util.Promises]]
-  * [[Random|API.Util.Random]]
-  * [[Time|API.Util.Time]]
-  * [[Extensions|API.Util.Extensions]]
-* Unity Integration
-  * [[Unity Services|API.Unity.Services]]
-  * [[Util Extensions|API.Unity.Util Extensions]]
+* Core API
+  * Services
+    * [[Extensions|API.Service.Extensions]]
+    * [[Coroutine|API.Service.Coroutine]]
+    * [[Data|API.Service.Data]]
+    * [[EventBus|API.Service.EventBus]]
+    * [[Input|API.Service.Input]]
+    * [[Task|API.Service.Task]]
+    * [[Time|API.Service.Time]]
+  * Util
+    * [[Extensions|API.Util.Extensions]]
+    * [[Color|API.Util.Color]]
+    * [[FSM|API.Util.FSM]]
+    * [[ObjectPool|API.Util.ObjectPool]]
+    * [[Observables|API.Util.Observables]]
+    * [[Promises|API.Util.Promises]]
+    * [[Random|API.Util.Random]]
+    * [[SimpleFSM|API.Util.FSM]]
+    * [[Time|API.Util.Time]]
+* Unity API
+  * Services
+    * [[Unity Services|API.Unity.Services]]
+    * Data
+    * Input
+    * Log
+    * PrefabPool
+    * Time
+    * Unity
+  * Integration
+    * [[Extensions|API.Unity.Util Extensions]]
+
