@@ -30,11 +30,11 @@ void OnExit();
 
 bool IsAllow();
 bool IsCurrent();
-```
 
-### State Extensions
+// --------------------------------------------------
+// Extensions (Internal)
+// --------------------------------------------------
 
-```csharp
 void EventSubscribe<T>(Action<T> action, int priority = 0);
 void EventSubscribe<T>(Action action, int priority = 0);
 void EventSubscribe<T>(Action<T> action, Func<T, bool> filter, int priority = 0);
