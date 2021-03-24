@@ -7,7 +7,7 @@
     - [[Native C# Projects|Usage.Native CSharp Projects]]
   * [[Service Container|Usage.Service Container]]
   * [[Services|Usage.Services]]
-  * [[LoopUpdate Events|Usage.LoopUpdate Events]]
+  * [[TimeUpdate Events|Usage.TimeUpdate Events]]
   * [[LinkHandlers|Usage.LinkHandlers]]
 * Services API Reference
   * [[Coroutine|API.Service.Coroutine]]
