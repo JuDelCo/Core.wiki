@@ -4,18 +4,13 @@
 Observable(T initialValue);
 
 void Subscribe(ILinkHandler handle, Action<T> action);
+void Subscribe<T>(IService service, Action<T> action);
+void Subscribe<T>(State state, Action<T> action);
 
 bool HasSubscribers();
 void Trigger();
 
 T Value;
-```
-
-### Extensions
-
-```csharp
-void Subscribe<T>(IService service, Action<T> action);
-void Subscribe<T>(State state, Action<T> action);
 ```
 
 # Observable (Static)
