@@ -5,10 +5,12 @@ Add first `using Ju.Extensions;` so you can use these extension methods.
 # String Extensions
 
 ```csharp
-ContainsCaseInsensitive(string value);
+bool ContainsCaseInsensitive(string value);
 
-GetSimpleHash();
-GetDeterministicHashCode();
+string Truncate(int maxLength);
+
+int GetSimpleHash();
+int GetDeterministicHashCode();
 ```
 
 # Bool Extensions
