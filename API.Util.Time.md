@@ -10,7 +10,7 @@ Clock(float elapsedSeconds);
 Clock(Func<bool> updateCondition);
 Clock(float elapsedSeconds, Func<bool> updateCondition);
 
-Span Reset();
+Span Reset(float elapsedSeconds = 0f);
 Span GetElapsedTime();
 ```
 
@@ -20,7 +20,7 @@ Span GetElapsedTime();
 ClockPrecise();
 ClockPrecise(float elapsedSeconds);
 
-Span Reset();
+Span Reset(float elapsedSeconds = 0f);
 Span GetTimeElapsed();
 ```
 
@@ -55,7 +55,7 @@ FrameClock(int elapsedFrames);
 FrameClock(Func<bool> updateCondition);
 FrameClock(int elapsedFrames, Func<bool> updateCondition);
 
-int Reset();
+int Reset(int elapsedFrames = 0);
 int GetElapsedFrames();
 ```
 
