@@ -8,7 +8,6 @@ Service Container Lifecycle
 At some point in the entry point of your program, register the services using:
 
 ```csharp
-ServiceContainer.RegisterService<IEventBusService, EventBusService>();
 ServiceContainer.RegisterService<ITaskService, TaskService>();
 ServiceContainer.RegisterService<ICoroutineService, CoroutineService>();
 ServiceContainer.RegisterService<IDataService, DataService>();
@@ -19,7 +18,7 @@ ServiceContainer.RegisterService<IDataService, DataService>();
 // Register your custom services (optional)
 ```
 
-**Note**: The ILogService is registered automatically.
+**Note**: The IEventBusService is registered automatically.
 
 Read more on **[[how to use the Service Container here|Usage.Service Container]]**.
 
