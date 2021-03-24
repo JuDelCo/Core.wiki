@@ -63,21 +63,6 @@ Core.Input.Keyboard.IsKeyHeld(KeyboardKey.Space);
 // etc ...
 ```
 
-And since the ```Log``` service usage is very common, you can even use an additional wrapper to write less code when logging:
-
-```csharp
-public static class Log
-{
-	public static void Debug(object msg, params object[] args) =>   Core.Log.Debug(msg.ToString(), args);
-	public static void Info(object msg, params object[] args) =>    Core.Log.Info(msg.ToString(), args);
-	public static void Notice(object msg, params object[] args) =>  Core.Log.Notice(msg.ToString(), args);
-	public static void Warning(object msg, params object[] args) => Core.Log.Warning(msg.ToString(), args);
-	public static void Error(object msg, params object[] args) =>   Core.Log.Error(msg.ToString(), args);
-}
-```
-
-Now you can use `Log.Debug("foo")` anywhere in your code !
-
 **Note**: Consider caching the service references in a private variable if you need to use the service a lot.
 
 Next steps
