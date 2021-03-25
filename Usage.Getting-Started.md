@@ -22,7 +22,7 @@ Please note that the **minimum** version supported is **Unity 2019.3** or later 
 
 **Important**: [[Follow this steps to finish the setup of your Unity project|Usage.Unity Projects]].
 
-Add shorthands (optional but recommended)
+Add shorthands (optional)
 =====================
 
 You can create a static class in your project to improve your experience with the services you use more frequently.
