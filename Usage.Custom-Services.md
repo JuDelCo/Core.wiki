@@ -149,13 +149,17 @@ public class MyCustomService : IMyCustomService, IServiceLoad, IServiceUnload
 		// Do something
 	}
 }
+```
 
+Don't forget to register your services first so you can use them later (See [[Getting Started|Usage.Getting-Started]] to read more about this step)
 
-// Don't forget to register your services first...
+```csharp
+// Register the services (see Getting Started) ...
 ServiceContainer.RegisterService<MySimpleCustomService, MySimpleCustomService>();
 ServiceContainer.RegisterService<IMyCustomService, MyCustomService>();
 
-// ... so you can use them later
+
+// ... then, later in your code:
 var simpleService = ServiceContainer.Get<MySimpleCustomService>();
 var complexService = ServiceContainer.Get<IMyCustomService>();
 
