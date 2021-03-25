@@ -35,7 +35,7 @@ You can make `IsActive` report always true (so the callback will run even if the
 
 # Usage (Examples)
 
-Please take note that **there are extension methods which will save you from using LinkHandlers in your code**. Those extension methods are available for [[Services|API.Service.Extensions]], [[FSM states|API.Util.FSM]] and [[Behaviours|API.Unity.Util-Extensions]] (MonoBehaviours).
+Please take note that **there are extension methods which will save you from using LinkHandlers in your code**. Those extension methods are available for [[Services|Usage.Custom-Services#iservice-extensions]], [[FSM states|API.Util.FSM]] and [[Behaviours|API.Unity.Util-Extensions]] (MonoBehaviours).
 
 For example, in a method of one of your custom services (IService), you can do:
 
