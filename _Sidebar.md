@@ -1,18 +1,18 @@
 # JuCore Wiki
 
 * [[Home|Home]]
-* Install
+* **Install**
   * [[Getting Started|Usage.Getting Started]]
   * [[Unity Projects|Usage.Unity Projects]]
   * [[Native C# Projects|Usage.Native CSharp Projects]]
-* Manual
+* **Manual**
   * [[Service Container|Usage.Service Container]]
   * [[Custom Services|Usage.Services]]
   * [[Logging|API.Service.Log]]
   * [[Update Loop Events|Usage.TimeUpdate Events]]
   * [[LinkHandlers|Usage.LinkHandlers]]
-* Core API
-  * Services
+* **Core API**
+  * Services:
     * [[Extensions|API.Service.Extensions]]
     * [[Coroutine|API.Service.Coroutine]]
     * [[Data|API.Service.Data]]
@@ -20,7 +20,7 @@
     * [[Input|API.Service.Input]]
     * [[Task|API.Service.Task]]
     * [[Time|API.Service.Time]]
-  * Util
+  * Util:
     * [[Extensions|API.Util.Extensions]]
     * [[Color|API.Util.Color]]
     * [[FSM|API.Util.FSM]]
@@ -31,8 +31,8 @@
     * [[SimpleFSM|API.Util.FSM]]
     * [[Clocks|API.Util.Time]]
     * [[Timers|API.Util.Time]]
-* Unity API
-  * Services
+* **Unity API**
+  * Services:
     * [[Unity Services|API.Unity.Services]]
     * Data
     * Input
@@ -40,5 +40,5 @@
     * PrefabPool
     * Time
     * Unity
-  * Integration
+  * Integrations:
     * [[Extensions|API.Unity.Util Extensions]]
