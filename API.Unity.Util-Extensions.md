@@ -2,8 +2,9 @@
 
 ## LayerMask Extensions
 
+For `GameObject`, `Collision` and `Collider` classes
+
 ```csharp
-// For GameObject, Collision and Collider classes
 bool IsInLayerMask(LayerMask layerMask);
 ```
 
