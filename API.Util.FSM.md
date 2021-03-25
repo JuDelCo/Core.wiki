@@ -59,10 +59,3 @@ IClock NewClock<T>(float elapsedSeconds) where T : ITimeDeltaEvent;
 ITimer NewTimer<T>(float seconds, Action onCompleted) where T : ITimeDeltaEvent;
 IFrameTimer NewFrameTimer<T>(int frames, Action onCompleted) where T : ITimeEvent;
 ```
-
-# SimpleFSM
-
-```csharp
-void AddState(Func<bool> condition, Action action);
-void Tick();
-```
