@@ -2,7 +2,7 @@
 
 Welcome to the Wiki !
 
-If you are new, jump straight to the [[Getting Started|Usage.Getting Started]] page. You will learn how to setup this package whenever you are using Unity or creating a native C# application.
+If you are new, jump straight to the [[Getting Started|Usage.Getting Started]] page. You will learn how to setup this package whenever you are using [[Unity|Usage.Unity-Projects]] or creating [[native C# applications|Usage.Native-CSharp-Projects]].
 
 Don't forget to read [[how to use the Service Container|Usage.Service Container]] and [[how to create your own custom services|Usage.Custom-Services]].
 
