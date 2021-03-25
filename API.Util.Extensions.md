@@ -80,6 +80,6 @@ uint ToUInt();
 # Float Extensions
 
 ```csharp
-bool IsWithin(float min, float max);
-bool IsBetween(float min, float max);
+bool IsWithin(float min, float max); // including min and max
+bool IsBetween(float min, float max); // excluding min and max
 ```
