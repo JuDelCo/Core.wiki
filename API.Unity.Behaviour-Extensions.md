@@ -1,4 +1,4 @@
-### Behaviour Extensions
+# Behaviour Extensions
 
 **Note**: Add `using Ju.Extensions;` so you can use these extension methods.
 
