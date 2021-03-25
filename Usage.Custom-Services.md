@@ -158,6 +158,9 @@ ServiceContainer.RegisterService<IMyCustomService, MyCustomService>();
 // ... so you can use them later
 var simpleService = ServiceContainer.Get<MySimpleCustomService>();
 var complexService = ServiceContainer.Get<IMyCustomService>();
+
+simpleService.MySimplePublicMethod();
+complexService.MyPublicMethod();
 ```
 
 Remember to add `using Ju.Services.Extensions;` at the top of your file if you want to use the extension methods.
