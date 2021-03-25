@@ -41,4 +41,5 @@
     * Time
     * Unity
   * Integrations:
-    * [[Extensions|API.Unity.Util Extensions]]
+    * [[Behaviour Extensions|API.Unity.Behaviour Extensions]]
+    * [[Other Extensions|API.Unity.Util Extensions]]
