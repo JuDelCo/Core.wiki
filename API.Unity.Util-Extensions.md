@@ -2,7 +2,7 @@
 
 ## LayerMask Extensions
 
-For `GameObject`, `Collision` and `Collider` classes
+For Unity `GameObject`, `Collision` and `Collider` classes.
 
 ```csharp
 bool IsInLayerMask(LayerMask layerMask);
