@@ -30,11 +30,15 @@ void OnExit();
 
 bool IsAllow();
 bool IsCurrent();
+```
 
-// --------------------------------------------------
-// Extensions (Internal)
-// --------------------------------------------------
+# State Extensions
 
+These extensions can be used **inside** of a state method.
+
+You only need to add `using Ju.Services.Extensions;` and you're ready.
+
+```csharp
 void EventSubscribe<T>(Action<T> action, int priority = 0);
 void EventSubscribe<T>(Action action, int priority = 0);
 void EventSubscribe<T>(Action<T> action, Func<T, bool> filter, int priority = 0);
