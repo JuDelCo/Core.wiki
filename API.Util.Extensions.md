@@ -66,7 +66,7 @@ TSource Last<TSource>();
 void ForEach<TSource>(Action<TSource> action);
 void ForEach<TSource>(Func<TSource, bool> action);
 void ForEachReverse<TSource>(Action<TSource> action); // allows to remove the item in the loop
-void ForEachReverse<TSource>(Func<TSource, bool> action); // allows to remove the item in the loop
+void ForEachReverse<TSource>(Func<TSource, bool> action); // allows to remove the item in the loop, return false to break the loop
 
 // Transformation
 IEnumerable<TResult> Cast<TResult>();
