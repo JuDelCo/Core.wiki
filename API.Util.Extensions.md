@@ -2,45 +2,6 @@
 
 Add first `using Ju.Extensions;` so you can use these extension methods.
 
-# String Extensions
-
-```csharp
-bool ContainsCaseInsensitive(string value);
-
-string Truncate(int maxLength);
-
-int GetSimpleHash();
-int GetDeterministicHashCode();
-```
-
-# Bool Extensions
-
-```csharp
-int ToInt();
-uint ToUInt();
-```
-
-# Float Extensions
-
-```csharp
-bool IsWithin(float min, float max);
-bool IsBetween(float min, float max);
-```
-
-# ICollection Extension
-
-```csharp
-void RemoveIf<TSource>(Func<TSource, bool> condition);
-```
-
-# IDictionary Extensions
-
-```csharp
-TValue GetOrDefault<TKey, TValue>(TKey key, TValue defaultValue = default(TValue));
-TValue GetOrInsertDefault<TKey, TValue>(TKey key, TValue defaultValue = default(TValue));
-TValue GetOrInsertNew<TKey, TValue>(TKey key) where TValue : new();
-```
-
 # IEnumerable Extensions
 
 ```csharp
@@ -82,4 +43,43 @@ IEnumerable<TSource> Reverse<TSource>();
 TSource[] ToArray<TSource>();
 IEnumerable<TSource> ToEnumerable<TSource>();
 List<TSource> ToList<TSource>();
+```
+
+# ICollection Extension
+
+```csharp
+void RemoveIf<TSource>(Func<TSource, bool> condition);
+```
+
+# IDictionary Extensions
+
+```csharp
+TValue GetOrDefault<TKey, TValue>(TKey key, TValue defaultValue = default(TValue));
+TValue GetOrInsertDefault<TKey, TValue>(TKey key, TValue defaultValue = default(TValue));
+TValue GetOrInsertNew<TKey, TValue>(TKey key) where TValue : new();
+```
+
+# String Extensions
+
+```csharp
+bool ContainsCaseInsensitive(string value);
+
+string Truncate(int maxLength);
+
+int GetSimpleHash();
+int GetDeterministicHashCode();
+```
+
+# Bool Extensions
+
+```csharp
+int ToInt();
+uint ToUInt();
+```
+
+# Float Extensions
+
+```csharp
+bool IsWithin(float min, float max);
+bool IsBetween(float min, float max);
 ```
