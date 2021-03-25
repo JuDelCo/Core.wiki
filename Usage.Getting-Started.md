@@ -34,6 +34,8 @@ using Ju.Services;
 
 public static class Core
 {
+	// Methods to get services from the service container
+
 	public static T Get<T>() =>                                  ServiceContainer.Get<T>();
 	public static T Get<T>(string id) =>                         ServiceContainer.Get<T>(id);
 
