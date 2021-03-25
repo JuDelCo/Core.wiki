@@ -9,7 +9,7 @@ bool IsInLayerMask(LayerMask layerMask);
 
 ## Color & Color32
 
-Allows implicit and explicit conversion of Color & Color32 structs to and from the Unity ones.
+Allows implicit and explicit conversion of `Color` & `Color32` structs to and from the Unity ones.
 
 ## Observable Extensions
 
