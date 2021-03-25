@@ -35,5 +35,5 @@ using Ju.Log;
 
 Log.Debug("My log message");
 Log.Info(1234.56f);
-void Exception("There was an error", exception);
+Log.Exception("There was an error", exception);
 ```
