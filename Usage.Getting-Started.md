@@ -73,6 +73,6 @@ Core.Input.Keyboard.IsKeyHeld(KeyboardKey.Space);
 Next steps
 =====================
 
-Read [[how to use the Service Container|Usage.Service Container]] and [[how to create your own Services|Usage.Services]].
+Read [[how to use the Service Container|Usage.Service Container]] and [[how to create your own Services|Usage.Custom-Services]].
 
-After that, read about the [[Update Loop Events|Usage.TimeUpdate Events]] you can use, [[how to do logging|API.Service.Log]] and what [[LinkHandlers|Usage.LinkHandlers]] are.
+After that, read about the [[Update Loop Events|Usage.TimeUpdate Events]] you can use, [[how to do logging|Usage.Logging]] and what [[LinkHandlers|Usage.LinkHandlers]] are.
