@@ -13,7 +13,6 @@
   * [[LinkHandlers|Usage.LinkHandlers]]
 * **Core API**
   * Services:
-    * [[Extensions|API.Service.Extensions]]
     * [[Coroutine|API.Service.Coroutine]]
     * [[Data|API.Service.Data]]
     * [[EventBus|API.Service.EventBus]]
