@@ -64,7 +64,7 @@ TSource Last<TSource>();
 
 // Iteration
 void ForEach<TSource>(Action<TSource> action);
-void ForEach<TSource>(Func<TSource, bool> action);
+void ForEach<TSource>(Func<TSource, bool> action); // return false to break the loop
 void ForEachReverse<TSource>(Action<TSource> action); // allows to remove the item in the loop
 void ForEachReverse<TSource>(Func<TSource, bool> action); // allows to remove the item in the loop, return false to break the loop
 
