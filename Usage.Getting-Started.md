@@ -75,4 +75,4 @@ Next steps
 
 Read [[how to use the Service Container|Usage.Service Container]] and [[how to create your own Services|Usage.Services]].
 
-After that, read about the [[TimeUpdate Events|Usage.TimeUpdate Events]] you can use and about what [[LinkHandlers|Usage.LinkHandlers]] are.
+After that, read about the [[Update Loop Events|Usage.TimeUpdate Events]] you can use, [[how to do logging|API.Service.Log]] and what [[LinkHandlers|Usage.LinkHandlers]] are.
