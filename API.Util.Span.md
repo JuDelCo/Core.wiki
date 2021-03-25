@@ -15,3 +15,9 @@ Span Seconds(float amount);
 Span Milliseconds(int amount);
 Span Microseconds(long amount);
 ```
+
+---
+
+##### `Now()`
+
+Will generate a new Span struct with the current system UTC time.
