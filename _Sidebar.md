@@ -7,7 +7,7 @@
   * [[Native C# Projects|Usage.Native CSharp Projects]]
 * **Manual**
   * [[Service Container|Usage.Service Container]]
-  * [[Custom Services|Usage.Services]]
+  * [[Custom Services|Usage.Custom Services]]
   * [[Logging|Usage.Logging]]
   * [[Update Loop Events|Usage.TimeUpdate Events]]
   * [[LinkHandlers|Usage.LinkHandlers]]
