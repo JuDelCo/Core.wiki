@@ -12,6 +12,3 @@ Finally, you can check the API for the bundled services and util classes. **Use 
 
 
 Happy coding !
-
-
-# NOTICE: I'm currently updating the Wiki, it shouldn't take more than a couple of days to finish
