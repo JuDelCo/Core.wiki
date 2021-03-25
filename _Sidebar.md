@@ -28,7 +28,7 @@
     * [[Promises|API.Util.Promises]]
     * [[Random|API.Util.Random]]
     * [[SimpleFSM|API.Util.SimpleFSM]]
-    * [[Clocks|API.Util.Time]]
+    * [[Clocks|API.Util.Clocks]]
     * [[Timers|API.Util.Timers]]
     * [[Span|API.Util.Span]]
 * **Unity API**
@@ -41,4 +41,4 @@
     * [[Unity|API.Unity.Service.Unity]]
   * Integrations:
     * [[Behaviour Extensions|API.Unity.Behaviour Extensions]]
-    * [[Other Extensions|API.Unity.Util Extensions]]
+    * [[Util Extensions|API.Unity.Util Extensions]]
