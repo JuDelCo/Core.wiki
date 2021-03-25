@@ -3,22 +3,23 @@ Service Container Lifecycle
 
 **In native C# applications**, you need to ensure the lifecycle of the Service Container and fire some events (this is all handled by the Unity Service in Unity projects).
 
-## Start:
+## Start
 
-At some point in the entry point of your program, register the services using:
+At some point in the **entry point** of the logic of your program, register the services using:
 
 ```csharp
 ServiceContainer.RegisterService<ITaskService, TaskService>();
 ServiceContainer.RegisterService<ICoroutineService, CoroutineService>();
 ServiceContainer.RegisterService<IDataService, DataService>();
 
-// Note: A C# native ITimeService provider is not developed yet, but should be easy implementing your own!
+// Note: You need to implement your custom C# native providers for these services if you need to use them
 // ServiceContainer.RegisterService<ITimeService, TimeService>();
+// ServiceContainer.RegisterService<IInputService, InputService>();
 
-// Register your custom services (optional)
+// Register your custom services
 ```
 
-**Note**: The IEventBusService is core and therefore is registered automatically, you can't unload this service.
+**Note**: The `IEventBusService` is core and therefore is registered automatically, you can't unload this service.
 
 Read more on **[[how to use the Service Container here|Usage.Service Container]]**.
 
@@ -37,7 +38,7 @@ Core.Event.Fire(new TimePreFixedUpdateEvent(fixedDeltaTime));
 Core.Event.Fire(new TimeFixedUpdateEvent(fixedDeltaTime));
 Core.Event.Fire(new TimePostFixedUpdateEvent(fixedDeltaTime));
 
-// and more ... (physics events)
+// others ... (physics events)
 ```
 
 ## Dispose
