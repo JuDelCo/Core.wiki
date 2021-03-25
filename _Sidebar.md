@@ -33,7 +33,6 @@
     * [[Span|API.Util.Span]]
 * **Unity API**
   * Services:
-    * [[Unity Services|API.Unity.Services]]
     * [[Data|API.Unity.Service.Data]]
     * [[Input|API.Unity.Service.Input]]
     * [[Log|API.Unity.Service.Log]]
