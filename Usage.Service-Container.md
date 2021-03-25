@@ -2,8 +2,6 @@ The Service Container is the dependency injection container of this framework, i
 
 There is **no automatic injection** anywhere in the code (you can implement your own though).
 
-You must get the services you want using the method `Get` of the container.
-
 # Service Container API
 
 ```csharp
