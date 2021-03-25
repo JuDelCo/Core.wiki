@@ -9,7 +9,7 @@
   * [[Service Container|Usage.Service Container]]
   * [[Custom Services|Usage.Services]]
   * [[Logging|API.Service.Log]]
-  * [[TimeUpdate Events|Usage.TimeUpdate Events]]
+  * [[Update Loop Events|Usage.TimeUpdate Events]]
   * [[LinkHandlers|Usage.LinkHandlers]]
 * Core API
   * Services
@@ -29,7 +29,8 @@
     * [[Promises|API.Util.Promises]]
     * [[Random|API.Util.Random]]
     * [[SimpleFSM|API.Util.FSM]]
-    * [[Time|API.Util.Time]]
+    * [[Clocks|API.Util.Time]]
+    * [[Timers|API.Util.Time]]
 * Unity API
   * Services
     * [[Unity Services|API.Unity.Services]]
@@ -41,4 +42,3 @@
     * Unity
   * Integration
     * [[Extensions|API.Unity.Util Extensions]]
-
