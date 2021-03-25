@@ -16,7 +16,7 @@ T Get<T>();
 void UnloadService<T>() where T : IService;
 ```
 
-### `RegisterService<T>()`
+##### `RegisterService<T>()`
 
 Register a service. The service **must** implement the empty interface IService.
 
@@ -25,30 +25,30 @@ It will be loaded right away when you get **any** service for the first time.
 You can register a service T2 but as the type T1 (T2 must inherit or implement T1) so you can use interfaces or abstract services. For example:
 
 ```csharp
-// This will register EventBusService using IEventBusService as a type
-ServiceContainer.RegisterService<IEventBusService, EventBusService>();
+// This will register TaskService using ITaskService as a type
+ServiceContainer.RegisterService<ITaskService, TaskService>();
 
-// Get the EventBusService but using the interface IEventBusService
-ServiceContainer.Get<IEventBusService>();
-// Same but using the syntactic sugar (See Getting Started page)
-Core.Get<IEventBusService>();
+// Get the TaskService but using the interface ITaskService
+ServiceContainer.Get<ITaskService>();
+// Same but using the syntactic sugar (See Getting Started page for your platform)
+Core.Get<ITaskService>();
 // Same, but shorter
-Core.Event
+Core.Task
 ```
 
-### `RegisterLazyService<T>()`
+##### `RegisterLazyService<T>()`
 
 This works the same as the previous method but the service won't load **until** you get it for the first time using `Get`.
 
-### `RegisterFactory<T>(Func<T> classConstructor)`
+##### `RegisterFactory<T>(Func<T> classConstructor)`
 
 Register a constructor function in order to set up a factory of objects. You can use any type you want.
 
-### `T Get<T>()`
+##### `T Get<T>()`
 
 This method will return a service reference or constructs a new object if it was registered as a factory.
 
-### `UnloadService<T>()`
+##### `UnloadService<T>()`
 
 Unloads a service so it won't be available anymore.
 
