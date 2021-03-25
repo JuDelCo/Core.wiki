@@ -1,8 +1,12 @@
-# Time Update Events
+# Update Loop Events
 
-In order to provide callbacks of the most common loop events (update, fixed update, etc) and for some other advanced ones, there are multiple event structs that can be used to run code at a specific time in the loop of your application.
+In order to provide callbacks of the most common loop events (update, fixed update, etc) and for some other advanced ones, there are multiple events that can be used to run code at a specific time in the loop of your application.
 
-All these events have a float property called `DeltaTime`.
+All these events have a float property called `DeltaTime` with the delta time between the last event fired of that type.
+
+# Usage
+
+Read the [[EventBus service API|API.Service.EventBus]] to see how to subscribe to events.
 
 ---
 
@@ -33,7 +37,7 @@ It will be called before the `TimeFixedUpdateEvent`. Useful for early logic that
 
 ### `TimeFixedUpdateEvent`
 
-The second most common event. Useful for any code that needs to be run every tick with the **same frequency**. Heavy code that doesn't need to run every normal tick like physics or pathfinding usually goes here.
+The second most common event. Useful for any code that needs to be run every tick with the **same frequency**. Heavy code that doesn't need to run every frame like physics or pathfinding usually goes here.
 
 ### `TimePreCollisionUpdateEvent`
 
@@ -46,7 +50,3 @@ It will be called after the `TimePreCollisionUpdateEvent` and before the `TimePo
 ### `TimePostFixedUpdateEvent`
 
 It will be called after the `TimeFixedUpdateEvent`. Useful for late logic that you need to ensure that will be run **after the FixedUpdate, PreCollision and PostCollision events**.
-
-# Usage
-
-Read the [[EventBus service API|API.Service.EventBus]] to see how to subscribe to events.
