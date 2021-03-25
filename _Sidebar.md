@@ -27,9 +27,9 @@
     * [[Observables|API.Util.Observables]]
     * [[Promises|API.Util.Promises]]
     * [[Random|API.Util.Random]]
-    * [[SimpleFSM|API.Util.FSM]]
+    * [[SimpleFSM|API.Util.SimpleFSM]]
     * [[Clocks|API.Util.Time]]
-    * [[Timers|API.Util.Time]]
+    * [[Timers|API.Util.Timers]]
 * **Unity API**
   * Services:
     * [[Unity Services|API.Unity.Services]]
