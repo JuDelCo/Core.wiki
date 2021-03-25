@@ -8,7 +8,7 @@
 * **Manual**
   * [[Service Container|Usage.Service Container]]
   * [[Custom Services|Usage.Services]]
-  * [[Logging|API.Service.Log]]
+  * [[Logging|Usage.Logging]]
   * [[Update Loop Events|Usage.TimeUpdate Events]]
   * [[LinkHandlers|Usage.LinkHandlers]]
 * **Core API**
