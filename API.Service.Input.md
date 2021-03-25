@@ -1,6 +1,6 @@
 # IInputService
 
-This service provides a high level and a low level input API.
+This service provides a high level (players, actions) and a low level (direct access to raw data) input API.
 
 ```csharp
 IEnumerable<IInputPlayer> Players;
