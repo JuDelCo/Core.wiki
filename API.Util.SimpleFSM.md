@@ -21,7 +21,8 @@ fsm.AddState(() => true, () =>
 {
 	// State logic
 	//     As the condition always return true,
-	//     this can be used as a fallback state if the first one doesn't meet the condition)
+	//     this can be used as a fallback state if the first one doesn't meet the condition
+	//     because conditions will always be checked in the order the states were added to the FSM
 });
 
 // Don't forget to tick the FSM
