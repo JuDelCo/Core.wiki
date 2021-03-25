@@ -1,6 +1,10 @@
 # -
 
+[In construction]
+
 ```csharp
+Log static class
+LogEvent
 ```
 
 ---
