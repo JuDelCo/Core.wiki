@@ -44,32 +44,41 @@ TValue GetOrInsertNew<TKey, TValue>(TKey key) where TValue : new();
 # IEnumerable Extensions
 
 ```csharp
-bool All<TSource>(Func<TSource, bool> predicate);
-bool Any<TSource>(Func<TSource, bool> predicate);
-IEnumerable<TResult> Cast<TResult>();
-IEnumerable<TSource> Concatenate<TSource>(params IEnumerable<TSource>[] others);
+// Information
+bool All<TSource>(Func<TSource, bool> predicate); // all elements satisfies the predicate?
+bool Any<TSource>(Func<TSource, bool> predicate); // any element satisfies the predicate?
 bool Contains<TSource>(TSource value);
 int Count<TSource>();
+bool IsNullOrEmpty<TSource>();
+bool Some<TSource>(Func<TSource, bool> predicate); // equivalent to .Any()
+
+// Filtering
 TSource ElementAt<TSource>(int index);
 IEnumerable<TSource> Filter<TSource>(Func<TSource, bool> predicate);
-TSource Find<TSource>(Func<TSource, bool> predicate);
-TSource Find<TSource>(TSource defaultValue, Func<TSource, bool> predicate);
-TSource FindUnique<TSource>(Func<TSource, bool> predicate);
-TSource FindUnique<TSource>(TSource defaultValue, Func<TSource, bool> predicate);
+TSource Find<TSource>(Func<TSource, bool> predicate); // throws error if not found
+TSource Find<TSource>(TSource defaultValue, Func<TSource, bool> predicate); // returns default value if not found
+TSource FindUnique<TSource>(Func<TSource, bool> predicate); // throws error if not found or more than one element found
+TSource FindUnique<TSource>(TSource defaultValue, Func<TSource, bool> predicate); // throws error if more than one element found
 TSource First<TSource>();
-IEnumerable<TResult> Flatten<TSource, TResult>(Func<TSource, IEnumerable<TResult>> selector);
+TSource Last<TSource>();
+
+// Iteration
 void ForEach<TSource>(Action<TSource> action);
 void ForEach<TSource>(Func<TSource, bool> action);
-void ForEachReverse<TSource>(Action<TSource> action);
-void ForEachReverse<TSource>(Func<TSource, bool> action);
-bool IsNullOrEmpty<TSource>();
-TSource Last<TSource>();
-IEnumerable<TResult> Map<TSource, TResult>(Func<TSource, TResult> selector);
+void ForEachReverse<TSource>(Action<TSource> action); // allows to remove the item in the loop
+void ForEachReverse<TSource>(Func<TSource, bool> action); // allows to remove the item in the loop
+
+// Transformation
+IEnumerable<TResult> Cast<TResult>();
+IEnumerable<TSource> Concatenate<TSource>(params IEnumerable<TSource>[] others);
+IEnumerable<TResult> Flatten<TSource, TResult>(Func<TSource, IEnumerable<TResult>> selector);
+IEnumerable<TResult> Map<TSource, TResult>(Func<TSource, TResult> selector); // new enumerator of another type
 IEnumerable<TSource> OrderBy<TSource, TKey>(Func<TSource, TKey> keySelector);
-TSource Reduce<TSource>(Func<TSource, TSource, TSource> function);
+TSource Reduce<TSource>(Func<TSource, TSource, TSource> function); // collapses the entire enumerator to a single object
 TResult Reduce<TSource, TResult>(TResult startValue, Func<TResult, TSource, TResult> function);
 IEnumerable<TSource> Reverse<TSource>();
-bool Some<TSource>(Func<TSource, bool> predicate);
+
+// Casting
 TSource[] ToArray<TSource>();
 IEnumerable<TSource> ToEnumerable<TSource>();
 List<TSource> ToList<TSource>();
