@@ -16,6 +16,8 @@ Span GetElapsedTime();
 
 # ClockPrecise : IClock
 
+Precise clock using System.DateTime instead of time events (will ignore time scale).
+
 ```csharp
 ClockPrecise();
 ClockPrecise(float elapsedSeconds);
