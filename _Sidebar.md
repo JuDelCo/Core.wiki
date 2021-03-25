@@ -30,6 +30,7 @@
     * [[SimpleFSM|API.Util.SimpleFSM]]
     * [[Clocks|API.Util.Time]]
     * [[Timers|API.Util.Timers]]
+    * [[Span|API.Util.Span]]
 * **Unity API**
   * Services:
     * [[Unity Services|API.Unity.Services]]
