@@ -7,3 +7,13 @@ It's also responsible to manage the lifecycle of the ServiceContainer for you in
 ```csharp
 void CancelAppQuit();
 ```
+
+### Events
+
+```csharp
+UnityAppFocusEvent(bool hasFocus);
+UnitySceneLoadedEvent(int sceneIndex, string sceneName, LoadSceneMode loadMode);
+
+UnityQuitRequestedEvent();
+UnityQuitEvent();
+```
