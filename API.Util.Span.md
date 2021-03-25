@@ -9,8 +9,9 @@ long microseconds;
 # Span (Static)
 
 ```csharp
-Span zero;
 Span Now();
+
+Span zero;
 Span Seconds(float amount);
 Span Milliseconds(int amount);
 Span Microseconds(long amount);
