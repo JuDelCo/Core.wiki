@@ -1,6 +1,6 @@
-# IDataService (Extensions)
+# ICacheService (Extensions)
 
-Extension methods to allow using the `IDataService` with ScriptableObjects
+Extension methods to allow using the `ICacheService` with ScriptableObjects
 
 ```csharp
 T InstanceSO<T>();
