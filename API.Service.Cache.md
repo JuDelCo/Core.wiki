@@ -1,4 +1,4 @@
-# IDataService
+# ICacheService
 
 This service provides a centralized storage of objects. Can be used to store and retrieve easily objects using string identifiers.
 
@@ -27,8 +27,8 @@ IEnumerable<Type> ListGetTypes();
 ### Events
 
 ```csharp
-DataAddEvent(Type type, object obj);
-DataRemoveEvent(Type type, object obj);
+CacheAddEvent(Type type, object obj);
+CacheRemoveEvent(Type type, object obj);
 ```
 
 ---
