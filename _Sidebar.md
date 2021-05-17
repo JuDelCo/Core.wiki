@@ -14,7 +14,7 @@
 * **Core API**
   * Services:
     * [[Coroutine|API.Service.Coroutine]]
-    * [[Data|API.Service.Data]]
+    * [[Cache|API.Service.Cache]]
     * [[EventBus|API.Service.EventBus]]
     * [[Input|API.Service.Input]]
     * [[Task|API.Service.Task]]
@@ -33,7 +33,7 @@
     * [[Span|API.Util.Span]]
 * **Unity API**
   * Services:
-    * [[Data|API.Unity.Service.Data]]
+    * [[Cache|API.Unity.Service.Cache]]
     * [[Input|API.Unity.Service.Input]]
     * [[Log|API.Unity.Service.Log]]
     * [[PrefabPool|API.Unity.Service.PrefabPool]]
