@@ -10,7 +10,7 @@ At some point in the **entry point** of the logic of your program, register the 
 ```csharp
 ServiceContainer.RegisterService<ITaskService, TaskService>();
 ServiceContainer.RegisterService<ICoroutineService, CoroutineService>();
-ServiceContainer.RegisterService<IDataService, DataService>();
+ServiceContainer.RegisterService<ICacheService, CacheService>();
 
 // Note: You need to implement your custom C# native providers for these services if you need to use them
 // ServiceContainer.RegisterService<ITimeService, TimeService>();
