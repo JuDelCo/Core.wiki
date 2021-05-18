@@ -16,7 +16,7 @@ public static class Bootstrap
 
 		ServiceContainer.RegisterService<ITaskService, TaskService>();
 		ServiceContainer.RegisterService<ICoroutineService, CoroutineService>();
-		ServiceContainer.RegisterService<IDataService, DataService>();
+		ServiceContainer.RegisterService<ICacheService, CacheService>();
 
 		// Unity related services
 
