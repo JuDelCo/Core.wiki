@@ -44,7 +44,7 @@ public static class Core
 	public static IEventBusService Event =>                      ServiceContainer.Get<IEventBusService>();
 	public static ITaskService Task =>                           ServiceContainer.Get<ITaskService>();
 	public static ICoroutineService Coroutine =>                 ServiceContainer.Get<ICoroutineService>();
-	public static IDataService Data =>                           ServiceContainer.Get<IDataService>();
+	public static ICacheService Cache =>                         ServiceContainer.Get<ICacheService>();
 
 	// Unity related services
 	// Note: Comment out if you are using Unity
