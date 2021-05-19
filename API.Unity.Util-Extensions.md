@@ -19,3 +19,22 @@ This method will use a `BehaviourLinkHandler` to subscribe the `Behaviour` to th
 ```csharp
 void Subscribe<T>(Behaviour actor, Action<T> action, bool alwaysActive = false);
 ```
+
+## Clock Constructors
+
+```csharp
+Clock(Behaviour behaviour, bool alwaysActive = false);
+Clock(float elapsedSeconds, Behaviour behaviour, bool alwaysActive = false);
+```
+
+## Timer Constructor
+
+```csharp
+Timer(float seconds, Action onCompleted, Behaviour behaviour, bool alwaysActive = false);
+```
+
+## FrameTimer Constructor
+
+```csharp
+FrameTimer(int frames, Action onCompleted, Behaviour behaviour, bool alwaysActive = false);
+```
