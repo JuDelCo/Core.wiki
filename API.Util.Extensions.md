@@ -57,6 +57,11 @@ void RemoveIf<TSource>(Func<TSource, bool> condition);
 TValue GetOrDefault<TKey, TValue>(TKey key, TValue defaultValue = default(TValue));
 TValue GetOrInsertDefault<TKey, TValue>(TKey key, TValue defaultValue = default(TValue));
 TValue GetOrInsertNew<TKey, TValue>(TKey key) where TValue : new();
+
+void ForEachKey<TKey, TValue>(Action<TKey> action);
+void ForEachKeyReverse<TKey, TValue>(Action<TKey> action);
+void ForEachValue<TKey, TValue>(Action<TValue> action);
+void ForEachValueReverse<TKey, TValue>(Action<TValue> action);
 ```
 
 # String Extensions
