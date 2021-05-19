@@ -10,6 +10,11 @@ Clock(float elapsedSeconds);
 Clock(Func<bool> updateCondition);
 Clock(float elapsedSeconds, Func<bool> updateCondition);
 
+Clock(IService service);
+Clock(float elapsedSeconds, IService service);
+Clock(State state);
+Clock(float elapsedSeconds, State state);
+
 Span Reset(float elapsedSeconds = 0f);
 Span GetElapsedTime();
 ```
