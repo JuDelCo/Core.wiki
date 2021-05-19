@@ -9,6 +9,8 @@ Clock();
 Clock(float elapsedSeconds);
 Clock(Func<bool> updateCondition);
 Clock(float elapsedSeconds, Func<bool> updateCondition);
+Clock(Behaviour behaviour, bool alwaysActive = false);
+Clock(float elapsedSeconds, Behaviour behaviour, bool alwaysActive = false);
 
 Span Reset(float elapsedSeconds = 0f);
 Span GetElapsedTime();
