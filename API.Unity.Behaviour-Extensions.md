@@ -43,4 +43,10 @@ IClock NewClock<T>(bool alwaysActive = false) where T : ITimeDeltaEvent;
 IClock NewClock<T>(float elapsedSeconds, bool alwaysActive = false) where T : ITimeDeltaEvent;
 ITimer NewTimer<T>(float seconds, Action onCompleted, bool alwaysActive = false) where T : ITimeDeltaEvent;
 IFrameTimer NewFrameTimer<T>(int frames, Action onCompleted, bool alwaysActive = false) where T : ITimeEvent;
+
+void NodeSubscribe(JNode node, Action<JNode> action, bool alwaysActive = false);
+void NodeSubscribe(JNode node, Action action, bool alwaysActive = false);
+void DataSubscribe<T>(JData<T> node, Action<JData<T>> action, bool alwaysActive = false);
+Action<T> DataBind<T>(JData<T> node, Action<JData<T>> action, bool alwaysActive = false);
+Action<TRemote> DataBind<T, TRemote>(JData<T> node, Action<JData<T>> action, Func<TRemote, T> converter, bool alwaysActive = false);
 ```
