@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Time`
+
 # Time Update Events
 
 In order to provide callbacks of the most common loop events (update, fixed update, etc) and for some other advanced ones, there are multiple events that can be used to run code at a specific time in the loop of your application.
