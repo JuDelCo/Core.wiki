@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Services`
+
 # ICoroutineService
 
 This service handles coroutines and their lifecycle.
