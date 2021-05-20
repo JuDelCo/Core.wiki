@@ -55,7 +55,7 @@ JData<Vector4> AsDataVector4();
 
 ```csharp
 // Useful when defining your own struct based on JDict
-protected JData<UnityEngine.Color> GetDataColor(string key);
+protected JData<Color> GetDataColor(string key);
 protected JData<Color32> GetDataColor32(string key);
 protected JData<Vector2> GetDataVector2(string key);
 protected JData<Vector2Int> GetDataVector2Int(string key);
@@ -75,7 +75,7 @@ Vector2Int AsVector2Int(Vector2Int defaultValue = default(Vector2Int));
 Vector3 AsVector3(Vector3 defaultValue = default(Vector3));
 Vector3Int AsVector3Int(Vector3Int defaultValue = default(Vector3Int));
 Vector4 AsVector4(Vector4 defaultValue = default(Vector4));
-void Set(UnityEngine.Color value, bool prependHashChar = false);
+void Set(Color value, bool prependHashChar = false);
 void Set(Color32 value, bool prependHashChar = false);
 void Set(Vector2 value);
 void Set(Vector2Int value);
@@ -88,7 +88,7 @@ void Set(Vector4 value);
 
 ```csharp
 // Cast.This(string)
-Color AsColor(Color defaultValue = default(UnityEngine.Color));
+Color AsColor(Color defaultValue = default(Color));
 Color32 AsColor32(Color32 defaultValue = default(Color32));
 Vector2 AsVector2(Vector2 defaultValue = default(Vector2));
 Vector2Int AsVector2Int(Vector2Int defaultValue = default(Vector2Int));
