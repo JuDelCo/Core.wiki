@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Data`
+
 # JNode : IDisposable, IEnumerable< JNode >
 
 ```csharp
