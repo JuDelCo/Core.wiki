@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Services`
+
 # ITaskService
 
 This service provides helper methods to do asynchronous tasks.
