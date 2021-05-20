@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Promises`
+
 # IPromise
 
 ```csharp
