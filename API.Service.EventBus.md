@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Services`
+
 # IEventBusService
 
 This service provides an event bus. Used by several other services as well.
