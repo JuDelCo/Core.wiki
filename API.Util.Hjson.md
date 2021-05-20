@@ -41,7 +41,7 @@ void Save(Stream stream, Stringify format = Stringify.Plain);
 void Save(TextWriter textWriter, Stringify format = Stringify.Plain);
 object ToValue();
 string ToString(HjsonOptions options);
-string ToString(Stringify format);
+string ToString(Stringify format); // Hjson, Formatted (Json) , Plain (Json)
 string ToString();
 
 bool Qb();
