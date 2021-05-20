@@ -1,3 +1,5 @@
+**_Namespaces_**: `Ju.Services` & `Ju.Input`
+
 # IInputService
 
 This service provides a high level (players, actions) and a low level (direct access to raw data) input API.
