@@ -1,4 +1,4 @@
-**_Namespace_**: `Ju.Services`
+**_Namespaces_**: `Ju.Services` & `Ju.Services.Extensions`
 
 ---
 
