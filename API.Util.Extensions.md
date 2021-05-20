@@ -1,6 +1,4 @@
-### Important
-
-Add first `using Ju.Extensions;` so you can use these extension methods.
+**_Namespace_**: `Ju.Extensions`
 
 # IEnumerable Extensions
 
