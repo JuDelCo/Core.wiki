@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Observables`
+
 # Observable < T >
 
 ```csharp
