@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.FSM`
+
 # SimpleFSM
 
 Extremely simplified finite state machine.
