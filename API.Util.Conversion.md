@@ -1,1 +1,197 @@
--- todo
+# DataTypeConverter (static class)
+
+Allows you to convert data between types if there is an available converter method registered.
+
+Used internally by the [[Data|API.Util.Data]] classes to serialize custom data to Hjson/Json (`ToHjson` & `ToJson` extension methods) and when using the `SetRawData` method (in case the set data type is different to the JData<T> type).
+
+**Note:** If the type can't be converted/serialized/deserialized the conversion will throw an Exception.
+
+```csharp
+void AddConverter(ConversionType type, Func<object, object> converter);
+bool HasConverter(ConversionType type);
+Func<object, object> GetConverter(ConversionType type);
+void RemoveConverter(ConversionType type);
+```
+
+This is the list of the available built-int converters, you can add or replace any converter as you need.
+
+| From Type | To Type |
+| --------- | ------- |
+| bool | byte |
+| bool | sbyte |
+| bool | float |
+| bool | double |
+| bool | decimal |
+| bool | short |
+| bool | int |
+| bool | long |
+| bool | ushort |
+| bool | uint |
+| bool | ulong |
+| byte | bool |
+| byte | sbyte |
+| byte | float |
+| byte | double |
+| byte | decimal |
+| byte | short |
+| byte | int |
+| byte | long |
+| byte | ushort |
+| byte | uint |
+| byte | ulong |
+| sbyte | bool |
+| sbyte | byte |
+| sbyte | float |
+| sbyte | double |
+| sbyte | decimal |
+| sbyte | short |
+| sbyte | int |
+| sbyte | long |
+| sbyte | ushort |
+| sbyte | uint |
+| sbyte | ulong |
+| float | bool |
+| float | byte |
+| float | sbyte |
+| float | double |
+| float | decimal |
+| float | short |
+| float | int |
+| float | long |
+| float | ushort |
+| float | uint |
+| float | ulong |
+| double | bool |
+| double | byte |
+| double | sbyte |
+| double | float |
+| double | decimal |
+| double | short |
+| double | int |
+| double | long |
+| double | ushort |
+| double | uint |
+| double | ulong |
+| decimal | bool |
+| decimal | byte |
+| decimal | sbyte |
+| decimal | float |
+| decimal | double |
+| decimal | short |
+| decimal | int |
+| decimal | long |
+| decimal | ushort |
+| decimal | uint |
+| decimal | ulong |
+| short | bool |
+| short | byte |
+| short | sbyte |
+| short | float |
+| short | double |
+| short | decimal |
+| short | int |
+| short | long |
+| short | ushort |
+| short | uint |
+| short | ulong |
+| int | bool |
+| int | byte |
+| int | sbyte |
+| int | float |
+| int | double |
+| int | decimal |
+| int | short |
+| int | long |
+| int | ushort |
+| int | uint |
+| int | ulong |
+| long | bool |
+| long | byte |
+| long | sbyte |
+| long | float |
+| long | double |
+| long | decimal |
+| long | short |
+| long | int |
+| long | ushort |
+| long | uint |
+| long | ulong |
+| ushort | bool |
+| ushort | byte |
+| ushort | sbyte |
+| ushort | float |
+| ushort | double |
+| ushort | decimal |
+| ushort | short |
+| ushort | int |
+| ushort | long |
+| ushort | uint |
+| ushort | ulong |
+| uint | bool |
+| uint | byte |
+| uint | sbyte |
+| uint | float |
+| uint | double |
+| uint | decimal |
+| uint | short |
+| uint | int |
+| uint | long |
+| uint | ushort |
+| uint | ulong |
+| ulong | bool |
+| ulong | byte |
+| ulong | sbyte |
+| ulong | float |
+| ulong | double |
+| ulong | decimal |
+| ulong | short |
+| ulong | int |
+| ulong | long |
+| ulong | ushort |
+| ulong | uint |
+| bool | string |
+| byte | string |
+| sbyte | string |
+| float | string |
+| double | string |
+| decimal | string |
+| short | string |
+| int | string |
+| long | string |
+| ushort | string |
+| uint | string |
+| ulong | string |
+| char | string |
+| string | bool |
+| string | byte |
+| string | sbyte |
+| string | float |
+| string | double |
+| string | decimal |
+| string | short |
+| string | int |
+| string | long |
+| string | ushort |
+| string | uint |
+| string | ulong |
+| string | char |
+| Color | Color32 |
+| Color32 | Color |
+| Vector2Int | Vector2 |
+| Vector3Int | Vector3 |
+| Vector2 | Vector2Int |
+| Vector3 | Vector3Int |
+| Color | string |
+| Color32 | string |
+| Vector2 | string |
+| Vector2Int | string |
+| Vector3 | string |
+| Vector3Int | string |
+| Vector4 | string |
+| string | Color |
+| string | Color32 |
+| string | Vector2 |
+| string | Vector2Int |
+| string | Vector3 |
+| string | Vector3Int |
+| string | Vector4 |
