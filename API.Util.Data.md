@@ -53,12 +53,13 @@ JData<string> AsDataString();
 JData<DateTime> AsDataDateTime();
 ```
 
-# JDict : JNode, IDictionary<string, JNode>
+# JDict : JNode, IDictionary< string, JNode >
 
 ```csharp
 JDict();
 JDict(bool reseteable, bool subscribeToChildren = true);
 JDict(bool reseteable, int capacity, bool subscribeToChildren = true);
+
 bool IsReseteable();
 bool IsSubscribingToChildren();
 void Add<T>(string key, T value);
@@ -105,14 +106,94 @@ protected JData<ulong> GetDataULong(string key);
 protected JData<ulong> GetDataUInt64(string key);
 ```
 
-# JList
+# JList : JNode, IList< JNode >
 
 ```csharp
+JList();
+JList(bool reseteable, bool subscribeToChildren = true);
+JList(bool reseteable, int capacity, bool subscribeToChildren = true);
+
+bool IsReseteable();
+bool IsSubscribingToChildren();
+void Add<T>(T value);
+void Add<T>(T value, T defaultValue);
+void Add<T>(IEnumerable<T> values);
+void Add<T>(IEnumerable<T> values, T defaultValue);
+void Add(IEnumerable<JNode> nodes);
+void Insert<T>(int index, T value);
+void Insert<T>(int index, T value, T defaultValue);
+bool Contains<T>(T value);
+int IndexOf<T>(T value);
+void Move(int oldIndex, int newIndex);
+bool Remove<T>(T value);
+void Clear(bool triggerOnlyOnce = true);
+void TrimExcess();
+string ToString();
 ```
 
-# JData
+# IJData
 
 ```csharp
+Type GetDataType();
+object GetRawData();
+void SetRawData(object data);
+```
+
+# JData< T > : JNode, IJData
+
+```csharp
+JData(T value = default(T));
+JData(T value, T defaultValue = default(T));
+
+T DefaultValue;
+T Value;
+T ValueSilent;
+
+void Subscribe(ILinkHandler handle, Action<JData<T>> action);
+string ToString();
+
+Action<T> Bind<T>(ILinkHandler handle, Action<JData<T>> action);
+Action<TRemote> Bind<T, TRemote>(ILinkHandler handle, Action<JData<T>> action, Func<TRemote, T> converter);
+
+// Extension methods for JData<string> only
+T AsEnum<T>(T defaultValue = default(T)) where T : struct, Enum;
+bool AsBool(bool defaultValue = default(bool));
+byte AsByte(byte defaultValue = default(byte));
+sbyte AsSByte(sbyte defaultValue = default(sbyte));
+char AsChar(char defaultValue = default(char));
+float AsSingle(float defaultValue = default(float));
+float AsFloat(float defaultValue = default(float));
+double AsDouble(double defaultValue = default(double));
+double AsFloat64(double defaultValue = default(double));
+decimal AsDecimal(decimal defaultValue = default(decimal));
+decimal AsFloat128(decimal defaultValue = default(decimal));
+short AsShort(short defaultValue = default(short));
+short AsInt16(short defaultValue = default(short));
+int AsInt(int defaultValue = default(int));
+int AsInt32(int defaultValue = default(int));
+long AsLong(long defaultValue = default(long));
+long AsInt64(long defaultValue = default(long));
+ushort AsUShort(ushort defaultValue = default(ushort));
+ushort AsUInt16(ushort defaultValue = default(ushort));
+uint AsUInt(uint defaultValue = default(uint));
+uint AsUInt32(uint defaultValue = default(uint));
+ulong AsULong(ulong defaultValue = default(ulong));
+ulong AsUInt64(ulong defaultValue = default(ulong));
+DateTime AsDateTimeFromUnixTimeStamp(this JData<string> data)
+void Set<T>(T value) where T : Enum;
+void Set(bool value);
+void Set(byte value);
+void Set(sbyte value);
+void Set(char value);
+void Set(float value);
+void Set(double value);
+void Set(decimal value);
+void Set(short value);
+void Set(int value);
+void Set(long value);
+void Set(ushort value);
+void Set(uint value);
+void Set(ulong value;
 ```
 
 # JRef
