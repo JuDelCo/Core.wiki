@@ -1,5 +1,7 @@
 **_Namespace_**: `Ju.Services`
 
+---
+
 Services are a great way to have a piece of code **with state** anywhere avaliable.
 
 If you don't need state, you may consider using extension methods instead (functional programming).
