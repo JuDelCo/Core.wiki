@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Services`
+
 # IPrefabPoolService
 
 This service handles pools of GameObjects / Components / Prefabs.
