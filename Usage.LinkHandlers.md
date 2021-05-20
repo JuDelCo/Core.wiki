@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Handlers`
+
 # LinkHandlers
 
 LinkHandlers are classes that implements the following interface:
