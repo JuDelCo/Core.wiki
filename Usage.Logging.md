@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Log`
+
 # Logging
 
 There are a static class named `Log` in the namespace `Ju.Log` that provides static methods to generate logs in your application.
