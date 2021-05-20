@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Time`
+
 # Timer < T > : ITimer
 
 where `T : ITimeDeltaEvent`
