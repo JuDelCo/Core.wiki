@@ -142,3 +142,27 @@ string AsString();
 | string | Vector3 |
 | string | Vector3Int |
 | string | Vector4 |
+
+## JsonValue Extensions
+
+```csharp
+Color GetValue(Color defaultValue = default(Color));
+Color32 GetValue(Color32 defaultValue = default(Color32));
+Vector2 GetValue(Vector2 defaultValue = default(Vector2));
+Vector2Int GetValue(Vector2Int defaultValue = default(Vector2Int));
+Vector3 GetValue(Vector3 defaultValue = default(Vector3));
+Vector3Int GetValue(Vector3Int defaultValue = default(Vector3Int));
+Vector4 GetValue(Vector4 defaultValue = default(Vector4));
+```
+
+## JsonObject Extensions
+
+```csharp
+Color GetValue(string key, Color defaultValue = default(Color));
+Color32 GetValue(string key, Color32 defaultValue = default(Color32));
+Vector2 GetValue(string key, Vector2 defaultValue = default(Vector2));
+Vector2Int GetValue(string key, Vector2Int defaultValue = default(Vector2Int));
+Vector3 GetValue(string key, Vector3 defaultValue = default(Vector3));
+Vector3Int GetValue(string key, Vector3Int defaultValue = default(Vector3Int));
+Vector4 GetValue(string key, Vector4 defaultValue = default(Vector4);
+```
