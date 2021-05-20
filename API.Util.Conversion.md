@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Data.Conversion`
+
 # Cast (static class)
 
 Allows you to convert data between types using default values if there is an exception trying to convert the type.
