@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Random`
+
 # RandomGenerator
 
 ```csharp
