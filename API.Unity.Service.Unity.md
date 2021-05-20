@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Services`
+
 # IUnityService
 
 This service handles the Time Update events and expose new ones.
