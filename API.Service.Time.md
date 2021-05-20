@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Services`
+
 # ITimeService
 
 This service provides time related info and manages the time scale of the game.
