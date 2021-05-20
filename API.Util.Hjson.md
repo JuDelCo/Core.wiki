@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Hjson`
+
 ## HjsonValue (static methods)
 
 ```csharp
