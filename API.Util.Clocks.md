@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Time`
+
 # Clock < T > : IClock
 
 where `T : ITimeDeltaEvent`
