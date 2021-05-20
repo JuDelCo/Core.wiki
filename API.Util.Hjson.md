@@ -49,7 +49,7 @@ int Qi();
 long Ql();
 double Qd();
 string Qs();
-string Qstr();
+string Qstr(); // Any value as string
 JsonObject Qo();
 JsonArray Qa();
 
