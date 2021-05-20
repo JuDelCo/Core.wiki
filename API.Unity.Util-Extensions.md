@@ -1,4 +1,4 @@
-**Note**: Add first `using Ju.Extensions;` so you can use these extension methods.
+**_Namespaces_**: `Ju.Extensions` + `The namespace use for each util class`
 
 ## LayerMask Extensions
 
