@@ -51,6 +51,11 @@ JData<ulong> AsDataULong();
 JData<ulong> AsDataUInt64();
 JData<string> AsDataString();
 JData<DateTime> AsDataDateTime();
+
+string ToHjson();
+string ToJson(bool compact = false);
+void UpdateFromHjson(string hjson, bool clearLists = true);
+void UpdateFromJson(string json, bool clearLists = true);
 ```
 
 # JDict : JNode, IDictionary< string, JNode >
@@ -131,15 +136,7 @@ void TrimExcess();
 string ToString();
 ```
 
-# IJData
-
-```csharp
-Type GetDataType();
-object GetRawData();
-void SetRawData(object data);
-```
-
-# JData< T > : JNode, IJData
+# JData< T > : JNode
 
 ```csharp
 JData(T value = default(T));
@@ -150,6 +147,9 @@ T Value;
 T ValueSilent;
 
 void Subscribe(ILinkHandler handle, Action<JData<T>> action);
+Type GetDataType();
+object GetRawData();
+void SetRawData(object data);
 string ToString();
 
 Action<T> Bind<T>(ILinkHandler handle, Action<JData<T>> action);
@@ -196,12 +196,26 @@ void Set(uint value);
 void Set(ulong value;
 ```
 
-# JRef
+# JRef : JNode
 
 ```csharp
+JRef(JNode reference = null, bool subscribeToRef = false);
+
+JNode Reference;
+
+string ToString();
 ```
 
-# JNodeHjson
+# JNodeHjson (static class)
 
 ```csharp
+JNode Parse(string hjson);
+JNode Parse(JsonValue data);
+```
+
+# JNodeJson (static class)
+
+```csharp
+JNode Parse(string json);
+JNode Parse(JsonValue data);
 ```
