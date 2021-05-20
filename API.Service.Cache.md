@@ -1,3 +1,5 @@
+**_Namespace_**: `Ju.Services`
+
 # ICacheService
 
 This service provides a centralized storage of objects. Can be used to store and retrieve easily objects using string identifiers.
