@@ -42,14 +42,47 @@ FrameTimer(int frames, Action onCompleted, Behaviour behaviour, bool alwaysActiv
 ## JNode extensions
 
 ```csharp
+JData<Color> AsDataColor();
+JData<Color32> AsDataColor32();
+JData<Vector2> AsDataVector2();
+JData<Vector2Int> AsDataVector2Int();
+JData<Vector3> AsDataVector3();
+JData<Vector3Int> AsDataVector3Int();
+JData<Vector4> AsDataVector4();
 ```
 
-## JDict extensions
+## JDict protected methods
 
 ```csharp
+// Useful when defining your own struct based on JDict
+protected JData<UnityEngine.Color> GetDataColor(string key);
+protected JData<Color32> GetDataColor32(string key);
+protected JData<Vector2> GetDataVector2(string key);
+protected JData<Vector2Int> GetDataVector2Int(string key);
+protected JData<Vector3> GetDataVector3(string key);
+protected JData<Vector3Int> GetDataVector3Int(string key);
+protected JData<Vector4> GetDataVector4(string key);
 ```
 
-JData< T >
+## JData< T > extensions
+
+```csharp
+// Extension methods for JData<string> only
+Color AsColor(Color defaultValue = default(Color));
+Color32 AsColor32(Color32 defaultValue = default(Color32));
+Vector2 AsVector2(Vector2 defaultValue = default(Vector2));
+Vector2Int AsVector2Int(Vector2Int defaultValue = default(Vector2Int));
+Vector3 AsVector3(Vector3 defaultValue = default(Vector3));
+Vector3Int AsVector3Int(Vector3Int defaultValue = default(Vector3Int));
+Vector4 AsVector4(Vector4 defaultValue = default(Vector4));
+void Set(UnityEngine.Color value, bool prependHashChar = false);
+void Set(Color32 value, bool prependHashChar = false);
+void Set(Vector2 value);
+void Set(Vector2Int value);
+void Set(Vector3 value);
+void Set(Vector3Int value);
+void Set(Vector4 value);
+```
 
 ## Conversion Cast Extensions
 
