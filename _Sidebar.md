@@ -23,6 +23,7 @@
     * [[Extensions|API.Util.Extensions]]
     * [[Color|API.Util.Color]]
     * [[FSM|API.Util.FSM]]
+    * [[Conversion|API.Util.Conversion]]
     * [[Data|API.Util.Data]]
     * [[ObjectPool|API.Util.ObjectPool]]
     * [[Observables|API.Util.Observables]]
