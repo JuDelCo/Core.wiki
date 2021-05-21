@@ -147,6 +147,24 @@ string ToString();
 string ToString(int maxDepth);
 ```
 
+# JList<T> : JList, IList< T > where T : JNode
+
+```csharp
+JList();
+JList(bool reseteable, bool subscribeToChildren = true);
+JList(bool reseteable, int capacity, bool subscribeToChildren = true);
+
+T this[int index];
+void Add(T node);
+void Add(IEnumerable<T> nodes);
+void Insert(int index, T node);
+bool Contains(T node);
+void CopyTo(T[] array, int arrayIndex);
+IEnumerator<T> GetEnumerator();
+int IndexOf(T node);
+bool Remove(T node);
+```
+
 # JData< T > : JNode
 
 ```csharp
