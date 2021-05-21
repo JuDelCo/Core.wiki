@@ -13,6 +13,8 @@ int GetSubscriberCount();
 void Detach();
 JNode Clone();
 bool IsDisposed();
+string ToString();
+string ToString(int maxDepth);
 
 bool IsDict();
 bool IsList();
@@ -54,8 +56,9 @@ JData<ulong> AsDataUInt64();
 JData<string> AsDataString();
 JData<DateTime> AsDataDateTime();
 
-string ToHjson();
-string ToJson(bool compact = false);
+string ToHjson(int maxDepth = -1);
+string ToJson(int maxDepth);
+string ToJson(bool compact = false, int maxDepth = -1);
 void UpdateFromHjson(string hjson, bool clearLists = true);
 void UpdateFromJson(string json, bool clearLists = true);
 ```
@@ -79,13 +82,18 @@ void Move(string oldKey, string newKey);
 void Remove(JNode node);
 void Clear(bool triggerOnlyOnce = true);
 string ToString();
+string ToString(int maxDepth);
 
 // Useful when defining your own struct based on JDict
 protected T GetDict<T>(string key) where T : JDict, new();
 protected JDict GetDict(string key, bool reseteable = false, int capacity = 0, bool subscribeToChildren = true);
 protected JDict GetDict(string key, int capacity = 0);
-protected JList GetList(string key, bool reseteable = true, int capacity = 0, bool subscribeToChildren = true);
-protected JList GetList(string key, int capacity = 0);
+protected JList GetList(string key, bool reseteable = true, int capacity = 0, bool subscribeToChildren = true) where T : JNode;
+protected JList GetList(string key, int capacity = 0) where T : JNode;
+
+protected JList<T> GetList<T>(string key, bool reseteable = true, int capacity = 0, bool subscribeToChildren = true);
+protected JList<T> GetList<T>(string key, int capacity = 0);
+
 protected JData<T> GetData<T>(string key, T defaultValue = default(T));
 protected JData<T> GetData<T>(string key, T defaultValue, T value = default(T));
 protected JData<string> GetDataString(string key);
@@ -136,6 +144,7 @@ bool Remove<T>(T value);
 void Clear(bool triggerOnlyOnce = true);
 void TrimExcess();
 string ToString();
+string ToString(int maxDepth);
 ```
 
 # JData< T > : JNode
@@ -153,6 +162,7 @@ Type GetDataType();
 object GetRawData();
 void SetRawData(object data);
 string ToString();
+string ToString(int maxDepth);
 
 Action<T> Bind<T>(ILinkHandler handle, Action<JData<T>> action);
 Action<TRemote> Bind<T, TRemote>(ILinkHandler handle, Action<JData<T>> action, Func<TRemote, T> converter);
@@ -206,6 +216,7 @@ JRef(JNode reference = null, bool subscribeToRef = false);
 JNode Reference;
 
 string ToString();
+string ToString(int maxDepth);
 ```
 
 # JNodeHjson (static class)
