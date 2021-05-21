@@ -147,7 +147,7 @@ string ToString();
 string ToString(int maxDepth);
 ```
 
-# JList<T> : JList, IList< T > where T : JNode
+# JList< T > : JList, IList< T > where T : JNode
 
 ```csharp
 JList();
