@@ -86,3 +86,9 @@ uint ToUInt();
 bool IsWithin(float min, float max); // including min and max
 bool IsBetween(float min, float max); // excluding min and max
 ```
+
+# Type Extensions
+
+```csharp
+string GetFriendlyName(bool aliasNullable = true, bool includeSpaceAfterComma = true);
+```
