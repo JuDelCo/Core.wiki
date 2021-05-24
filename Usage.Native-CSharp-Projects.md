@@ -29,14 +29,14 @@ During the update loop of your application you need to fire events so some Servi
 
 ```csharp
 // Update loop
-Core.Event.Fire(new TimePreUpdateEvent(deltaTime));
-Core.Event.Fire(new TimeUpdateEvent(deltaTime));
-Core.Event.Fire(new TimePostUpdateEvent(deltaTime));
+ServiceContainer.Get<IEventBusService>().Fire(new TimePreUpdateEvent(deltaTime));
+ServiceContainer.Get<IEventBusService>().Fire(new TimeUpdateEvent(deltaTime));
+ServiceContainer.Get<IEventBusService>().Fire(new TimePostUpdateEvent(deltaTime));
 
 // Fixed update loop
-Core.Event.Fire(new TimePreFixedUpdateEvent(fixedDeltaTime));
-Core.Event.Fire(new TimeFixedUpdateEvent(fixedDeltaTime));
-Core.Event.Fire(new TimePostFixedUpdateEvent(fixedDeltaTime));
+ServiceContainer.Get<IEventBusService>().Fire(new TimePreFixedUpdateEvent(fixedDeltaTime));
+ServiceContainer.Get<IEventBusService>().Fire(new TimeFixedUpdateEvent(fixedDeltaTime));
+ServiceContainer.Get<IEventBusService>().Fire(new TimePostFixedUpdateEvent(fixedDeltaTime));
 
 // others ... (physics events)
 ```
