@@ -13,8 +13,9 @@ ServiceContainer.RegisterService<ICoroutineService, CoroutineService>();
 ServiceContainer.RegisterService<ICacheService, CacheService>();
 
 // Note: You need to implement your custom C# native providers for these services if you need to use them
-// ServiceContainer.RegisterService<ITimeService, TimeService>();
-// ServiceContainer.RegisterService<IInputService, InputService>();
+// ServiceContainer.RegisterService<ILogService, LogConsoleService>();
+// ServiceContainer.RegisterService<IInputService, InputUnityService>();
+// ServiceContainer.RegisterService<ITimeService, UnityTimeService>();
 
 // Register your custom services
 ```
