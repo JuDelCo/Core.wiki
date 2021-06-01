@@ -65,8 +65,11 @@ IClock NewClock<T>(float elapsedSeconds) where T : ITimeDeltaEvent;
 ITimer NewTimer<T>(float seconds, Action onCompleted) where T : ITimeDeltaEvent;
 IFrameTimer NewFrameTimer<T>(int frames, Action onCompleted) where T : ITimeEvent;
 
-void NodeSubscribe(JNode node, Action<JNode> action);
+void NodeSubscribe(JNode node, Action<JNode, JNodeEvent> action);
+void NodeSubscribe(JNode node, JNodeEvent eventFilter, Action<JNode> action);
+void NodeSubscribe<T>(JNode node, JNodeEvent eventFilter, Action<T> action) where T : JNode;
 void NodeSubscribe(JNode node, Action action);
+void NodeSubscribe(JNode node, JNodeEvent eventFilter, Action action);
 void DataSubscribe<T>(JData<T> node, Action<JData<T>> action);
 Action<T> DataBind<T>(JData<T> node, Action<JData<T>> action);
 Action<TRemote> DataBind<T, TRemote>(JData<T> node, Action<JData<T>> action, Func<TRemote, T> converter);
