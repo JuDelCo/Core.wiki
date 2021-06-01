@@ -18,6 +18,7 @@ Color Grayscale();
 float Hue();
 Color Invert();
 float Saturation();
+Color Clamp01();
 ```
 
 ### Color (Static)
