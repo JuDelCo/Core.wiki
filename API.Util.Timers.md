@@ -44,3 +44,31 @@ int GetDuration();
 int GetElapsedFrames();
 int GetFramesLeft();
 ```
+
+# TimeSince
+
+```csharp
+implicit operator float(TimeSince timeSince);
+implicit operator TimeSince(float seconds);
+```
+
+# TimeSinceUnscaled
+
+```csharp
+implicit operator float(TimeSinceUnscaled timeSince);
+implicit operator TimeSinceUnscaled(float seconds);
+```
+
+# TimeUntil
+
+```csharp
+implicit operator float(TimeUntil timeUntil);
+implicit operator TimeUntil(float seconds);
+```
+
+# TimeUntilUnscaled
+
+```csharp
+implicit operator float(TimeUntilUnscaled timeUntil);
+implicit operator TimeUntilUnscaled(float seconds);
+```
