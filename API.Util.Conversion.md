@@ -76,10 +76,14 @@ string AsString();
 
 // Cast.This(int)
 string AsString();
+string AsTimeStringFromSeconds();
+string AsTimeStringFromSecondsShort();
 DateTime AsDateTimeFromUnixTimeStamp();
 
 // Cast.This(long)
 string AsString();
+string AsTimeStringFromSeconds();
+string AsTimeStringFromSecondsShort();
 DateTime AsDateTimeFromUnixTimeStamp();
 
 // Cast.This(ushort)
@@ -93,6 +97,9 @@ string AsString();
 
 // Cast.This(char)
 string AsString();
+
+// Cast.This(T) where T : struct, IComparable, IComparable<T>, IConvertible, IEquatable<T>, IFormattable
+string AsFormattedBytesString(bool round = false);
 ```
 
 # DataTypeConverter (static class)
