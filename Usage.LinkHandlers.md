@@ -25,6 +25,10 @@ Creates a WeakReference for an object so if the object is destroyed, it will rep
 
 Inherits the `IDisposable` interface. Once disposed, it will report `IsActive` as false and `IsDestroyed` as true.
 
+### `JNodeLinkHandler`
+
+Similar to the `DisposableLinkHandler` with the difference that it holds a reference to a `JNode` and will report as `IsDestroyed` when either the JNode or the LinkHandler is disposed.
+
 ### `KeepLinkHandler`
 
 Always will report `IsActive` as true and `IsDestroyed` as false. **Try not to use this** unless the callback doesn't reference any object that can be destroyed or be null.
