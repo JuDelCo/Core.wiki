@@ -68,6 +68,9 @@ void ForEachValueReverse<TKey, TValue>(Action<TValue> action);
 bool ContainsCaseInsensitive(string value);
 
 string Truncate(int maxLength);
+
+string SanitizePath();
+string RemoveInvisibleCharacters();
 ```
 
 # Bool Extensions
