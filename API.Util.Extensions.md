@@ -68,9 +68,6 @@ void ForEachValueReverse<TKey, TValue>(Action<TValue> action);
 bool ContainsCaseInsensitive(string value);
 
 string Truncate(int maxLength);
-
-int GetSimpleHash();
-int GetDeterministicHashCode();
 ```
 
 # Bool Extensions
@@ -78,6 +75,13 @@ int GetDeterministicHashCode();
 ```csharp
 int ToInt();
 uint ToUInt();
+```
+
+# Int Extensions
+
+```csharp
+bool IsWithin(float min, float max); // including min and max
+bool IsBetween(float min, float max); // excluding min and max
 ```
 
 # Float Extensions
