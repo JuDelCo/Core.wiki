@@ -24,6 +24,7 @@
     * [[Clocks|API.Util.Clocks]]
     * [[Color|API.Util.Color]]
     * [[Conversion|API.Util.Conversion]]
+    * [[Crypt|API.Util.Crypt]]
     * [[Data|API.Util.Data]]
     * [[FSM|API.Util.FSM]]
     * [[Hjson/Json|API.Util.Hjson]]
