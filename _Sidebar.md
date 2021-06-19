@@ -45,3 +45,4 @@
   * Integrations:
     * [[Behaviour Extensions|API.Unity.Behaviour Extensions]]
     * [[Util Extensions|API.Unity.Util Extensions]]
+    * [[Hot Reload|API.Unity.Hot Reload]]
