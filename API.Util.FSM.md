@@ -74,3 +74,33 @@ void DataSubscribe<T>(JData<T> node, Action<JData<T>> action);
 Action<T> DataBind<T>(JData<T> node, Action<JData<T>> action);
 Action<TRemote> DataBind<T, TRemote>(JData<T> node, Action<JData<T>> action, Func<TRemote, T> converter);
 ```
+
+
+
+
+
+
+# SimpleFSM
+
+Simplified FSM to create state logic without creating new classes per state.
+
+Tick will change the state automatically if there are registered states with conditions.
+
+```csharp
+int StateTickCounter;
+float StateTimer;
+
+void AddState(Action state);
+void AddState(int stateId, Action state);
+void AddState(string stateName, Action state);
+void AddState(Func<bool> condition, Action state);
+void AddState(int stateId, Func<bool> condition, Action state);
+void AddState(string stateName, Func<bool> condition, Action state);
+
+void SetState(int stateId);
+void SetState(string stateName);
+
+int GetStateId(string stateName);
+
+void Tick();
+```
