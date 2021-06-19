@@ -75,11 +75,6 @@ Action<T> DataBind<T>(JData<T> node, Action<JData<T>> action);
 Action<TRemote> DataBind<T, TRemote>(JData<T> node, Action<JData<T>> action, Func<TRemote, T> converter);
 ```
 
-
-
-
-
-
 # SimpleFSM
 
 Simplified FSM to create state logic without creating new classes per state.
