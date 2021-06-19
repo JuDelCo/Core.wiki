@@ -32,7 +32,6 @@
     * [[Observables|API.Util.Observables]]
     * [[Promises|API.Util.Promises]]
     * [[Random|API.Util.Random]]
-    * [[SimpleFSM|API.Util.SimpleFSM]]
     * [[Span|API.Util.Span]]
     * [[Timers|API.Util.Timers]]
 * **Unity API**
