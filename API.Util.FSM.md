@@ -84,7 +84,7 @@ Action<TRemote> DataBind<T, TRemote>(JData<T> node, Action<JData<T>> action, Fun
 
 Simplified FSM to create state logic without creating new classes per state.
 
-Tick will change the state automatically if there are registered states with conditions.
+Tick will change the state automatically if there are registered states with conditions. They are checked in the order the states were added to the FSM.
 
 ```csharp
 int StateTickCounter;
