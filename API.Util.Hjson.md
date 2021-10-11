@@ -70,6 +70,10 @@ long GetValue(long defaultValue = default(long));
 ushort GetValue(ushort defaultValue = default(ushort));
 uint GetValue(uint defaultValue = default(uint));
 ulong GetValue(ulong defaultValue = default(ulong);
+DateTime GetValue(DateTime defaultValue = default(DateTime));
+Guid GetValue(Guid defaultValue = default(Guid));
+Color GetValue(Color defaultValue = default(Color));
+Color32 GetValue(Color32 defaultValue = default(Color32));
 ```
 
 ## JsonValue (implicit operators)
