@@ -88,8 +88,8 @@ void Set(Vector4 value);
 
 ```csharp
 // Cast.This(string)
-Color AsColor(Color defaultValue = default(Color));
-Color32 AsColor32(Color32 defaultValue = default(Color32));
+Color AsUnityColor(Color defaultValue = default(Color));
+Color32 AsUnityColor32(Color32 defaultValue = default(Color32));
 Vector2 AsVector2(Vector2 defaultValue = default(Vector2));
 Vector2Int AsVector2Int(Vector2Int defaultValue = default(Vector2Int));
 Vector3 AsVector3(Vector3 defaultValue = default(Vector3));
