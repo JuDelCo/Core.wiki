@@ -40,7 +40,10 @@ uint AsUInt32(uint defaultValue = default(uint));
 ulong AsULong(ulong defaultValue = default(ulong));
 ulong AsUInt64(ulong defaultValue = default(ulong));
 T AsEnum<T>(T defaultValue = default(T)) where T : struct, Enum;
-DateTime AsDateTimeFromUnixTimeStamp();
+DateTime AsDateTimeFromUnixTimeStamp(DateTime defaultValue = default(DateTime));
+Guid AsGuid(Guid defaultValue = default(Guid));
+Color AsColor(Color defaultValue = default(Color));
+Color32 AsColor32(Color32 defaultValue = default(Color32));
 
 // Cast.This(Enum)
 string AsString<T>() where T : Enum;
@@ -97,6 +100,12 @@ string AsString();
 
 // Cast.This(char)
 string AsString();
+
+// Cast.This(Color)
+string AsString(bool prependHashChar = true, bool toUpper = true);
+
+// Cast.This(Color32)
+string AsString(bool prependHashChar = true, bool toUpper = true);
 
 // Cast.This(T) where T : struct, IComparable, IComparable<T>, IConvertible, IEquatable<T>, IFormattable
 string AsFormattedBytesString(bool round = false);
