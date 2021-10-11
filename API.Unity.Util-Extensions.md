@@ -48,8 +48,8 @@ FrameTimer(int frames, Action onCompleted, Behaviour behaviour, bool alwaysActiv
 ## JNode extensions
 
 ```csharp
-JData<Color> AsDataColor();
-JData<Color32> AsDataColor32();
+JData<Color> AsDataUnityColor();
+JData<Color32> AsDataUnityColor32();
 JData<Vector2> AsDataVector2();
 JData<Vector2Int> AsDataVector2Int();
 JData<Vector3> AsDataVector3();
@@ -61,8 +61,8 @@ JData<Vector4> AsDataVector4();
 
 ```csharp
 // Useful when defining your own struct based on JDict
-protected JData<Color> GetDataColor(string key);
-protected JData<Color32> GetDataColor32(string key);
+protected JData<Color> GetDataUnityColor(string key);
+protected JData<Color32> GetDataUnityColor32(string key);
 protected JData<Vector2> GetDataVector2(string key);
 protected JData<Vector2Int> GetDataVector2Int(string key);
 protected JData<Vector3> GetDataVector3(string key);
@@ -74,8 +74,8 @@ protected JData<Vector4> GetDataVector4(string key);
 
 ```csharp
 // Extension methods for JData<string> only
-Color AsColor(Color defaultValue = default(Color));
-Color32 AsColor32(Color32 defaultValue = default(Color32));
+Color AsUnityColor(Color defaultValue = default(Color));
+Color32 AsUnityColor32(Color32 defaultValue = default(Color32));
 Vector2 AsVector2(Vector2 defaultValue = default(Vector2));
 Vector2Int AsVector2Int(Vector2Int defaultValue = default(Vector2Int));
 Vector3 AsVector3(Vector3 defaultValue = default(Vector3));
@@ -128,8 +128,12 @@ string AsString();
 
 | From Type | To Type |
 | --------- | ------- |
-| Color | Color32 |
-| Color32 | Color |
+| (Unity) Color | (Unity) Color32 |
+| (Unity) Color | (Core) Color |
+| (Unity) Color | (Core) Color32 |
+| (Unity) Color32 | (Unity) Color |
+| (Unity) Color32 | (Core) Color |
+| (Unity) Color32 | (Core) Color32 |
 | Vector2Int | Vector2 |
 | Vector3Int | Vector3 |
 | Vector2 | Vector2Int |
