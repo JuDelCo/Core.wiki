@@ -27,6 +27,7 @@
     * [[Crypt|API.Util.Crypt]]
     * [[Data|API.Util.Data]]
     * [[FSM|API.Util.FSM]]
+    * [[Gradient|API.Util.Gradient]]
     * [[Hjson/Json|API.Util.Hjson]]
     * [[ObjectPool|API.Util.ObjectPool]]
     * [[Observables|API.Util.Observables]]
