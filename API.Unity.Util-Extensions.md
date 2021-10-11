@@ -1,5 +1,11 @@
 **_Namespaces_**: `Ju.Extensions` + `The namespace use for each util class`
 
+## Editor Attributes
+
+```csharp
+[ReadOnly]
+```
+
 ## LayerMask Extensions
 
 For Unity `GameObject`, `Collision` and `Collider` classes.
