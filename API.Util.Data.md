@@ -213,7 +213,10 @@ uint AsUInt(uint defaultValue = default(uint));
 uint AsUInt32(uint defaultValue = default(uint));
 ulong AsULong(ulong defaultValue = default(ulong));
 ulong AsUInt64(ulong defaultValue = default(ulong));
-DateTime AsDateTimeFromUnixTimeStamp(this JData<string> data)
+DateTime AsDateTimeFromUnixTimeStamp(DateTime defaultValue = default(DateTime));
+Guid AsGuid(Guid defaultValue = default(Guid));
+Color AsColor(Color defaultValue = default(Color));
+Color32 AsColor32(Color32 defaultValue = default(Color32));
 void Set<T>(T value) where T : Enum;
 void Set(bool value);
 void Set(byte value);
