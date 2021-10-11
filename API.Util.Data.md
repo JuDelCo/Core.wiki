@@ -55,6 +55,9 @@ JData<ulong> AsDataULong();
 JData<ulong> AsDataUInt64();
 JData<string> AsDataString();
 JData<DateTime> AsDataDateTime();
+JData<Guid> AsDataGuid();
+JData<Color> AsDataColor();
+JData<Color32> AsDataColor32();
 
 string ToHjson(int maxDepth = -1);
 string ToJson(int maxDepth);
@@ -122,6 +125,10 @@ protected JData<uint> GetDataUInt(string key);
 protected JData<uint> GetDataUInt32(string key);
 protected JData<ulong> GetDataULong(string key);
 protected JData<ulong> GetDataUInt64(string key);
+protected JData<DateTime> GetDataDateTime(string key);
+protected JData<Guid> GetDataGuid(string key);
+protected JData<Color> GetDataColor(string key);
+protected JData<Color32> GetDataColor32(string key);
 ```
 
 # JList : JNode, IList< JNode >
