@@ -101,6 +101,9 @@ string AsString();
 // Cast.This(char)
 string AsString();
 
+// Cast.This(Guid)
+string AsString();
+
 // Cast.This(Color)
 string AsString(bool prependHashChar = true, bool toUpper = true);
 
@@ -185,6 +188,7 @@ This is the list of the available built-int converters, you can add or replace a
 | double | ushort |
 | double | uint |
 | double | ulong |
+| double | DateTime |
 | decimal | bool |
 | decimal | byte |
 | decimal | sbyte |
@@ -288,3 +292,10 @@ This is the list of the available built-int converters, you can add or replace a
 | string | uint |
 | string | ulong |
 | string | char |
+| string | Guid |
+| string | Color |
+| string | Color32 |
+| DateTime | double |
+| Guid | string |
+| Color | string |
+| Color32 | string |
