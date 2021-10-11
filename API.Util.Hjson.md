@@ -131,6 +131,10 @@ long GetValue(string key, long defaultValue = default(long));
 ushort GetValue(string key, ushort defaultValue = default(ushort));
 uint GetValue(string key, uint defaultValue = default(uint));
 ulong GetValue(string key, ulong defaultValue = default(ulong));
+DateTime GetValue(string key, DateTime defaultValue = default(DateTime));
+Guid GetValue(string key, Guid defaultValue = default(Guid));
+Color GetValue(string key, Color defaultValue = default(Color));
+Color32 GetValue(string key, Color32 defaultValue = default(Color32));
 ```
 
 ## JsonArray : JsonValue, IList<JsonValue>
