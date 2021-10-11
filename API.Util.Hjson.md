@@ -159,6 +159,12 @@ JsonPrimitive(byte value);
 JsonPrimitive(short value);
 ```
 
+## String (extension method)
+
+```csharp
+bool IsValidHjson();
+```
+
 ## DateTime (extension methods)
 
 ```csharp
