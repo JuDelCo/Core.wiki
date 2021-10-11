@@ -115,6 +115,7 @@ JsonObject Qo(string key);
 JsonArray Qa(string key);
 IEnumerable<KeyValuePair<string, JsonObject>> Qqo();
 
+bool HasValue(string key);
 string GetValue(string key, string defaultValue = default(string));
 T GetValue<T>(string key, T defaultValue = default(T)) where T : struct, Enum;
 bool GetValue(string key, bool defaultValue = default(bool));
