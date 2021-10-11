@@ -99,3 +99,11 @@ bool IsBetween(float min, float max); // excluding min and max
 ```csharp
 string GetFriendlyName(bool aliasNullable = true, bool includeSpaceAfterComma = true);
 ```
+
+# DateTime Extensions
+
+```csharp
+string AsString(string format = "yyyyMMdd_HHmmss");
+double AsUnixTimeStamp();
+string AsUnixTimeStampString();
+```
