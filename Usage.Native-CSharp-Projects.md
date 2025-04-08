@@ -27,8 +27,6 @@ ServiceContainer.RegisterService<ICacheService, CacheService>();
 
 **Note**: The `IEventBusService` is core and therefore is registered automatically, you can't unload this service.
 
-Read more on **[[how to use the Service Container here|Usage.Service Container]]**.
-
 # Update loop
 
 During the update loop of your application you need to fire events so some Services that depends on them (like the Coroutine and Task services) work as intended:
