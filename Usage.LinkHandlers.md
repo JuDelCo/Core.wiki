@@ -35,7 +35,13 @@ Always will report `IsActive` as true and `IsDestroyed` as false. **Try not to u
 
 ### `BehaviourLinkHandler`
 
-Similar to the `ObjectLinkHandler`, but this will monitorize a **Unity** `Behaviour`. It will report `IsActive` as true if the behaviour is enabled and active in the scene hierarchy and IsDestroyed as true if the Behaviour was destroyed.
+Similar to the `ObjectLinkHandler`, but this will monitorize a **Unity** `Behaviour`. It will report `IsActive` as true if the Behaviour is enabled and active in the scene hierarchy and `IsDestroyed` as true if the Behaviour was destroyed.
+
+You can make `IsActive` report always true (so the callback will run even if the Behaviour is disabled) if you pass true in the parameter `alwaysActive` on the constructor.
+
+### `NodeLinkHandler`
+
+Similar to the `ObjectLinkHandler`, but this will monitorize a **Godot** `Node`. It will report `IsActive` as true if the Node was not destroyed and can process while inside in the scene tree hierarchy and `IsDestroyed` as true if the Node instance is null or not valid or the Node is not alive.
 
 You can make `IsActive` report always true (so the callback will run even if the Behaviour is disabled) if you pass true in the parameter `alwaysActive` on the constructor.
 
