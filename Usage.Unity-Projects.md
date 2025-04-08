@@ -10,6 +10,8 @@ If you keep the version in the URL, Unity will download always that version even
 
 ![Unity package manager add package from Git URL](https://i.imgur.com/id8G6Km.png)
 
+Alternatively, you can add this dependency by modifying the `/Packages/manifest.json` file in your project folder.
+
 Please note that the **minimum** version supported is **Unity 2019.3** or later (it won't work in older versions).
 
 # Quickstart configuration
