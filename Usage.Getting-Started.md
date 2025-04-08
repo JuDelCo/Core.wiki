@@ -1,33 +1,17 @@
-Install (Native C# Applications)
+Install
 =====================
 
-You can use this package as it is in native C# applications, it will work just fine (all Unity-related code is enclosed using preprocessor directives).
+You can use this package as it is in Unity, Godot and native C# applications, it will work just fine. All Unity/Godot-related code is enclosed using preprocessor directives.
 
-**Important**: [[How to manage the lifecycle of the Service Container in native C# applications|Usage.Native CSharp Projects]].
+First, follow the instructions for your specific case:
 
-Install (Unity)
-=====================
+- [[Unity projects|Usage.Unity Projects]]
+- [[Godot projects|Usage.Godot Projects]]
+- [[Native C# projects|Usage.Native-CSharp-Projects]]
 
-Add the following git URL in the package manager of your project:
+### Add shorthands (optional)
 
-```
-https://github.com/JuDelCo/Core.git#v1.43.0
-```
-
-If you keep the version in the URL, Unity will download always that version even if there are new versions of this repository so you can work in a stable environment.
-
-![Unity package manager add package from Git URL](https://i.imgur.com/id8G6Km.png)
-
-Please note that the **minimum** version supported is **Unity 2019.3** or later (it won't work in older versions).
-
-**Important**: [[Follow this steps to finish the setup of your Unity project|Usage.Unity Projects]].
-
-Add shorthands (optional)
-=====================
-
-You can create a static class in your project to improve your experience with the services you use more frequently.
-
-**Note**: Consider caching the service references in a private variable if you need to use the service a lot in one class.
+After the installation, you can create a static class in your project to improve your experience with the services you use more frequently:
 
 ```csharp
 using Ju.Services;
@@ -46,13 +30,15 @@ public static class Core
 	public static ICoroutineService Coroutine =>                 ServiceContainer.Get<ICoroutineService>();
 	public static ICacheService Cache =>                         ServiceContainer.Get<ICacheService>();
 
-	// Unity related services
-	// Note: Comment out if you are using Unity
+	// Unity/Godot related services
+	// Note: Comment out if you are using Unity/Godot
 
 	//public static ITimeService Time =>                         ServiceContainer.Get<ITimeService>();
-	//public static IUnityService Unity =>                       ServiceContainer.Get<IUnityService>();
+	//public static IUnityService Unity =>                       ServiceContainer.Get<IUnityService>(); // Unity-specific
+	//public static IUnityService Godot =>                       ServiceContainer.Get<IGodotService>(); // Godot-specific
 	//public static IInputService Input =>                       ServiceContainer.Get<IInputService>();
-	//public static IPrefabPoolService Pool =>                   ServiceContainer.Get<IPrefabPoolService>();
+	//public static IPrefabPoolService Pool =>                   ServiceContainer.Get<IPrefabPoolService>(); // Unity-specific
+	//public static INodePoolService Pool =>                     ServiceContainer.Get<INodePoolService>(); // Godot-specific
 
 	// ... add more shorthands as you need
 }
@@ -69,6 +55,8 @@ Core.Input.Keyboard.IsKeyHeld(KeyboardKey.Space);
 
 // etc ...
 ```
+
+**Note**: Consider caching the service references in a private variable if you need to use the service a lot in one class.
 
 Next steps
 =====================
