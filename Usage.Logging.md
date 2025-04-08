@@ -26,7 +26,7 @@ You can enable or disable the generation of context for log events using this me
 
 In the context there will be info about the file, method and line from where the log was called (this info is filled automatically if enabled).
 
-The path used by the file in the context will be from the folder Assets for Unity projects or the **full path** from C# native projects.
+The path used by the file in the context will be from the folder Assets for Unity/Godot projects or the **full path** from C# native projects.
 
 The last parameter `folderTrim` allows to trim the folder path to include **only** the filename of the log caller.
 
