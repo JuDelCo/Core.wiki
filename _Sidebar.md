@@ -4,6 +4,7 @@
 * **Install**
   * [[Getting Started|Usage.Getting Started]]
   * [[Unity Projects|Usage.Unity Projects]]
+  * [[Godot Projects|Usage.Godot Projects]]
   * [[Native C# Projects|Usage.Native CSharp Projects]]
 * **Manual**
   * [[Service Container|Usage.Service Container]]
