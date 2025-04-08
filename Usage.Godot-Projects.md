@@ -79,8 +79,6 @@ public partial class Bootstrap : Node
 
 You can rename the class and the method to whatever you want. Please note that the `GodotProcessProxyNode` class is essential for connecting to specific Godot events in the `GodotService`.
 
-Read more on **[[how to use the Service Container here|Usage.Service Container]]**.
-
 ## Alternative (register services manually)
 
 You can register the services in your own **entry point** method to control whenever the services get registered like it's done in [[native C# projects|Usage.Native CSharp Projects]]. Just keep in mind that the `GodotService` will fire all the [[update loop events|Usage.TimeUpdate-Events]] and dispose the Service Container automatically.
