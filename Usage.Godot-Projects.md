@@ -77,7 +77,7 @@ public partial class Bootstrap : Node
 }
 ```
 
-You can rename the class and the method to whatever you want. The GodotProcessProxyNode class is needed to hook some Godot events.
+You can rename the class and the method to whatever you want. Please note that the `GodotProcessProxyNode` class is essential for connecting to specific Godot events in the `GodotService`.
 
 Read more on **[[how to use the Service Container here|Usage.Service Container]]**.
 
