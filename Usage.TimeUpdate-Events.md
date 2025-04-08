@@ -13,10 +13,10 @@ Read the [[EventBus service API|API.Service.EventBus]] to see how to subscribe t
 ---
 
 #### Normal update (per frame) order of execution:
-> [[PreUpdate|Usage.TimeUpdate-Events#timepreupdateevent]] > [[Update|Usage.TimeUpdate-Events#timeupdateevent]] > **Unity Update** > [[PostUpdate|Usage.TimeUpdate-Events#timepostupdateevent]] > **Unity LateUpdate**
+> [[PreUpdate|Usage.TimeUpdate-Events#timepreupdateevent]] > [[Update|Usage.TimeUpdate-Events#timeupdateevent]] > **Unity/Godot Update** > [[PostUpdate|Usage.TimeUpdate-Events#timepostupdateevent]] > **Unity LateUpdate / Godot CallDeferred()**
 
 #### Fixed update (per physics tick) order of execution:
-> [[PreFixedUpdate|Usage.TimeUpdate-Events#timeprefixedupdateevent]] > [[FixedUpdate|Usage.TimeUpdate-Events#timefixedupdateevent]] > **Unity FixedUpdate** > [[PreCollisionUpdate|Usage.TimeUpdate-Events#timeprecollisionupdateevent]] > **Unity OnTrigger&ast;** > **Unity OnCollision&ast;** > [[PostCollisionUpdate|Usage.TimeUpdate-Events#timepostcollisionupdateevent]] > [[PostFixedUpdate|Usage.TimeUpdate-Events#timepostfixedupdateevent]]
+> [[PreFixedUpdate|Usage.TimeUpdate-Events#timeprefixedupdateevent]] > [[FixedUpdate|Usage.TimeUpdate-Events#timefixedupdateevent]] > **Unity/Godot FixedUpdate** > [[PreCollisionUpdate|Usage.TimeUpdate-Events#timeprecollisionupdateevent]] > **Unity OnTrigger&ast;** > **Unity OnCollision&ast;** > [[PostCollisionUpdate|Usage.TimeUpdate-Events#timepostcollisionupdateevent]] > [[PostFixedUpdate|Usage.TimeUpdate-Events#timepostfixedupdateevent]]
 
 ---
 
