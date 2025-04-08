@@ -1,7 +1,4 @@
-Service Container Lifecycle
-=====================
-
-## Install
+# Install (Native C# projects)
 
 Run the following command in the console of your .NET project to add the package:
 
@@ -11,7 +8,7 @@ dotnet add package JuDelCo.Lib.Core
 
 **In native C# applications**, you need to ensure the lifecycle of the Service Container and fire some events.
 
-## Entry point
+# Entry point
 
 First, at some point in the **entry point** of the logic of your program, register the services using:
 
@@ -32,7 +29,7 @@ ServiceContainer.RegisterService<ICacheService, CacheService>();
 
 Read more on **[[how to use the Service Container here|Usage.Service Container]]**.
 
-## Update loop
+# Update loop
 
 During the update loop of your application you need to fire events so some Services that depends on them (like the Coroutine and Task services) work as intended:
 
@@ -50,7 +47,7 @@ ServiceContainer.Get<IEventBusService>().Fire(new TimePostFixedUpdateEvent(fixed
 // others ... (physics events)
 ```
 
-## Dispose
+# Dispose
 
 Before the program finalizes, you should dispose all the services using:
 
