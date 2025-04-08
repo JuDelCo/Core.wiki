@@ -1,11 +1,19 @@
 Service Container Lifecycle
 =====================
 
-**In native C# applications**, you need to ensure the lifecycle of the Service Container and fire some events (this is all handled by the Unity Service in Unity projects).
+## Install
 
-## Start
+Run the following command in the console of your .NET project to add the package:
 
-At some point in the **entry point** of the logic of your program, register the services using:
+```bash
+dotnet add package JuDelCo.Lib.Core
+```
+
+**In native C# applications**, you need to ensure the lifecycle of the Service Container and fire some events.
+
+## Entry point
+
+First, at some point in the **entry point** of the logic of your program, register the services using:
 
 ```csharp
 ServiceContainer.RegisterService<ITaskService, TaskService>();
@@ -14,8 +22,8 @@ ServiceContainer.RegisterService<ICacheService, CacheService>();
 
 // Note: You need to implement your custom C# native providers for these services if you need to use them
 // ServiceContainer.RegisterService<ILogService, LogConsoleService>();
-// ServiceContainer.RegisterService<IInputService, InputUnityService>();
-// ServiceContainer.RegisterService<ITimeService, UnityTimeService>();
+// ServiceContainer.RegisterService<IInputService, InputNativeService>();
+// ServiceContainer.RegisterService<ITimeService, TimeNativeService>();
 
 // Register your custom services
 ```
@@ -49,3 +57,10 @@ Before the program finalizes, you should dispose all the services using:
 ```csharp
 ServiceContainer.Dispose();
 ```
+
+Next steps
+=====================
+
+Read [[how to use the Service Container|Usage.Service Container]] and [[how to create your own Services|Usage.Custom-Services]].
+
+After that, read about the [[Update Loop Events|Usage.TimeUpdate Events]] you can use, [[how to do logging|Usage.Logging]] and what [[LinkHandlers|Usage.LinkHandlers]] are.
